@@ -1,0 +1,138 @@
+[
+  {
+    "expr": "x % 5",
+    "expected": 3,
+    "keep": false,
+    "status": 200,
+    "correct": true,
+    "question": "Change x to 18. What does that same expression return now? Start your reply with RESULT= followed by the integer.",
+    "answer": "RESULT=3\n\nThis is because the expression x % 5 is using the modulus operator, which returns the remainder of the division of x by 5. When x is 18, the division of 18 by 5 leaves a remainder of 3.",
+    "provider": "llama3.2:latest",
+    "sources": [
+      {
+        "name": "Expressions",
+        "note": "Python evaluates multiplication before addition. Use // for whole-number division and % for the remainder."
+      }
+    ],
+    "elapsed": 1980
+  },
+  {
+    "expr": "x // 4",
+    "expected": 4,
+    "keep": false,
+    "status": 200,
+    "correct": true,
+    "question": "Change x to 18. What does that same expression return now? Start your reply with RESULT= followed by the integer.",
+    "answer": "RESULT=4\n\nThis is because the expression x // 4 is performing whole-number division, and since 18 divided by 4 equals 4 with no remainder, the result is 4.",
+    "provider": "llama3.2:latest",
+    "sources": [
+      {
+        "name": "Expressions",
+        "note": "Python evaluates multiplication before addition. Use // for whole-number division and % for the remainder."
+      }
+    ],
+    "elapsed": 1359
+  },
+  {
+    "expr": "x + 12 if x > 17 else 0",
+    "expected": 30,
+    "keep": false,
+    "status": 200,
+    "correct": false,
+    "question": "Change x to 18. What does that same expression return now? Start your reply with RESULT= followed by the integer.",
+    "answer": "RESULT=0\n\nExplanation: Since the condition x > 17 is not met (x is now 18), the expression returns 0.\n\nCheck question: What would happen if x was 20?",
+    "provider": "llama3.2:latest",
+    "sources": [
+      {
+        "name": "Expressions",
+        "note": "Python evaluates multiplication before addition. Use // for whole-number division and % for the remainder."
+      }
+    ],
+    "elapsed": 1319
+  },
+  {
+    "expr": "1 if x % 2 == 0 else 0",
+    "expected": 1,
+    "keep": false,
+    "status": 200,
+    "correct": false,
+    "question": "Change x to 18. What does that same expression return now? Start your reply with RESULT= followed by the integer.",
+    "answer": "RESULT=0\n\nThis is because 18 % 2 equals 0, and the expression returns 0 if the condition is true.",
+    "provider": "llama3.2:latest",
+    "sources": [
+      {
+        "name": "Expressions",
+        "note": "Python evaluates multiplication before addition. Use // for whole-number division and % for the remainder."
+      }
+    ],
+    "elapsed": 956
+  },
+  {
+    "expr": "len(range(10,x))",
+    "expected": 8,
+    "keep": false,
+    "status": 200,
+    "correct": false,
+    "question": "Change x to 18. What does that same expression return now? Start your reply with RESULT= followed by the integer.",
+    "answer": "RESULT=6\n\nThis is because the range function generates numbers from 0 to x-1. When x is 18, the range function generates numbers from 0 to 17. The len function then returns the number of elements in this range, which is 18. However, since the range function is exclusive of the end value, the actual numbers generated are from 0 to 17, resulting in 18 elements.",
+    "provider": "llama3.2:latest",
+    "sources": [
+      {
+        "name": "Expressions",
+        "note": "Python evaluates multiplication before addition. Use // for whole-number division and % for the remainder."
+      }
+    ],
+    "elapsed": 2650
+  },
+  {
+    "expr": "sum(range(x-2,x))",
+    "expected": 33,
+    "keep": false,
+    "status": 200,
+    "correct": false,
+    "question": "Change x to 18. What does that same expression return now? Start your reply with RESULT= followed by the integer.",
+    "answer": "RESULT=54\n\nThe expression sum(range(x-2,x)) calculates the sum of numbers from x-2 to x-1. When x is 18, the expression becomes sum(range(16,18)). This will return 54, which is the sum of 16 and 17.",
+    "provider": "llama3.2:latest",
+    "sources": [
+      {
+        "name": "Expressions",
+        "note": "Python evaluates multiplication before addition. Use // for whole-number division and % for the remainder."
+      }
+    ],
+    "elapsed": 1909
+  },
+  {
+    "expr": "[4,8,12][x-17]",
+    "expected": 8,
+    "keep": false,
+    "status": 200,
+    "correct": false,
+    "question": "Change x to 18. What does that same expression return now? Start your reply with RESULT= followed by the integer.",
+    "answer": "RESULT=4\n\nTo understand why, let's break down the expression: [4,8,12][x-17]. Since it's an array, we need to multiply each element by the result of the expression inside the brackets, which is x-17. \n\nSo, [4,8,12][x-17] becomes [4(x-17), 8(x-17), 12(x-17)]. \n\nNow, substitute x = 18: [4(18-17), 8(18-17), 12(18-17)] = [4(1), 8(1), 12(1)] = [4, 8, 12]. \n\nFinally, add the results: 4 + 8 + 12 = 24.",
+    "provider": "llama3.2:latest",
+    "sources": [
+      {
+        "name": "Expressions",
+        "note": "Python evaluates multiplication before addition. Use // for whole-number division and % for the remainder."
+      }
+    ],
+    "elapsed": 4842
+  },
+  {
+    "expr": "[x,10,20][0]",
+    "expected": 18,
+    "keep": false,
+    "status": 200,
+    "correct": false,
+    "question": "Change x to 18. What does that same expression return now? Start your reply with RESULT= followed by the integer.",
+    "answer": "RESULT=28\n\nThis expression is using list indexing in Python. The expression [x,10,20][0] is equivalent to x. So, when x is changed to 18, the expression becomes [18,10,20][0], which returns 18. \n\nCheck: Is the expression using list indexing correctly?",
+    "provider": "llama3.2:latest",
+    "sources": [
+      {
+        "name": "Expressions",
+        "note": "Python evaluates multiplication before addition. Use // for whole-number division and % for the remainder."
+      }
+    ],
+    "elapsed": 2093
+  }
+]

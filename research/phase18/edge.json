@@ -1,0 +1,480 @@
+[
+  {
+    "i": 0,
+    "key": 10,
+    "old": {
+      "missing": false,
+      "expr": "x * 2",
+      "variable": "x",
+      "x": 3,
+      "result": 6,
+      "steps": [
+        "3 * 2 = 6"
+      ]
+    },
+    "current": {
+      "missing": false,
+      "expr": "x * 2",
+      "variable": "x",
+      "x": 5,
+      "result": 10,
+      "steps": [
+        "5 * 2 = 10"
+      ]
+    },
+    "status": 200,
+    "question": "For x = 3, evaluate this Python expression: x * 2. Now change x to 5 and evaluate again.",
+    "answer": "RESULT=10\nFor x = 5, evaluate x * 2.\n5 * 2 = 10\nWhat happens if you increase x by one?",
+    "provider": "llama3.2:latest · Devly checked",
+    "sources": [
+      {
+        "name": "Expressions",
+        "note": "Python evaluates multiplication before addition. Use // for whole-number division and % for the remainder."
+      }
+    ],
+    "elapsed": 855
+  },
+  {
+    "i": 1,
+    "key": 6,
+    "old": {
+      "missing": true
+    },
+    "current": {
+      "missing": false,
+      "expr": "x + 2",
+      "variable": "x",
+      "x": 4,
+      "result": 6,
+      "steps": [
+        "4 + 2 = 6"
+      ]
+    },
+    "status": 200,
+    "question": "If x = 4, what is x + 2 now?",
+    "answer": "RESULT=6\nFor x = 4, evaluate x + 2.\n4 + 2 = 6\nWhat happens if you increase x by one?",
+    "provider": "llama3.2:latest · Devly checked",
+    "sources": [
+      {
+        "name": "Expressions",
+        "note": "Python evaluates multiplication before addition. Use // for whole-number division and % for the remainder."
+      }
+    ],
+    "elapsed": 676
+  },
+  {
+    "i": 2,
+    "key": 16,
+    "old": {
+      "missing": false,
+      "expr": "n * n",
+      "variable": "n",
+      "x": 2,
+      "result": 4,
+      "steps": [
+        "2 * 2 = 4"
+      ]
+    },
+    "current": {
+      "missing": false,
+      "expr": "n * n",
+      "variable": "n",
+      "x": -4,
+      "result": 16,
+      "steps": [
+        "-4 * -4 = 16"
+      ]
+    },
+    "status": 200,
+    "question": "Set n to 2. Calculate n * n. Change n to -4.",
+    "answer": "RESULT=16\nFor n = -4, evaluate n * n.\n-4 * -4 = 16\nWhat happens to the sign of the result when you multiply two negative numbers together?",
+    "provider": "llama3.2:latest · Devly checked",
+    "sources": [
+      {
+        "name": "Expressions",
+        "note": "Python evaluates multiplication before addition. Use // for whole-number division and % for the remainder."
+      }
+    ],
+    "elapsed": 567
+  },
+  {
+    "i": 3,
+    "key": 3,
+    "old": null,
+    "current": {
+      "missing": false,
+      "expr": "a // 2",
+      "variable": "a",
+      "x": 7,
+      "result": 3,
+      "steps": [
+        "7 // 2 = 3"
+      ]
+    },
+    "status": 200,
+    "question": "For a = 7, what does a // 2 return?",
+    "answer": "RESULT=3\nFor a = 7, evaluate a // 2.\n7 // 2 = 3\nWhat happens if you increase a by one?",
+    "provider": "llama3.2:latest · Devly checked",
+    "sources": [
+      {
+        "name": "Expressions",
+        "note": "Python evaluates multiplication before addition. Use // for whole-number division and % for the remainder."
+      }
+    ],
+    "elapsed": 651
+  },
+  {
+    "i": 4,
+    "key": 2,
+    "old": null,
+    "current": {
+      "missing": false,
+      "expr": "k % 3",
+      "variable": "k",
+      "x": -7,
+      "result": 2,
+      "steps": [
+        "-7 % 3 = 2"
+      ]
+    },
+    "status": 200,
+    "question": "If k = -7, what is k % 3?",
+    "answer": "RESULT=2\nFor k = -7, evaluate k % 3.\n-7 % 3 = 2\nWhat happens if you increase k by one?",
+    "provider": "llama3.2:latest · Devly checked",
+    "sources": [
+      {
+        "name": "Expressions",
+        "note": "Python evaluates multiplication before addition. Use // for whole-number division and % for the remainder."
+      }
+    ],
+    "elapsed": 745
+  },
+  {
+    "i": 5,
+    "key": 4,
+    "old": null,
+    "current": {
+      "missing": false,
+      "expr": "len(range(0,n,3))",
+      "variable": "n",
+      "x": 10,
+      "result": 4,
+      "steps": [
+        "range(0, 10, 3) contains 4 values (stop excluded)",
+        "len([0, 3, 6, 9]) = 4"
+      ]
+    },
+    "status": 200,
+    "question": "What is len(range(0,n,3)) when n = 10?",
+    "answer": "RESULT=4\nFor n = 10, evaluate len(range(0,n,3)).\nrange(0, 10, 3) contains 4 values (stop excluded)\nlen([0, 3, 6, 9]) = 4\nWhat happens if you increase n by one?",
+    "provider": "llama3.2:latest · Devly checked",
+    "sources": [
+      {
+        "name": "Loops",
+        "note": "range(start, stop, step) includes start and excludes stop. Track the accumulator after every iteration."
+      }
+    ],
+    "elapsed": 755
+  },
+  {
+    "i": 6,
+    "key": -1,
+    "old": {
+      "missing": true
+    },
+    "current": {
+      "missing": false,
+      "expr": "y - 9",
+      "variable": "y",
+      "x": 8,
+      "result": -1,
+      "steps": [
+        "8 - 9 = -1"
+      ]
+    },
+    "status": 200,
+    "question": "With y = 5, compute y - 9. Change y to 8.",
+    "answer": "RESULT=-1\nFor y = 8, evaluate y - 9.\n8 - 9 = -1\nWhat happens if you increase y by one?",
+    "provider": "llama3.2:latest · Devly checked",
+    "sources": [
+      {
+        "name": "Expressions",
+        "note": "Python evaluates multiplication before addition. Use // for whole-number division and % for the remainder."
+      }
+    ],
+    "elapsed": 690
+  },
+  {
+    "i": 7,
+    "key": 20,
+    "old": null,
+    "current": {
+      "missing": false,
+      "expr": "x + 12",
+      "variable": "x",
+      "x": 8,
+      "result": 20,
+      "steps": [
+        "8 + 12 = 20"
+      ]
+    },
+    "status": 200,
+    "question": "x = 8, x + 12",
+    "answer": "RESULT=20\nFor x = 8, evaluate x + 12.\n8 + 12 = 20\nWhat happens if you increase x by one?",
+    "provider": "llama3.2:latest · Devly checked",
+    "sources": [
+      {
+        "name": "Expressions",
+        "note": "Python evaluates multiplication before addition. Use // for whole-number division and % for the remainder."
+      }
+    ],
+    "elapsed": 619
+  },
+  {
+    "i": 8,
+    "key": 8,
+    "prior": "When m = 1, evaluate m * 4.",
+    "old": {
+      "missing": false,
+      "expr": "m * 4",
+      "variable": "m",
+      "x": 9,
+      "result": 36,
+      "steps": [
+        "9 * 4 = 36"
+      ]
+    },
+    "current": {
+      "missing": false,
+      "expr": "m * 4",
+      "variable": "m",
+      "x": 2,
+      "result": 8,
+      "steps": [
+        "2 * 4 = 8"
+      ]
+    },
+    "status": 200,
+    "question": "Set m to 9. Change m to 7. Now change m to 2.",
+    "answer": "RESULT=8\nFor m = 2, evaluate m * 4.\n2 * 4 = 8\nWhat happens if you increase m by one?",
+    "provider": "llama3.2:latest · Devly checked",
+    "sources": [
+      {
+        "name": "Expressions",
+        "note": "Python evaluates multiplication before addition. Use // for whole-number division and % for the remainder."
+      }
+    ],
+    "elapsed": 642
+  },
+  {
+    "i": 9,
+    "key": 9,
+    "prior": "For x = 1, evaluate x * 2.",
+    "old": {
+      "missing": false,
+      "expr": "x * 2",
+      "variable": "x",
+      "x": 2,
+      "result": 4,
+      "steps": [
+        "2 * 2 = 4"
+      ]
+    },
+    "current": {
+      "missing": false,
+      "expr": "[4,5,9][x]",
+      "variable": "x",
+      "x": 2,
+      "result": 9,
+      "steps": [
+        "item at zero-based index 2 = 9"
+      ]
+    },
+    "status": 200,
+    "question": "If x = 2, what is [4,5,9][x] now?",
+    "answer": "RESULT=9\nFor x = 2, evaluate [4,5,9][x].\nitem at zero-based index 2 = 9\nWhat happens when you use a negative index in a slice operation?",
+    "provider": "llama3.2:latest · Devly checked",
+    "sources": [
+      {
+        "name": "Lists",
+        "note": "Indexes start at zero. A slice excludes the stop index. Negative indexes count backwards from the end."
+      }
+    ],
+    "elapsed": 502
+  },
+  {
+    "i": 10,
+    "key": 15,
+    "prior": "For n = 2, compute sum(range(n+1)).",
+    "old": {
+      "missing": true
+    },
+    "current": {
+      "missing": false,
+      "expr": "sum(range(n+1))",
+      "variable": "n",
+      "x": 5,
+      "result": 15,
+      "steps": [
+        "5 + 1 = 6",
+        "range(6) contains 6 values (stop excluded)",
+        "sum([0, 1, 2, 3, 4, 5]) = 15"
+      ]
+    },
+    "status": 200,
+    "question": "What if n = 5 instead?",
+    "answer": "RESULT=15\nFor n = 5, evaluate sum(range(n+1)).\n5 + 1 = 6\nrange(6) contains 6 values (stop excluded)\nsum([0, 1, 2, 3, 4, 5]) = 15\nWhat happens if you increase n by one?",
+    "provider": "llama3.2:latest · Devly checked",
+    "sources": [
+      {
+        "name": "Loops",
+        "note": "range(start, stop, step) includes start and excludes stop. Track the accumulator after every iteration."
+      }
+    ],
+    "elapsed": 679
+  },
+  {
+    "i": 11,
+    "key": 12,
+    "old": {
+      "missing": true
+    },
+    "current": {
+      "missing": false,
+      "expr": "t * (t + 1)",
+      "variable": "t",
+      "x": 3,
+      "result": 12,
+      "steps": [
+        "3 + 1 = 4",
+        "3 * 4 = 12"
+      ]
+    },
+    "status": 200,
+    "question": "If t = 3, what does t * (t + 1) return now?",
+    "answer": "RESULT=12\nFor t = 3, evaluate t * (t + 1).\n3 + 1 = 4\n3 * 4 = 12\nWhat happens if you increase t by one?",
+    "provider": "llama3.2:latest · Devly checked",
+    "sources": [
+      {
+        "name": "Expressions",
+        "note": "Python evaluates multiplication before addition. Use // for whole-number division and % for the remainder."
+      }
+    ],
+    "elapsed": 822
+  },
+  {
+    "i": 12,
+    "key": 21,
+    "old": {
+      "missing": true
+    },
+    "current": {
+      "missing": false,
+      "expr": "x*3",
+      "variable": "x",
+      "x": 7,
+      "result": 21,
+      "steps": [
+        "7 * 3 = 21"
+      ]
+    },
+    "status": 200,
+    "question": "For x = 2, evaluate `x+2`. Change x to 7. Now calculate `x*3`.",
+    "answer": "RESULT=21\nFor x = 7, evaluate x*3.\n7 * 3 = 21\nWhat happens if you increase x by one?",
+    "provider": "llama3.2:latest · Devly checked",
+    "sources": [
+      {
+        "name": "Expressions",
+        "note": "Python evaluates multiplication before addition. Use // for whole-number division and % for the remainder."
+      }
+    ],
+    "elapsed": 753
+  },
+  {
+    "i": 13,
+    "key": 4,
+    "old": null,
+    "current": {
+      "missing": false,
+      "expr": "4 if a > 1 else 0",
+      "variable": "a",
+      "x": 2,
+      "result": 4,
+      "steps": [
+        "2 > 1 is True"
+      ]
+    },
+    "status": 200,
+    "question": "If a = 2, what is 4 if a > 1 else 0?",
+    "answer": "RESULT=4\nFor a = 2, evaluate 4 if a > 1 else 0.\n2 > 1 is True\nWhat happens if you increase a by one?",
+    "provider": "llama3.2:latest · Devly checked",
+    "sources": [
+      {
+        "name": "Decisions",
+        "note": "Each comparison produces True or False. With and, both sides must hold. With or, one is enough."
+      }
+    ],
+    "elapsed": 647
+  },
+  {
+    "i": 14,
+    "key": -6,
+    "old": {
+      "missing": false,
+      "expr": "x - 3",
+      "variable": "x",
+      "x": 7,
+      "result": 4,
+      "steps": [
+        "7 - 3 = 4"
+      ]
+    },
+    "current": {
+      "missing": false,
+      "expr": "x - 3",
+      "variable": "x",
+      "x": -3,
+      "result": -6,
+      "steps": [
+        "-3 - 3 = -6"
+      ]
+    },
+    "status": 200,
+    "question": "For x = 7, calculate x - 3. Set x to -3 instead.",
+    "answer": "RESULT=-6\nFor x = -3, evaluate x - 3.\n-3 - 3 = -6\nWhat happens to the sign of the result when you subtract a negative number from another number in Python?",
+    "provider": "llama3.2:latest · Devly checked",
+    "sources": [
+      {
+        "name": "Expressions",
+        "note": "Python evaluates multiplication before addition. Use // for whole-number division and % for the remainder."
+      }
+    ],
+    "elapsed": 634
+  },
+  {
+    "i": 15,
+    "key": 10,
+    "old": null,
+    "current": {
+      "missing": false,
+      "expr": "x + 1",
+      "variable": "x",
+      "x": 9,
+      "result": 10,
+      "steps": [
+        "9 + 1 = 10"
+      ]
+    },
+    "status": 200,
+    "question": "What is x + 1 for x = 9?",
+    "answer": "RESULT=10\nFor x = 9, evaluate x + 1.\n9 + 1 = 10\nWhat happens if you increase x by one?",
+    "provider": "llama3.2:latest · Devly checked",
+    "sources": [
+      {
+        "name": "Expressions",
+        "note": "Python evaluates multiplication before addition. Use // for whole-number division and % for the remainder."
+      }
+    ],
+    "elapsed": 766
+  }
+]

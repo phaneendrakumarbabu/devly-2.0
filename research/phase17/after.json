@@ -1,0 +1,818 @@
+[
+  {
+    "i": 0,
+    "expr": "x % 5",
+    "expected": 3,
+    "arm": "H",
+    "status": 200,
+    "raw": "RESULT=3\n\nWhat does the % operator in the expression x % 5 represent?",
+    "match": true,
+    "question": "Change x to 18. What does that same expression return now? Start your reply with RESULT= followed by the integer.",
+    "answer": "RESULT=3\nFor x = 18, evaluate x % 5.\n18 % 5 = 3\nWhat happens if you increase x by one?",
+    "provider": "llama3.2:latest · Devly checked",
+    "sources": [
+      {
+        "name": "Expressions",
+        "note": "Python evaluates multiplication before addition. Use // for whole-number division and % for the remainder."
+      }
+    ],
+    "elapsed": 608
+  },
+  {
+    "i": 0,
+    "expr": "x % 5",
+    "expected": 3,
+    "arm": "M",
+    "status": 200,
+    "match": false,
+    "question": "Change x to 18. What does that same expression return now? Start your reply with RESULT= followed by the integer.",
+    "answer": "Which Python expression should I use? Please paste it in backticks with the new variable value.",
+    "provider": "Devly clarification",
+    "sources": [],
+    "elapsed": 0
+  },
+  {
+    "i": 0,
+    "expr": "x % 5",
+    "expected": 3,
+    "arm": "E",
+    "status": 200,
+    "raw": "RESULT=3\n\nWhat does the % operator in the expression x % 5 represent?",
+    "match": true,
+    "question": "The Python expression is x % 5. Change x to 18. What does that same expression return now? Start your reply with RESULT= followed by the integer.",
+    "answer": "RESULT=3\nFor x = 18, evaluate x % 5.\n18 % 5 = 3\nWhat happens if you increase x by one?",
+    "provider": "llama3.2:latest · Devly checked",
+    "sources": [
+      {
+        "name": "Expressions",
+        "note": "Python evaluates multiplication before addition. Use // for whole-number division and % for the remainder."
+      }
+    ],
+    "elapsed": 391
+  },
+  {
+    "i": 1,
+    "expr": "x // 4",
+    "expected": 4,
+    "arm": "E",
+    "status": 200,
+    "raw": "RESULT=4\n\nWhat does the \"//\" operator in the expression \"x // 4\" represent in terms of division?",
+    "match": true,
+    "question": "The Python expression is x // 4. Change x to 18. What does that same expression return now? Start your reply with RESULT= followed by the integer.",
+    "answer": "RESULT=4\nFor x = 18, evaluate x // 4.\n18 // 4 = 4\nWhat happens if you increase x by one?",
+    "provider": "llama3.2:latest · Devly checked",
+    "sources": [
+      {
+        "name": "Expressions",
+        "note": "Python evaluates multiplication before addition. Use // for whole-number division and % for the remainder."
+      }
+    ],
+    "elapsed": 615
+  },
+  {
+    "i": 1,
+    "expr": "x // 4",
+    "expected": 4,
+    "arm": "M",
+    "status": 200,
+    "match": false,
+    "question": "Change x to 18. What does that same expression return now? Start your reply with RESULT= followed by the integer.",
+    "answer": "Which Python expression should I use? Please paste it in backticks with the new variable value.",
+    "provider": "Devly clarification",
+    "sources": [],
+    "elapsed": 0
+  },
+  {
+    "i": 1,
+    "expr": "x // 4",
+    "expected": 4,
+    "arm": "H",
+    "status": 200,
+    "raw": "RESULT=4\n\nWhat does the \"//\" operator in the expression \"x // 4\" represent in terms of division?",
+    "match": true,
+    "question": "Change x to 18. What does that same expression return now? Start your reply with RESULT= followed by the integer.",
+    "answer": "RESULT=4\nFor x = 18, evaluate x // 4.\n18 // 4 = 4\nWhat happens if you increase x by one?",
+    "provider": "llama3.2:latest · Devly checked",
+    "sources": [
+      {
+        "name": "Expressions",
+        "note": "Python evaluates multiplication before addition. Use // for whole-number division and % for the remainder."
+      }
+    ],
+    "elapsed": 575
+  },
+  {
+    "i": 2,
+    "expr": "x + 12 if x > 17 else 0",
+    "expected": 30,
+    "arm": "H",
+    "status": 200,
+    "raw": "RESULT=30\n\nWhat happens to the value of x when the condition x > 17 is False?",
+    "match": true,
+    "question": "Change x to 18. What does that same expression return now? Start your reply with RESULT= followed by the integer.",
+    "answer": "RESULT=30\nFor x = 18, evaluate x + 12 if x > 17 else 0.\n18 > 17 is True\n18 + 12 = 30\nWhat happens if you increase x by one?",
+    "provider": "llama3.2:latest · Devly checked",
+    "sources": [
+      {
+        "name": "Decisions",
+        "note": "Each comparison produces True or False. With and, both sides must hold. With or, one is enough."
+      }
+    ],
+    "elapsed": 534
+  },
+  {
+    "i": 2,
+    "expr": "x + 12 if x > 17 else 0",
+    "expected": 30,
+    "arm": "M",
+    "status": 200,
+    "match": false,
+    "question": "Change x to 18. What does that same expression return now? Start your reply with RESULT= followed by the integer.",
+    "answer": "Which Python expression should I use? Please paste it in backticks with the new variable value.",
+    "provider": "Devly clarification",
+    "sources": [],
+    "elapsed": 0
+  },
+  {
+    "i": 2,
+    "expr": "x + 12 if x > 17 else 0",
+    "expected": 30,
+    "arm": "E",
+    "status": 200,
+    "raw": "RESULT=30\n\nWhat happens to the value of x when the condition x > 17 is False?",
+    "match": true,
+    "question": "The Python expression is x + 12 if x > 17 else 0. Change x to 18. What does that same expression return now? Start your reply with RESULT= followed by the integer.",
+    "answer": "RESULT=30\nFor x = 18, evaluate x + 12 if x > 17 else 0.\n18 > 17 is True\n18 + 12 = 30\nWhat happens if you increase x by one?",
+    "provider": "llama3.2:latest · Devly checked",
+    "sources": [
+      {
+        "name": "Decisions",
+        "note": "Each comparison produces True or False. With and, both sides must hold. With or, one is enough."
+      }
+    ],
+    "elapsed": 446
+  },
+  {
+    "i": 3,
+    "expr": "1 if x % 2 == 0 else 0",
+    "expected": 1,
+    "arm": "E",
+    "status": 200,
+    "raw": "RESULT=0\n\nWhat happens when the remainder of dividing a number by 2 is 0?",
+    "match": true,
+    "question": "The Python expression is 1 if x % 2 == 0 else 0. Change x to 18. What does that same expression return now? Start your reply with RESULT= followed by the integer.",
+    "answer": "RESULT=1\nFor x = 18, evaluate 1 if x % 2 == 0 else 0.\n18 % 2 = 0\n0 == 0 is True\nWhat happens if you increase x by one?",
+    "provider": "llama3.2:latest · Devly checked",
+    "sources": [
+      {
+        "name": "Decisions",
+        "note": "Each comparison produces True or False. With and, both sides must hold. With or, one is enough."
+      }
+    ],
+    "elapsed": 475
+  },
+  {
+    "i": 3,
+    "expr": "1 if x % 2 == 0 else 0",
+    "expected": 1,
+    "arm": "M",
+    "status": 200,
+    "match": false,
+    "question": "Change x to 18. What does that same expression return now? Start your reply with RESULT= followed by the integer.",
+    "answer": "Which Python expression should I use? Please paste it in backticks with the new variable value.",
+    "provider": "Devly clarification",
+    "sources": [],
+    "elapsed": 0
+  },
+  {
+    "i": 3,
+    "expr": "1 if x % 2 == 0 else 0",
+    "expected": 1,
+    "arm": "H",
+    "status": 200,
+    "raw": "RESULT=0\n\nWhat happens when the remainder of dividing a number by 2 is 0?",
+    "match": true,
+    "question": "Change x to 18. What does that same expression return now? Start your reply with RESULT= followed by the integer.",
+    "answer": "RESULT=1\nFor x = 18, evaluate 1 if x % 2 == 0 else 0.\n18 % 2 = 0\n0 == 0 is True\nWhat happens if you increase x by one?",
+    "provider": "llama3.2:latest · Devly checked",
+    "sources": [
+      {
+        "name": "Decisions",
+        "note": "Each comparison produces True or False. With and, both sides must hold. With or, one is enough."
+      }
+    ],
+    "elapsed": 417
+  },
+  {
+    "i": 4,
+    "expr": "len(range(10,x))",
+    "expected": 8,
+    "arm": "H",
+    "status": 200,
+    "raw": "RESULT=8\n\nWhat does the expression len(range(10,x)) calculate, and how does the value of x affect the result?",
+    "match": true,
+    "question": "Change x to 18. What does that same expression return now? Start your reply with RESULT= followed by the integer.",
+    "answer": "RESULT=8\nFor x = 18, evaluate len(range(10,x)).\nrange(10, 18) contains 8 values (stop excluded)\nlen([10, 11, 12, 13, 14, 15, 16, 17]) = 8\nWhat happens if you increase x by one?",
+    "provider": "llama3.2:latest · Devly checked",
+    "sources": [
+      {
+        "name": "Loops",
+        "note": "range(start, stop, step) includes start and excludes stop. Track the accumulator after every iteration."
+      }
+    ],
+    "elapsed": 600
+  },
+  {
+    "i": 4,
+    "expr": "len(range(10,x))",
+    "expected": 8,
+    "arm": "M",
+    "status": 200,
+    "match": false,
+    "question": "Change x to 18. What does that same expression return now? Start your reply with RESULT= followed by the integer.",
+    "answer": "Which Python expression should I use? Please paste it in backticks with the new variable value.",
+    "provider": "Devly clarification",
+    "sources": [],
+    "elapsed": 0
+  },
+  {
+    "i": 4,
+    "expr": "len(range(10,x))",
+    "expected": 8,
+    "arm": "E",
+    "status": 200,
+    "raw": "RESULT=8\n\nWhat does the expression len(range(10,x)) calculate, and how does the value of x affect the result?",
+    "match": true,
+    "question": "The Python expression is len(range(10,x)). Change x to 18. What does that same expression return now? Start your reply with RESULT= followed by the integer.",
+    "answer": "RESULT=8\nFor x = 18, evaluate len(range(10,x)).\nrange(10, 18) contains 8 values (stop excluded)\nlen([10, 11, 12, 13, 14, 15, 16, 17]) = 8\nWhat happens if you increase x by one?",
+    "provider": "llama3.2:latest · Devly checked",
+    "sources": [
+      {
+        "name": "Loops",
+        "note": "range(start, stop, step) includes start and excludes stop. Track the accumulator after every iteration."
+      }
+    ],
+    "elapsed": 558
+  },
+  {
+    "i": 5,
+    "expr": "sum(range(x-2,x))",
+    "expected": 33,
+    "arm": "E",
+    "status": 200,
+    "raw": "RESULT=33\n\nWhat happens to the value of the stop parameter in the range() function?",
+    "match": true,
+    "question": "The Python expression is sum(range(x-2,x)). Change x to 18. What does that same expression return now? Start your reply with RESULT= followed by the integer.",
+    "answer": "RESULT=33\nFor x = 18, evaluate sum(range(x-2,x)).\n18 - 2 = 16\nrange(16, 18) contains 2 values (stop excluded)\nsum([16, 17]) = 33\nWhat happens to the value of the stop parameter in the range() function?",
+    "provider": "llama3.2:latest · Devly checked",
+    "sources": [
+      {
+        "name": "Loops",
+        "note": "range(start, stop, step) includes start and excludes stop. Track the accumulator after every iteration."
+      }
+    ],
+    "elapsed": 501
+  },
+  {
+    "i": 5,
+    "expr": "sum(range(x-2,x))",
+    "expected": 33,
+    "arm": "M",
+    "status": 200,
+    "match": false,
+    "question": "Change x to 18. What does that same expression return now? Start your reply with RESULT= followed by the integer.",
+    "answer": "Which Python expression should I use? Please paste it in backticks with the new variable value.",
+    "provider": "Devly clarification",
+    "sources": [],
+    "elapsed": 0
+  },
+  {
+    "i": 5,
+    "expr": "sum(range(x-2,x))",
+    "expected": 33,
+    "arm": "H",
+    "status": 200,
+    "raw": "RESULT=33\n\nWhat happens to the value of the stop parameter in the range() function?",
+    "match": true,
+    "question": "Change x to 18. What does that same expression return now? Start your reply with RESULT= followed by the integer.",
+    "answer": "RESULT=33\nFor x = 18, evaluate sum(range(x-2,x)).\n18 - 2 = 16\nrange(16, 18) contains 2 values (stop excluded)\nsum([16, 17]) = 33\nWhat happens to the value of the stop parameter in the range() function?",
+    "provider": "llama3.2:latest · Devly checked",
+    "sources": [
+      {
+        "name": "Loops",
+        "note": "range(start, stop, step) includes start and excludes stop. Track the accumulator after every iteration."
+      }
+    ],
+    "elapsed": 426
+  },
+  {
+    "i": 6,
+    "expr": "[4,8,12][x-17]",
+    "expected": 8,
+    "arm": "H",
+    "status": 200,
+    "raw": "RESULT=8\n\nWhat happens when you use a negative index in a slice operation?",
+    "match": true,
+    "question": "Change x to 18. What does that same expression return now? Start your reply with RESULT= followed by the integer.",
+    "answer": "RESULT=8\nFor x = 18, evaluate [4,8,12][x-17].\n18 - 17 = 1\nitem at zero-based index 1 = 8\nWhat happens when you use a negative index in a slice operation?",
+    "provider": "llama3.2:latest · Devly checked",
+    "sources": [
+      {
+        "name": "Lists",
+        "note": "Indexes start at zero. A slice excludes the stop index. Negative indexes count backwards from the end."
+      }
+    ],
+    "elapsed": 414
+  },
+  {
+    "i": 6,
+    "expr": "[4,8,12][x-17]",
+    "expected": 8,
+    "arm": "M",
+    "status": 200,
+    "match": false,
+    "question": "Change x to 18. What does that same expression return now? Start your reply with RESULT= followed by the integer.",
+    "answer": "Which Python expression should I use? Please paste it in backticks with the new variable value.",
+    "provider": "Devly clarification",
+    "sources": [],
+    "elapsed": 0
+  },
+  {
+    "i": 6,
+    "expr": "[4,8,12][x-17]",
+    "expected": 8,
+    "arm": "E",
+    "status": 200,
+    "raw": "RESULT=8\n\nWhat happens when you use a negative index in a slice operation?",
+    "match": true,
+    "question": "The Python expression is [4,8,12][x-17]. Change x to 18. What does that same expression return now? Start your reply with RESULT= followed by the integer.",
+    "answer": "RESULT=8\nFor x = 18, evaluate [4,8,12][x-17].\n18 - 17 = 1\nitem at zero-based index 1 = 8\nWhat happens when you use a negative index in a slice operation?",
+    "provider": "llama3.2:latest · Devly checked",
+    "sources": [
+      {
+        "name": "Lists",
+        "note": "Indexes start at zero. A slice excludes the stop index. Negative indexes count backwards from the end."
+      }
+    ],
+    "elapsed": 358
+  },
+  {
+    "i": 7,
+    "expr": "[x,10,20][0]",
+    "expected": 18,
+    "arm": "E",
+    "status": 200,
+    "raw": "RESULT=18\n\nWhat happens when you use a negative index in a slice operation?",
+    "match": true,
+    "question": "The Python expression is [x,10,20][0]. Change x to 18. What does that same expression return now? Start your reply with RESULT= followed by the integer.",
+    "answer": "RESULT=18\nFor x = 18, evaluate [x,10,20][0].\nitem at zero-based index 0 = 18\nWhat happens when you use a negative index in a slice operation?",
+    "provider": "llama3.2:latest · Devly checked",
+    "sources": [
+      {
+        "name": "Lists",
+        "note": "Indexes start at zero. A slice excludes the stop index. Negative indexes count backwards from the end."
+      }
+    ],
+    "elapsed": 414
+  },
+  {
+    "i": 7,
+    "expr": "[x,10,20][0]",
+    "expected": 18,
+    "arm": "M",
+    "status": 200,
+    "match": false,
+    "question": "Change x to 18. What does that same expression return now? Start your reply with RESULT= followed by the integer.",
+    "answer": "Which Python expression should I use? Please paste it in backticks with the new variable value.",
+    "provider": "Devly clarification",
+    "sources": [],
+    "elapsed": 0
+  },
+  {
+    "i": 7,
+    "expr": "[x,10,20][0]",
+    "expected": 18,
+    "arm": "H",
+    "status": 200,
+    "raw": "RESULT=18\n\nWhat happens when you use a negative index in a list slice?",
+    "match": true,
+    "question": "Change x to 18. What does that same expression return now? Start your reply with RESULT= followed by the integer.",
+    "answer": "RESULT=18\nFor x = 18, evaluate [x,10,20][0].\nitem at zero-based index 0 = 18\nWhat happens when you use a negative index in a list slice?",
+    "provider": "llama3.2:latest · Devly checked",
+    "sources": [
+      {
+        "name": "Lists",
+        "note": "Indexes start at zero. A slice excludes the stop index. Negative indexes count backwards from the end."
+      }
+    ],
+    "elapsed": 386
+  },
+  {
+    "i": 8,
+    "expr": "(x + 2) * 3",
+    "expected": 21,
+    "arm": "H",
+    "status": 200,
+    "raw": "RESULT=21\n\nWhat happens to the order of operations when you multiply and add numbers in an expression like (x + 2) * 3?",
+    "match": true,
+    "question": "What if x = 5 instead? Start your reply with RESULT= followed by the integer.",
+    "answer": "RESULT=21\nFor x = 5, evaluate (x + 2) * 3.\n5 + 2 = 7\n7 * 3 = 21\nWhat happens if you increase x by one?",
+    "provider": "llama3.2:latest · Devly checked",
+    "sources": [
+      {
+        "name": "Expressions",
+        "note": "Python evaluates multiplication before addition. Use // for whole-number division and % for the remainder."
+      }
+    ],
+    "elapsed": 762
+  },
+  {
+    "i": 8,
+    "expr": "(x + 2) * 3",
+    "expected": 21,
+    "arm": "M",
+    "status": 200,
+    "match": false,
+    "question": "What if x = 5 instead? Start your reply with RESULT= followed by the integer.",
+    "answer": "Which Python expression should I use? Please paste it in backticks with the new variable value.",
+    "provider": "Devly clarification",
+    "sources": [],
+    "elapsed": 0
+  },
+  {
+    "i": 8,
+    "expr": "(x + 2) * 3",
+    "expected": 21,
+    "arm": "E",
+    "status": 200,
+    "raw": "RESULT=21\n\nWhat happens to the order of operations when you multiply and add numbers together in an expression like (x + 2) * 3?",
+    "match": true,
+    "question": "The Python expression is (x + 2) * 3. What if x = 5 instead? Start your reply with RESULT= followed by the integer.",
+    "answer": "RESULT=21\nFor x = 5, evaluate (x + 2) * 3.\n5 + 2 = 7\n7 * 3 = 21\nWhat happens if you increase x by one?",
+    "provider": "llama3.2:latest · Devly checked",
+    "sources": [
+      {
+        "name": "Expressions",
+        "note": "Python evaluates multiplication before addition. Use // for whole-number division and % for the remainder."
+      }
+    ],
+    "elapsed": 806
+  },
+  {
+    "i": 9,
+    "expr": "x // 3",
+    "expected": -2,
+    "arm": "E",
+    "status": 200,
+    "raw": "RESULT<-2\n\nWhat does the expression x // 3 represent in terms of how the division operation is performed?",
+    "match": true,
+    "question": "The Python expression is x // 3. What if x = -5 instead? Start your reply with RESULT= followed by the integer.",
+    "answer": "RESULT=-2\nFor x = -5, evaluate x // 3.\n-5 // 3 = -2\nWhat happens if you increase x by one?",
+    "provider": "llama3.2:latest · Devly checked",
+    "sources": [
+      {
+        "name": "Expressions",
+        "note": "Python evaluates multiplication before addition. Use // for whole-number division and % for the remainder."
+      }
+    ],
+    "elapsed": 875
+  },
+  {
+    "i": 9,
+    "expr": "x // 3",
+    "expected": -2,
+    "arm": "M",
+    "status": 200,
+    "match": false,
+    "question": "What if x = -5 instead? Start your reply with RESULT= followed by the integer.",
+    "answer": "Which Python expression should I use? Please paste it in backticks with the new variable value.",
+    "provider": "Devly clarification",
+    "sources": [],
+    "elapsed": 0
+  },
+  {
+    "i": 9,
+    "expr": "x // 3",
+    "expected": -2,
+    "arm": "H",
+    "status": 200,
+    "raw": "RESULT<-2\n\nWhat does the expression x // 3 represent in terms of how the division operation is performed?",
+    "match": true,
+    "question": "What if x = -5 instead? Start your reply with RESULT= followed by the integer.",
+    "answer": "RESULT=-2\nFor x = -5, evaluate x // 3.\n-5 // 3 = -2\nWhat happens if you increase x by one?",
+    "provider": "llama3.2:latest · Devly checked",
+    "sources": [
+      {
+        "name": "Expressions",
+        "note": "Python evaluates multiplication before addition. Use // for whole-number division and % for the remainder."
+      }
+    ],
+    "elapsed": 617
+  },
+  {
+    "i": 10,
+    "expr": "x - 1 if x >= 6 else x + 1",
+    "expected": 4,
+    "arm": "H",
+    "status": 200,
+    "raw": "RESULT=4\n\nWhat happens to the value of x when the condition x >= 6 is False?",
+    "match": true,
+    "question": "What if x = 3 instead? Start your reply with RESULT= followed by the integer.",
+    "answer": "RESULT=4\nFor x = 3, evaluate x - 1 if x >= 6 else x + 1.\n3 >= 6 is False\n3 + 1 = 4\nWhat happens if you increase x by one?",
+    "provider": "llama3.2:latest · Devly checked",
+    "sources": [
+      {
+        "name": "Decisions",
+        "note": "Each comparison produces True or False. With and, both sides must hold. With or, one is enough."
+      }
+    ],
+    "elapsed": 573
+  },
+  {
+    "i": 10,
+    "expr": "x - 1 if x >= 6 else x + 1",
+    "expected": 4,
+    "arm": "M",
+    "status": 200,
+    "match": false,
+    "question": "What if x = 3 instead? Start your reply with RESULT= followed by the integer.",
+    "answer": "Which Python expression should I use? Please paste it in backticks with the new variable value.",
+    "provider": "Devly clarification",
+    "sources": [],
+    "elapsed": 0
+  },
+  {
+    "i": 10,
+    "expr": "x - 1 if x >= 6 else x + 1",
+    "expected": 4,
+    "arm": "E",
+    "status": 200,
+    "raw": "RESULT=4\n\nWhat happens to the value of x when the condition x >= 6 is False?",
+    "match": true,
+    "question": "The Python expression is x - 1 if x >= 6 else x + 1. What if x = 3 instead? Start your reply with RESULT= followed by the integer.",
+    "answer": "RESULT=4\nFor x = 3, evaluate x - 1 if x >= 6 else x + 1.\n3 >= 6 is False\n3 + 1 = 4\nWhat happens if you increase x by one?",
+    "provider": "llama3.2:latest · Devly checked",
+    "sources": [
+      {
+        "name": "Decisions",
+        "note": "Each comparison produces True or False. With and, both sides must hold. With or, one is enough."
+      }
+    ],
+    "elapsed": 510
+  },
+  {
+    "i": 11,
+    "expr": "10 if x % 3 == 1 else -2",
+    "expected": 10,
+    "arm": "E",
+    "status": 200,
+    "raw": "RESULT=10\n\nWhat happens when the remainder of a number divided by 3 is equal to 1, but the number itself is not 1?",
+    "match": true,
+    "question": "The Python expression is 10 if x % 3 == 1 else -2. What if x = 7 instead? Start your reply with RESULT= followed by the integer.",
+    "answer": "RESULT=10\nFor x = 7, evaluate 10 if x % 3 == 1 else -2.\n7 % 3 = 1\n1 == 1 is True\nWhat happens if you increase x by one?",
+    "provider": "llama3.2:latest · Devly checked",
+    "sources": [
+      {
+        "name": "Decisions",
+        "note": "Each comparison produces True or False. With and, both sides must hold. With or, one is enough."
+      }
+    ],
+    "elapsed": 731
+  },
+  {
+    "i": 11,
+    "expr": "10 if x % 3 == 1 else -2",
+    "expected": 10,
+    "arm": "M",
+    "status": 200,
+    "match": false,
+    "question": "What if x = 7 instead? Start your reply with RESULT= followed by the integer.",
+    "answer": "Which Python expression should I use? Please paste it in backticks with the new variable value.",
+    "provider": "Devly clarification",
+    "sources": [],
+    "elapsed": 0
+  },
+  {
+    "i": 11,
+    "expr": "10 if x % 3 == 1 else -2",
+    "expected": 10,
+    "arm": "H",
+    "status": 200,
+    "raw": "RESULT=10\n\nWhat happens when the remainder of the division of x by 3 is not 1?",
+    "match": true,
+    "question": "What if x = 7 instead? Start your reply with RESULT= followed by the integer.",
+    "answer": "RESULT=10\nFor x = 7, evaluate 10 if x % 3 == 1 else -2.\n7 % 3 = 1\n1 == 1 is True\nWhat happens if you increase x by one?",
+    "provider": "llama3.2:latest · Devly checked",
+    "sources": [
+      {
+        "name": "Decisions",
+        "note": "Each comparison produces True or False. With and, both sides must hold. With or, one is enough."
+      }
+    ],
+    "elapsed": 496
+  },
+  {
+    "i": 12,
+    "expr": "len(range(1,x,2))",
+    "expected": 5,
+    "arm": "H",
+    "status": 200,
+    "raw": "RESULT=5\n\nWhat happens to the stop value in the range function?",
+    "match": true,
+    "question": "What if x = 10 instead? Start your reply with RESULT= followed by the integer.",
+    "answer": "RESULT=5\nFor x = 10, evaluate len(range(1,x,2)).\nrange(1, 10, 2) contains 5 values (stop excluded)\nlen([1, 3, 5, 7, 9]) = 5\nWhat happens to the stop value in the range function?",
+    "provider": "llama3.2:latest · Devly checked",
+    "sources": [
+      {
+        "name": "Loops",
+        "note": "range(start, stop, step) includes start and excludes stop. Track the accumulator after every iteration."
+      }
+    ],
+    "elapsed": 400
+  },
+  {
+    "i": 12,
+    "expr": "len(range(1,x,2))",
+    "expected": 5,
+    "arm": "M",
+    "status": 200,
+    "match": false,
+    "question": "What if x = 10 instead? Start your reply with RESULT= followed by the integer.",
+    "answer": "Which Python expression should I use? Please paste it in backticks with the new variable value.",
+    "provider": "Devly clarification",
+    "sources": [],
+    "elapsed": 0
+  },
+  {
+    "i": 12,
+    "expr": "len(range(1,x,2))",
+    "expected": 5,
+    "arm": "E",
+    "status": 200,
+    "raw": "RESULT=5\n\nWhat happens to the stop value in the range function?",
+    "match": true,
+    "question": "The Python expression is len(range(1,x,2)). What if x = 10 instead? Start your reply with RESULT= followed by the integer.",
+    "answer": "RESULT=5\nFor x = 10, evaluate len(range(1,x,2)).\nrange(1, 10, 2) contains 5 values (stop excluded)\nlen([1, 3, 5, 7, 9]) = 5\nWhat happens to the stop value in the range function?",
+    "provider": "llama3.2:latest · Devly checked",
+    "sources": [
+      {
+        "name": "Loops",
+        "note": "range(start, stop, step) includes start and excludes stop. Track the accumulator after every iteration."
+      }
+    ],
+    "elapsed": 348
+  },
+  {
+    "i": 13,
+    "expr": "sum(range(x,0,-2))",
+    "expected": 16,
+    "arm": "E",
+    "status": 200,
+    "raw": "RESULT=16\n\nWhat happens to the value of the accumulator when the step is negative in the range function?",
+    "match": true,
+    "question": "The Python expression is sum(range(x,0,-2)). What if x = 7 instead? Start your reply with RESULT= followed by the integer.",
+    "answer": "RESULT=16\nFor x = 7, evaluate sum(range(x,0,-2)).\nrange(7, 0, -2) contains 4 values (stop excluded)\nsum([7, 5, 3, 1]) = 16\nWhat happens to the value of the accumulator when the step is negative in the range function?",
+    "provider": "llama3.2:latest · Devly checked",
+    "sources": [
+      {
+        "name": "Loops",
+        "note": "range(start, stop, step) includes start and excludes stop. Track the accumulator after every iteration."
+      }
+    ],
+    "elapsed": 532
+  },
+  {
+    "i": 13,
+    "expr": "sum(range(x,0,-2))",
+    "expected": 16,
+    "arm": "M",
+    "status": 200,
+    "match": false,
+    "question": "What if x = 7 instead? Start your reply with RESULT= followed by the integer.",
+    "answer": "Which Python expression should I use? Please paste it in backticks with the new variable value.",
+    "provider": "Devly clarification",
+    "sources": [],
+    "elapsed": 0
+  },
+  {
+    "i": 13,
+    "expr": "sum(range(x,0,-2))",
+    "expected": 16,
+    "arm": "H",
+    "status": 200,
+    "raw": "RESULT=16\n\nWhat happens to the value of the accumulator when the step is negative in the range function?",
+    "match": true,
+    "question": "What if x = 7 instead? Start your reply with RESULT= followed by the integer.",
+    "answer": "RESULT=16\nFor x = 7, evaluate sum(range(x,0,-2)).\nrange(7, 0, -2) contains 4 values (stop excluded)\nsum([7, 5, 3, 1]) = 16\nWhat happens to the value of the accumulator when the step is negative in the range function?",
+    "provider": "llama3.2:latest · Devly checked",
+    "sources": [
+      {
+        "name": "Loops",
+        "note": "range(start, stop, step) includes start and excludes stop. Track the accumulator after every iteration."
+      }
+    ],
+    "elapsed": 486
+  },
+  {
+    "i": 14,
+    "expr": "[9,7,3,1][x]",
+    "expected": 3,
+    "arm": "H",
+    "status": 200,
+    "raw": "RESULT=3\n\nWhat does it mean to exclude the stop index in a slice operation?",
+    "match": true,
+    "question": "What if x = -2 instead? Start your reply with RESULT= followed by the integer.",
+    "answer": "RESULT=3\nFor x = -2, evaluate [9,7,3,1][x].\nitem at zero-based index 2 = 3\nWhat does it mean to exclude the stop index in a slice operation?",
+    "provider": "llama3.2:latest · Devly checked",
+    "sources": [
+      {
+        "name": "Lists",
+        "note": "Indexes start at zero. A slice excludes the stop index. Negative indexes count backwards from the end."
+      }
+    ],
+    "elapsed": 515
+  },
+  {
+    "i": 14,
+    "expr": "[9,7,3,1][x]",
+    "expected": 3,
+    "arm": "M",
+    "status": 200,
+    "match": false,
+    "question": "What if x = -2 instead? Start your reply with RESULT= followed by the integer.",
+    "answer": "Which Python expression should I use? Please paste it in backticks with the new variable value.",
+    "provider": "Devly clarification",
+    "sources": [],
+    "elapsed": 0
+  },
+  {
+    "i": 14,
+    "expr": "[9,7,3,1][x]",
+    "expected": 3,
+    "arm": "E",
+    "status": 200,
+    "raw": "RESULT=3\n\nWhat happens when you use a negative index in a slice operation, and how does it affect the resulting index in the list?",
+    "match": true,
+    "question": "The Python expression is [9,7,3,1][x]. What if x = -2 instead? Start your reply with RESULT= followed by the integer.",
+    "answer": "RESULT=3\nFor x = -2, evaluate [9,7,3,1][x].\nitem at zero-based index 2 = 3\nWhat happens when you use a negative index in a slice operation, and how does it affect the resulting index in the list?",
+    "provider": "llama3.2:latest · Devly checked",
+    "sources": [
+      {
+        "name": "Lists",
+        "note": "Indexes start at zero. A slice excludes the stop index. Negative indexes count backwards from the end."
+      }
+    ],
+    "elapsed": 640
+  },
+  {
+    "i": 15,
+    "expr": "[x+5,x*2][1]",
+    "expected": 12,
+    "arm": "E",
+    "status": 200,
+    "raw": "RESULT=12\n\nWhat happens when you try to access the second element of a list using a negative index?",
+    "match": true,
+    "question": "The Python expression is [x+5,x*2][1]. What if x = 6 instead? Start your reply with RESULT= followed by the integer.",
+    "answer": "RESULT=12\nFor x = 6, evaluate [x+5,x*2][1].\n6 + 5 = 11\n6 * 2 = 12\nitem at zero-based index 1 = 12\nWhat happens when you try to access the second element of a list using a negative index?",
+    "provider": "llama3.2:latest · Devly checked",
+    "sources": [
+      {
+        "name": "Lists",
+        "note": "Indexes start at zero. A slice excludes the stop index. Negative indexes count backwards from the end."
+      }
+    ],
+    "elapsed": 552
+  },
+  {
+    "i": 15,
+    "expr": "[x+5,x*2][1]",
+    "expected": 12,
+    "arm": "M",
+    "status": 200,
+    "match": false,
+    "question": "What if x = 6 instead? Start your reply with RESULT= followed by the integer.",
+    "answer": "Which Python expression should I use? Please paste it in backticks with the new variable value.",
+    "provider": "Devly clarification",
+    "sources": [],
+    "elapsed": 0
+  },
+  {
+    "i": 15,
+    "expr": "[x+5,x*2][1]",
+    "expected": 12,
+    "arm": "H",
+    "status": 200,
+    "raw": "RESULT=12\n\nWhat happens when you try to access the second element of a list using a negative index?",
+    "match": true,
+    "question": "What if x = 6 instead? Start your reply with RESULT= followed by the integer.",
+    "answer": "RESULT=12\nFor x = 6, evaluate [x+5,x*2][1].\n6 + 5 = 11\n6 * 2 = 12\nitem at zero-based index 1 = 12\nWhat happens when you try to access the second element of a list using a negative index?",
+    "provider": "llama3.2:latest · Devly checked",
+    "sources": [
+      {
+        "name": "Lists",
+        "note": "Indexes start at zero. A slice excludes the stop index. Negative indexes count backwards from the end."
+      }
+    ],
+    "elapsed": 515
+  }
+]

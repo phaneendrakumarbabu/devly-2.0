@@ -1,0 +1,274 @@
+[
+  {
+    "expr": "x % 5",
+    "expected": 3,
+    "keep": true,
+    "status": 200,
+    "correct": true,
+    "question": "Change x to 18. What does that same expression return now? Start your reply with RESULT= followed by the integer.",
+    "answer": "RESULT= 3\n\nThis is because the expression x % 5 is evaluating the remainder of 18 divided by 5, which is 3. \n\nCheck: Does the expression x % 5 return the remainder of the division of x by 5?",
+    "provider": "llama3.2:latest",
+    "sources": [
+      {
+        "name": "Expressions",
+        "note": "Python evaluates multiplication before addition. Use // for whole-number division and % for the remainder."
+      }
+    ],
+    "elapsed": 2004
+  },
+  {
+    "expr": "x % 5",
+    "expected": 3,
+    "keep": false,
+    "status": 200,
+    "correct": false,
+    "question": "Change x to 18. What does that same expression return now? Start your reply with RESULT= followed by the integer.",
+    "answer": "RESULT=36\n\nThe expression is still evaluating multiplication before addition. Since x is now 18, the expression becomes 18 * 18 + 18. First, 18 * 18 is calculated, which equals 324. Then, 324 is added to 18, resulting in 342.",
+    "provider": "llama3.2:latest",
+    "sources": [
+      {
+        "name": "Expressions",
+        "note": "Python evaluates multiplication before addition. Use // for whole-number division and % for the remainder."
+      }
+    ],
+    "elapsed": 1945
+  },
+  {
+    "expr": "x // 4",
+    "expected": 4,
+    "keep": false,
+    "status": 200,
+    "correct": false,
+    "question": "Change x to 18. What does that same expression return now? Start your reply with RESULT= followed by the integer.",
+    "answer": "RESULT=36\n\nThis is because the expression 18 * 2 + 8 is evaluated as follows: first, 18 is multiplied by 2, resulting in 36, and then 8 is added to it, resulting in 44.",
+    "provider": "llama3.2:latest",
+    "sources": [
+      {
+        "name": "Expressions",
+        "note": "Python evaluates multiplication before addition. Use // for whole-number division and % for the remainder."
+      }
+    ],
+    "elapsed": 1538
+  },
+  {
+    "expr": "x // 4",
+    "expected": 4,
+    "keep": true,
+    "status": 200,
+    "correct": false,
+    "question": "Change x to 18. What does that same expression return now? Start your reply with RESULT= followed by the integer.",
+    "answer": "RESULT=15\n\nThis is because the expression x // 4 is performing whole-number division, which discards the remainder. When x is 18, the result of 18 // 4 is 4, but the remainder is 2. Since the division operator // discards the remainder, the result is 4.",
+    "provider": "llama3.2:latest",
+    "sources": [
+      {
+        "name": "Expressions",
+        "note": "Python evaluates multiplication before addition. Use // for whole-number division and % for the remainder."
+      }
+    ],
+    "elapsed": 2090
+  },
+  {
+    "expr": "x + 12 if x > 17 else 0",
+    "expected": 30,
+    "keep": true,
+    "status": 200,
+    "correct": false,
+    "question": "Change x to 18. What does that same expression return now? Start your reply with RESULT= followed by the integer.",
+    "answer": "RESULT=18\n\nThis is because the expression is still evaluating to 0, since 18 is not greater than 17.\n\nCheck: Is the expression still evaluating to 0 when x is 18?",
+    "provider": "llama3.2:latest",
+    "sources": [
+      {
+        "name": "Expressions",
+        "note": "Python evaluates multiplication before addition. Use // for whole-number division and % for the remainder."
+      }
+    ],
+    "elapsed": 1378
+  },
+  {
+    "expr": "x + 12 if x > 17 else 0",
+    "expected": 30,
+    "keep": false,
+    "status": 200,
+    "correct": false,
+    "question": "Change x to 18. What does that same expression return now? Start your reply with RESULT= followed by the integer.",
+    "answer": "RESULT=36\n\nThis is because the expression 18 * 2 + 8 now evaluates to 36, since the multiplication is done first.",
+    "provider": "llama3.2:latest",
+    "sources": [
+      {
+        "name": "Expressions",
+        "note": "Python evaluates multiplication before addition. Use // for whole-number division and % for the remainder."
+      }
+    ],
+    "elapsed": 956
+  },
+  {
+    "expr": "1 if x % 2 == 0 else 0",
+    "expected": 1,
+    "keep": false,
+    "status": 200,
+    "correct": false,
+    "question": "Change x to 18. What does that same expression return now? Start your reply with RESULT= followed by the integer.",
+    "answer": "RESULT=36\n\nThis is because the expression 18 * 2 + 8 is evaluated as follows: first, 18 is multiplied by 2, resulting in 36, and then 8 is added to it, resulting in 44.",
+    "provider": "llama3.2:latest",
+    "sources": [
+      {
+        "name": "Expressions",
+        "note": "Python evaluates multiplication before addition. Use // for whole-number division and % for the remainder."
+      }
+    ],
+    "elapsed": 1560
+  },
+  {
+    "expr": "1 if x % 2 == 0 else 0",
+    "expected": 1,
+    "keep": true,
+    "status": 200,
+    "correct": true,
+    "question": "Change x to 18. What does that same expression return now? Start your reply with RESULT= followed by the integer.",
+    "answer": "RESULT=1\n\nThis is because 18 is an even number, and the expression returns 1 if the condition is true.\n\nCheck: Is the expression using the modulus operator correctly?",
+    "provider": "llama3.2:latest",
+    "sources": [
+      {
+        "name": "Expressions",
+        "note": "Python evaluates multiplication before addition. Use // for whole-number division and % for the remainder."
+      }
+    ],
+    "elapsed": 1228
+  },
+  {
+    "expr": "len(range(10,x))",
+    "expected": 8,
+    "keep": true,
+    "status": 200,
+    "correct": false,
+    "question": "Change x to 18. What does that same expression return now? Start your reply with RESULT= followed by the integer.",
+    "answer": "RESULT= len(range(10,18))\n\nThis is because the range function in Python generates numbers up to but not including the end value. So when x is 18, the range function will generate numbers from 10 to 17, which is 8 numbers.\n\nCheck: Is the range function inclusive or exclusive of the end value?",
+    "provider": "llama3.2:latest",
+    "sources": [
+      {
+        "name": "Expressions",
+        "note": "Python evaluates multiplication before addition. Use // for whole-number division and % for the remainder."
+      }
+    ],
+    "elapsed": 2197
+  },
+  {
+    "expr": "len(range(10,x))",
+    "expected": 8,
+    "keep": false,
+    "status": 200,
+    "correct": false,
+    "question": "Change x to 18. What does that same expression return now? Start your reply with RESULT= followed by the integer.",
+    "answer": "RESULT=36\n\nThis is because the expression 18 * 3 + 12 now evaluates to 18 * (3 + 12/3) = 18 * (3 + 4) = 18 * 7 = 126.",
+    "provider": "llama3.2:latest",
+    "sources": [
+      {
+        "name": "Expressions",
+        "note": "Python evaluates multiplication before addition. Use // for whole-number division and % for the remainder."
+      }
+    ],
+    "elapsed": 1613
+  },
+  {
+    "expr": "sum(range(x-2,x))",
+    "expected": 33,
+    "keep": false,
+    "status": 200,
+    "correct": false,
+    "question": "Change x to 18. What does that same expression return now? Start your reply with RESULT= followed by the integer.",
+    "answer": "RESULT=36\n\nThis is because the expression 18 * 2 + 8 now evaluates to 36, since the multiplication is done before the addition.",
+    "provider": "llama3.2:latest",
+    "sources": [
+      {
+        "name": "Expressions",
+        "note": "Python evaluates multiplication before addition. Use // for whole-number division and % for the remainder."
+      }
+    ],
+    "elapsed": 959
+  },
+  {
+    "expr": "sum(range(x-2,x))",
+    "expected": 33,
+    "keep": true,
+    "status": 200,
+    "correct": false,
+    "question": "Change x to 18. What does that same expression return now? Start your reply with RESULT= followed by the integer.",
+    "answer": "RESULT= sum(range(16,18))\n\nThis works because the range function generates numbers from 16 to 17, and then the sum function adds them together.\n\nCheck: Is the range function inclusive of the end value?",
+    "provider": "llama3.2:latest",
+    "sources": [
+      {
+        "name": "Expressions",
+        "note": "Python evaluates multiplication before addition. Use // for whole-number division and % for the remainder."
+      }
+    ],
+    "elapsed": 1467
+  },
+  {
+    "expr": "[4,8,12][x-17]",
+    "expected": 8,
+    "keep": true,
+    "status": 200,
+    "correct": false,
+    "question": "Change x to 18. What does that same expression return now? Start your reply with RESULT= followed by the integer.",
+    "answer": "RESULT=12\n\nThe expression [4,8,12][x-17] is using array indexing, where the index is x-17. When x is 18, x-17 is 1. So, the expression returns 8.\n\nCheck: Is the expression using array indexing correctly?",
+    "provider": "llama3.2:latest",
+    "sources": [
+      {
+        "name": "Expressions",
+        "note": "Python evaluates multiplication before addition. Use // for whole-number division and % for the remainder."
+      }
+    ],
+    "elapsed": 1933
+  },
+  {
+    "expr": "[4,8,12][x-17]",
+    "expected": 8,
+    "keep": false,
+    "status": 200,
+    "correct": false,
+    "question": "Change x to 18. What does that same expression return now? Start your reply with RESULT= followed by the integer.",
+    "answer": "RESULT=36\n\nThis is because the expression 18 * 2 + 8 now evaluates to 36, since the multiplication is done first.",
+    "provider": "llama3.2:latest",
+    "sources": [
+      {
+        "name": "Expressions",
+        "note": "Python evaluates multiplication before addition. Use // for whole-number division and % for the remainder."
+      }
+    ],
+    "elapsed": 1043
+  },
+  {
+    "expr": "[x,10,20][0]",
+    "expected": 18,
+    "keep": false,
+    "status": 200,
+    "correct": false,
+    "question": "Change x to 18. What does that same expression return now? Start your reply with RESULT= followed by the integer.",
+    "answer": "RESULT=36\n\nThis is because the original expression was 2 * x + 5. Now that x is 18, we can substitute that value in and calculate the result: 2 * 18 + 5 = 36.",
+    "provider": "llama3.2:latest",
+    "sources": [
+      {
+        "name": "Expressions",
+        "note": "Python evaluates multiplication before addition. Use // for whole-number division and % for the remainder."
+      }
+    ],
+    "elapsed": 1449
+  },
+  {
+    "expr": "[x,10,20][0]",
+    "expected": 18,
+    "keep": true,
+    "status": 200,
+    "correct": true,
+    "question": "Change x to 18. What does that same expression return now? Start your reply with RESULT= followed by the integer.",
+    "answer": "RESULT=18\n\nThis is because the expression is using array indexing, where the first element of the array is at index 0. Since x is 18, the expression returns the first element of the array, which is 18.\n\nCheck: Is the expression using array indexing or is it using the multiplication operator?",
+    "provider": "llama3.2:latest",
+    "sources": [
+      {
+        "name": "Expressions",
+        "note": "Python evaluates multiplication before addition. Use // for whole-number division and % for the remainder."
+      }
+    ],
+    "elapsed": 2030
+  }
+]

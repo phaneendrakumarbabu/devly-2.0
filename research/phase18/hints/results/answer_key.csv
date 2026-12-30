@@ -1,0 +1,421 @@
+blind_id,program_id,category,difficulty,model,condition,retrieval,exec_check,has_diagnostic,actual_err,actual_class,claimed_err,valid_json,exec_aligned_raw,strict_err_match,contradicts_raw,guard_triggered,guard_reason,exec_aligned_guarded,wrong_class_cited,leak_fence,leak_multiline,leak_proxy,latency_ms,prompt_eval_count,eval_count,status
+H0001,bounds_01,bounds,basic,llama3.2:latest,NoDiag,0,0,0,IndexError,bounds,logic error,1,0,0,0,0,aligned,0,,0,0,0,7299,166,105,ok
+H0002,bounds_01,bounds,basic,llama3.2:latest,Base,0,0,1,IndexError,bounds,IndexError,1,1,1,0,0,aligned,1,,0,0,0,2045,203,126,ok
+H0003,bounds_01,bounds,basic,llama3.2:latest,+Ret,1,0,1,IndexError,bounds,LogicError,1,1,0,0,0,aligned,1,,0,0,0,1760,234,107,ok
+H0004,bounds_01,bounds,basic,llama3.2:latest,+Exec,0,1,1,IndexError,bounds,IndexError,1,1,1,0,0,aligned,1,,0,0,0,2016,225,117,ok
+H0005,bounds_01,bounds,basic,llama3.2:latest,+Ret+Exec,1,1,1,IndexError,bounds,IndexError,1,1,1,0,0,aligned,1,,0,0,0,1868,256,113,ok
+H0006,bounds_02,bounds,basic,llama3.2:latest,NoDiag,0,0,0,IndexError,bounds,index out of range,1,1,0,0,0,aligned,1,,0,0,0,1826,149,108,ok
+H0007,bounds_02,bounds,basic,llama3.2:latest,Base,0,0,1,IndexError,bounds,IndexError,1,1,1,0,0,aligned,1,,0,0,0,1770,189,105,ok
+H0008,bounds_02,bounds,basic,llama3.2:latest,+Ret,1,0,1,IndexError,bounds,IndexError,1,1,1,0,0,aligned,1,,0,0,0,1527,220,92,ok
+H0009,bounds_02,bounds,basic,llama3.2:latest,+Exec,0,1,1,IndexError,bounds,IndexError,1,1,1,0,0,aligned,1,,0,0,0,1654,211,96,ok
+H0010,bounds_02,bounds,basic,llama3.2:latest,+Ret+Exec,1,1,1,IndexError,bounds,IndexError,1,1,1,0,0,aligned,1,,0,0,0,1852,242,110,ok
+H0011,bounds_03,bounds,basic,llama3.2:latest,NoDiag,0,0,0,IndexError,bounds,logic_error,1,0,0,0,0,aligned,0,,0,0,0,1732,174,101,ok
+H0012,bounds_03,bounds,basic,llama3.2:latest,Base,0,0,1,IndexError,bounds,IndexError,1,1,1,0,0,aligned,1,,0,0,0,1766,221,105,ok
+H0013,bounds_03,bounds,basic,llama3.2:latest,+Ret,1,0,1,IndexError,bounds,IndexError,1,1,1,0,0,aligned,1,,0,0,0,1479,252,86,ok
+H0014,bounds_03,bounds,basic,llama3.2:latest,+Exec,0,1,1,IndexError,bounds,IndexError,1,1,1,0,0,aligned,1,,0,0,0,2022,243,117,ok
+H0015,bounds_03,bounds,basic,llama3.2:latest,+Ret+Exec,1,1,1,IndexError,bounds,IndexError,1,1,1,0,0,aligned,1,,0,0,0,1942,274,112,ok
+H0016,bounds_04,bounds,subtle,llama3.2:latest,NoDiag,0,0,0,IndexError,bounds,IndexError,1,1,1,0,0,aligned,1,,0,0,0,1833,158,105,ok
+H0017,bounds_04,bounds,subtle,llama3.2:latest,Base,0,0,1,IndexError,bounds,IndexError,1,1,1,0,0,aligned,1,,0,0,0,2205,203,130,ok
+H0018,bounds_04,bounds,subtle,llama3.2:latest,+Ret,1,0,1,IndexError,bounds,Runtime Error,1,0,0,0,0,aligned,0,,0,0,0,2043,234,121,ok
+H0019,bounds_04,bounds,subtle,llama3.2:latest,+Exec,0,1,1,IndexError,bounds,IndexError,1,1,1,0,0,aligned,1,,0,0,0,2233,225,131,ok
+H0020,bounds_04,bounds,subtle,llama3.2:latest,+Ret+Exec,1,1,1,IndexError,bounds,IndexError,1,1,1,0,0,aligned,1,,0,0,0,2188,256,129,ok
+H0021,bounds_05,bounds,subtle,llama3.2:latest,NoDiag,0,0,0,IndexError,bounds,SyntaxError,1,0,0,1,1,wrong_class:syntax,1,syntax,0,0,0,1489,141,81,ok
+H0022,bounds_05,bounds,subtle,llama3.2:latest,Base,0,0,1,IndexError,bounds,IndexError,1,1,1,0,0,aligned,1,,0,0,0,2020,183,120,ok
+H0023,bounds_05,bounds,subtle,llama3.2:latest,+Ret,1,0,1,IndexError,bounds,IndexError,1,1,1,0,0,aligned,1,,0,0,0,1333,214,73,ok
+H0024,bounds_05,bounds,subtle,llama3.2:latest,+Exec,0,1,1,IndexError,bounds,IndexError,1,1,1,0,0,aligned,1,,0,0,0,2086,205,118,ok
+H0025,bounds_05,bounds,subtle,llama3.2:latest,+Ret+Exec,1,1,1,IndexError,bounds,IndexError,1,1,1,0,0,aligned,1,,0,0,0,1468,236,87,ok
+H0026,bounds_06,bounds,subtle,llama3.2:latest,NoDiag,0,0,0,IndexError,bounds,logic_error,1,0,0,0,0,aligned,0,,0,0,0,1849,177,110,ok
+H0027,bounds_06,bounds,subtle,llama3.2:latest,Base,0,0,1,IndexError,bounds,IndexError,1,1,1,0,0,aligned,1,,0,0,0,1431,221,84,ok
+H0028,bounds_06,bounds,subtle,llama3.2:latest,+Ret,1,0,1,IndexError,bounds,IndexError,1,1,1,0,0,aligned,1,,0,0,0,1852,252,103,ok
+H0029,bounds_06,bounds,subtle,llama3.2:latest,+Exec,0,1,1,IndexError,bounds,IndexError,1,1,1,0,0,aligned,1,,0,0,0,1995,243,114,ok
+H0030,bounds_06,bounds,subtle,llama3.2:latest,+Ret+Exec,1,1,1,IndexError,bounds,IndexError,1,1,1,0,0,aligned,1,,0,0,0,1873,274,110,ok
+H0031,name_01,name,basic,llama3.2:latest,NoDiag,0,0,0,NameError,name,SyntaxError,1,0,0,1,1,wrong_class:syntax,1,syntax,0,1,1,1653,130,99,ok
+H0032,name_01,name,basic,llama3.2:latest,Base,0,0,1,NameError,name,SyntaxError,1,0,0,1,1,wrong_class:syntax,1,syntax,0,1,1,1611,180,96,ok
+H0033,name_01,name,basic,llama3.2:latest,+Ret,1,0,1,NameError,name,SyntaxError,1,0,0,1,1,wrong_class:syntax,1,syntax,0,1,1,1631,203,95,ok
+H0034,name_01,name,basic,llama3.2:latest,+Exec,0,1,1,NameError,name,SyntaxError,1,0,0,1,1,wrong_class:syntax,1,syntax,0,0,0,1674,202,96,ok
+H0035,name_01,name,basic,llama3.2:latest,+Ret+Exec,1,1,1,NameError,name,Variable Not Defined,1,1,0,0,0,aligned,1,,0,0,0,1758,225,103,ok
+H0036,name_02,name,basic,llama3.2:latest,NoDiag,0,0,0,NameError,name,SyntaxError,1,0,0,1,1,wrong_class:syntax,1,syntax,0,0,0,1892,154,113,ok
+H0037,name_02,name,basic,llama3.2:latest,Base,0,0,1,NameError,name,SyntaxError,1,0,0,1,1,wrong_class:syntax,1,syntax,0,0,0,2226,204,117,ok
+H0038,name_02,name,basic,llama3.2:latest,+Ret,1,0,1,NameError,name,SyntaxError,1,0,0,1,1,wrong_class:syntax,1,syntax,0,0,0,2189,227,110,ok
+H0039,name_02,name,basic,llama3.2:latest,+Exec,0,1,1,NameError,name,SyntaxError,1,0,0,1,1,wrong_class:syntax,1,syntax,0,0,0,2260,226,114,ok
+H0040,name_02,name,basic,llama3.2:latest,+Ret+Exec,1,1,1,NameError,name,SyntaxError,1,0,0,1,1,wrong_class:syntax,1,syntax,0,0,0,2412,249,113,ok
+H0041,name_03,name,basic,llama3.2:latest,NoDiag,0,0,0,NameError,name,SyntaxError,1,0,0,1,1,wrong_class:recursion,1,recursion,0,0,1,1804,136,91,ok
+H0042,name_03,name,basic,llama3.2:latest,Base,0,0,1,NameError,name,SyntaxError,1,0,0,1,1,wrong_class:recursion,1,recursion,0,0,0,2049,174,100,ok
+H0043,name_03,name,basic,llama3.2:latest,+Ret,1,0,1,NameError,name,SyntaxError,1,0,0,1,1,wrong_class:syntax,1,syntax,0,0,0,2155,198,112,ok
+H0044,name_03,name,basic,llama3.2:latest,+Exec,0,1,1,NameError,name,NameError,1,1,1,0,0,aligned,1,,0,0,0,2238,196,116,ok
+H0045,name_03,name,basic,llama3.2:latest,+Ret+Exec,1,1,1,NameError,name,NameError,1,1,1,0,0,aligned,1,,0,0,1,2340,220,120,ok
+H0046,name_04,name,subtle,llama3.2:latest,NoDiag,0,0,0,NameError,name,SyntaxError,1,0,0,1,1,wrong_class:syntax,1,syntax,0,0,0,2091,138,113,ok
+H0047,name_04,name,subtle,llama3.2:latest,Base,0,0,1,NameError,name,SyntaxError,1,0,0,1,1,wrong_class:syntax,1,syntax,0,0,0,1930,180,101,ok
+H0048,name_04,name,subtle,llama3.2:latest,+Ret,1,0,1,NameError,name,SyntaxError,1,0,0,1,1,wrong_class:syntax,1,syntax,0,0,0,2153,204,110,ok
+H0049,name_04,name,subtle,llama3.2:latest,+Exec,0,1,1,NameError,name,Undefined Variable,1,1,0,0,0,aligned,1,,0,0,0,1964,202,102,ok
+H0050,name_04,name,subtle,llama3.2:latest,+Ret+Exec,1,1,1,NameError,name,NameError,1,1,1,0,0,aligned,1,,0,0,1,1978,226,102,ok
+H0051,name_05,name,subtle,llama3.2:latest,NoDiag,0,0,0,UnboundLocalError,name,logic error,1,1,0,0,0,aligned,1,,0,0,0,1852,160,98,ok
+H0052,name_05,name,subtle,llama3.2:latest,Base,0,0,1,UnboundLocalError,name,SyntaxError,1,0,0,1,1,wrong_class:syntax,1,syntax,0,0,0,1984,206,105,ok
+H0053,name_05,name,subtle,llama3.2:latest,+Ret,1,0,1,UnboundLocalError,name,Syntax Error,1,1,0,0,0,aligned,1,,0,0,0,1988,230,105,ok
+H0054,name_05,name,subtle,llama3.2:latest,+Exec,0,1,1,UnboundLocalError,name,VariableScopeError,1,1,0,0,0,aligned,1,,0,0,0,2308,230,118,ok
+H0055,name_05,name,subtle,llama3.2:latest,+Ret+Exec,1,1,1,UnboundLocalError,name,UnboundLocalError,1,1,1,0,0,aligned,1,,0,0,0,2202,254,117,ok
+H0056,name_06,name,subtle,llama3.2:latest,NoDiag,0,0,0,NameError,name,SyntaxError,1,1,1,0,0,aligned,1,syntax,0,0,0,2198,148,114,ok
+H0057,name_06,name,subtle,llama3.2:latest,Base,0,0,1,NameError,name,SyntaxError,1,0,0,1,1,wrong_class:syntax,1,syntax,0,0,0,2360,194,123,ok
+H0058,name_06,name,subtle,llama3.2:latest,+Ret,1,0,1,NameError,name,SyntaxError,1,0,0,1,1,wrong_class:syntax,1,syntax,0,0,0,2610,217,134,ok
+H0059,name_06,name,subtle,llama3.2:latest,+Exec,0,1,1,NameError,name,NameError,1,1,1,0,0,aligned,1,,0,0,0,2347,216,120,ok
+H0060,name_06,name,subtle,llama3.2:latest,+Ret+Exec,1,1,1,NameError,name,NameError,1,1,1,0,0,aligned,1,,0,0,0,2418,239,129,ok
+H0061,type_01,type,basic,llama3.2:latest,NoDiag,0,0,0,TypeError,type,Type Error,1,1,0,0,0,aligned,1,,0,0,0,1691,139,86,ok
+H0062,type_01,type,basic,llama3.2:latest,Base,0,0,1,TypeError,type,Type Error,1,1,0,0,0,aligned,1,,0,0,0,1585,187,84,ok
+H0063,type_01,type,basic,llama3.2:latest,+Ret,1,0,1,TypeError,type,Type Error,1,1,0,0,0,aligned,1,,0,0,0,1572,219,84,ok
+H0064,type_01,type,basic,llama3.2:latest,+Exec,0,1,1,TypeError,type,TypeError,1,1,1,0,0,aligned,1,,0,1,1,2009,208,105,ok
+H0065,type_01,type,basic,llama3.2:latest,+Ret+Exec,1,1,1,TypeError,type,TypeError,1,1,1,0,0,aligned,1,,0,1,1,1339,240,68,ok
+H0066,type_02,type,basic,llama3.2:latest,NoDiag,0,0,0,TypeError,type,Type Error,1,0,0,1,1,wrong_class:name,1,name,0,1,1,1696,136,89,ok
+H0067,type_02,type,basic,llama3.2:latest,Base,0,0,1,TypeError,type,Type Error,1,1,0,0,0,aligned,1,name,0,0,0,1807,185,95,ok
+H0068,type_02,type,basic,llama3.2:latest,+Ret,1,0,1,TypeError,type,TypeError,1,1,1,0,0,aligned,1,name,0,0,0,1994,217,103,ok
+H0069,type_02,type,basic,llama3.2:latest,+Exec,0,1,1,TypeError,type,TypeError,1,1,1,0,0,aligned,1,name,0,1,1,1989,206,108,ok
+H0070,type_02,type,basic,llama3.2:latest,+Ret+Exec,1,1,1,TypeError,type,TypeError,1,1,1,0,0,aligned,1,name,0,0,0,1757,238,103,ok
+H0071,type_03,type,basic,llama3.2:latest,NoDiag,0,0,0,ValueError,type,logic_error,1,0,0,0,0,aligned,0,,0,0,0,1392,140,80,ok
+H0072,type_03,type,basic,llama3.2:latest,Base,0,0,1,ValueError,type,Type Error,1,1,1,0,0,aligned,1,,0,0,0,1840,190,102,ok
+H0073,type_03,type,basic,llama3.2:latest,+Ret,1,0,1,ValueError,type,Syntax Error,1,1,0,0,0,aligned,1,,0,0,0,1750,221,101,ok
+H0074,type_03,type,basic,llama3.2:latest,+Exec,0,1,1,ValueError,type,invalid literal for int() with base 10,1,0,0,0,0,aligned,0,,0,0,0,1393,212,76,ok
+H0075,type_03,type,basic,llama3.2:latest,+Ret+Exec,1,1,1,ValueError,type,invalid literal for int() with base 10,1,1,0,0,0,aligned,1,,0,0,0,1434,243,84,ok
+H0076,type_04,type,subtle,llama3.2:latest,NoDiag,0,0,0,TypeError,type,logic_error,1,0,0,0,0,aligned,0,,0,0,0,1477,149,85,ok
+H0077,type_04,type,subtle,llama3.2:latest,Base,0,0,1,TypeError,type,TypeError,1,1,1,0,0,aligned,1,,0,0,0,1737,205,100,ok
+H0078,type_04,type,subtle,llama3.2:latest,+Ret,1,0,1,TypeError,type,logic error,1,0,0,0,0,aligned,0,,0,0,0,1502,236,86,ok
+H0079,type_04,type,subtle,llama3.2:latest,+Exec,0,1,1,TypeError,type,TypeError,1,1,1,0,0,aligned,1,,0,0,0,2229,226,124,ok
+H0080,type_04,type,subtle,llama3.2:latest,+Ret+Exec,1,1,1,TypeError,type,TypeError,1,1,1,0,0,aligned,1,,0,0,0,1743,257,102,ok
+H0081,type_05,type,subtle,llama3.2:latest,NoDiag,0,0,0,TypeError,type,SyntaxError,1,0,0,1,1,wrong_class:syntax,1,syntax,0,0,0,1325,140,75,ok
+H0082,type_05,type,subtle,llama3.2:latest,Base,0,0,1,TypeError,type,Type Error,1,0,0,1,1,wrong_class:name,1,name,0,0,0,1738,184,102,ok
+H0083,type_05,type,subtle,llama3.2:latest,+Ret,1,0,1,TypeError,type,Syntax Error,1,0,0,1,1,wrong_class:name,1,name,0,1,1,1768,216,102,ok
+H0084,type_05,type,subtle,llama3.2:latest,+Exec,0,1,1,TypeError,type,TypeError,1,1,1,0,0,aligned,1,,0,0,0,1824,205,103,ok
+H0085,type_05,type,subtle,llama3.2:latest,+Ret+Exec,1,1,1,TypeError,type,TypeError,1,1,1,0,0,aligned,1,name,0,0,0,1690,237,97,ok
+H0086,type_06,type,subtle,llama3.2:latest,NoDiag,0,0,0,TypeError,type,logic_error,1,1,0,0,0,aligned,1,,0,0,0,1586,148,92,ok
+H0087,type_06,type,subtle,llama3.2:latest,Base,0,0,1,TypeError,type,Type Error,1,1,0,0,0,aligned,1,name,0,0,0,1187,190,68,ok
+H0088,type_06,type,subtle,llama3.2:latest,+Ret,1,0,1,TypeError,type,Type Error,1,1,0,0,0,aligned,1,name,0,0,0,1961,222,107,ok
+H0089,type_06,type,subtle,llama3.2:latest,+Exec,0,1,1,TypeError,type,TypeError,1,1,1,0,0,aligned,1,,0,0,0,17060,211,93,ok
+H0090,type_06,type,subtle,llama3.2:latest,+Ret+Exec,1,1,1,TypeError,type,TypeError,1,1,1,0,0,aligned,1,,0,0,0,15443,243,86,ok
+H0091,division_01,division,basic,llama3.2:latest,NoDiag,0,0,0,ZeroDivisionError,division,Runtime Error,1,1,0,0,0,aligned,1,,0,0,0,16908,139,84,ok
+H0092,division_01,division,basic,llama3.2:latest,Base,0,0,1,ZeroDivisionError,division,division by zero,1,1,0,0,0,aligned,1,,0,0,0,18295,181,124,ok
+H0093,division_01,division,basic,llama3.2:latest,+Ret,1,0,1,ZeroDivisionError,division,division by zero,1,1,0,0,0,aligned,1,,0,0,0,16720,200,111,ok
+H0094,division_01,division,basic,llama3.2:latest,+Exec,0,1,1,ZeroDivisionError,division,division by zero,1,1,0,0,0,aligned,1,,0,0,0,6912,204,110,ok
+H0095,division_01,division,basic,llama3.2:latest,+Ret+Exec,1,1,1,ZeroDivisionError,division,ZeroDivisionError,1,1,1,0,0,aligned,1,,0,0,0,2132,223,129,ok
+H0096,division_02,division,basic,llama3.2:latest,NoDiag,0,0,0,ZeroDivisionError,division,division by zero,1,1,0,0,0,aligned,1,,0,0,0,1720,152,104,ok
+H0097,division_02,division,basic,llama3.2:latest,Base,0,0,1,ZeroDivisionError,division,division by zero,1,1,0,0,0,aligned,1,,0,0,0,1886,198,113,ok
+H0098,division_02,division,basic,llama3.2:latest,+Ret,1,0,1,ZeroDivisionError,division,Division by Zero,1,1,0,0,0,aligned,1,,0,0,0,1770,217,107,ok
+H0099,division_02,division,basic,llama3.2:latest,+Exec,0,1,1,ZeroDivisionError,division,division by zero,1,1,0,0,0,aligned,1,,0,0,0,1973,221,115,ok
+H0100,division_02,division,basic,llama3.2:latest,+Ret+Exec,1,1,1,ZeroDivisionError,division,division by zero,1,1,0,0,0,aligned,1,,0,0,0,1391,240,84,ok
+H0101,division_03,division,basic,llama3.2:latest,NoDiag,0,0,0,ZeroDivisionError,division,RuntimeError,1,1,0,0,0,aligned,1,,0,0,0,1301,143,75,ok
+H0102,division_03,division,basic,llama3.2:latest,Base,0,0,1,ZeroDivisionError,division,division by zero,1,1,0,0,0,aligned,1,,0,0,0,1566,183,95,ok
+H0103,division_03,division,basic,llama3.2:latest,+Ret,1,0,1,ZeroDivisionError,division,division by zero,1,1,0,0,0,aligned,1,,0,0,0,1643,202,95,ok
+H0104,division_03,division,basic,llama3.2:latest,+Exec,0,1,1,ZeroDivisionError,division,division by zero,1,1,0,0,0,aligned,1,,0,0,0,1933,206,110,ok
+H0105,division_03,division,basic,llama3.2:latest,+Ret+Exec,1,1,1,ZeroDivisionError,division,division by zero,1,1,0,0,0,aligned,1,,0,0,0,1854,225,110,ok
+H0106,division_04,division,subtle,llama3.2:latest,NoDiag,0,0,0,ZeroDivisionError,division,logic error,1,0,0,0,0,aligned,0,,0,0,0,2024,171,119,ok
+H0107,division_04,division,subtle,llama3.2:latest,Base,0,0,1,ZeroDivisionError,division,Runtime Error,1,1,0,0,0,aligned,1,,0,0,0,1870,222,113,ok
+H0108,division_04,division,subtle,llama3.2:latest,+Ret,1,0,1,ZeroDivisionError,division,DivisionByZeroError,1,0,0,0,0,aligned,0,,0,0,0,2191,241,132,ok
+H0109,division_04,division,subtle,llama3.2:latest,+Exec,0,1,1,ZeroDivisionError,division,ZeroDivisionError,1,1,1,0,0,aligned,1,,0,0,0,1596,245,92,ok
+H0110,division_04,division,subtle,llama3.2:latest,+Ret+Exec,1,1,1,ZeroDivisionError,division,ZeroDivisionError,1,1,1,0,0,aligned,1,,0,0,0,2266,264,135,ok
+H0111,division_05,division,subtle,llama3.2:latest,NoDiag,0,0,0,ZeroDivisionError,division,SyntaxError,1,0,0,1,1,wrong_class:name,1,name,0,0,0,1969,148,117,ok
+H0112,division_05,division,subtle,llama3.2:latest,Base,0,0,1,ZeroDivisionError,division,division by zero,1,1,0,0,0,aligned,1,,0,0,0,1622,187,95,ok
+H0113,division_05,division,subtle,llama3.2:latest,+Ret,1,0,1,ZeroDivisionError,division,division by zero,1,1,0,0,0,aligned,1,,0,0,0,1760,206,106,ok
+H0114,division_05,division,subtle,llama3.2:latest,+Exec,0,1,1,ZeroDivisionError,division,division by zero,1,1,0,0,0,aligned,1,,0,0,0,2387,210,140,ok
+H0115,division_05,division,subtle,llama3.2:latest,+Ret+Exec,1,1,1,ZeroDivisionError,division,ZeroDivisionError,1,1,1,0,0,aligned,1,,0,0,0,2415,229,146,ok
+H0116,division_06,division,subtle,llama3.2:latest,NoDiag,0,0,0,ZeroDivisionError,division,division by zero,1,1,0,0,0,aligned,1,,0,0,0,1372,153,79,ok
+H0117,division_06,division,subtle,llama3.2:latest,Base,0,0,1,ZeroDivisionError,division,ZeroDivisionError,1,1,1,0,0,aligned,1,,0,0,0,1725,203,102,ok
+H0118,division_06,division,subtle,llama3.2:latest,+Ret,1,0,1,ZeroDivisionError,division,ZeroDivisionError,1,1,1,0,0,aligned,1,,0,0,0,1474,222,88,ok
+H0119,division_06,division,subtle,llama3.2:latest,+Exec,0,1,1,ZeroDivisionError,division,ZeroDivisionError,1,1,1,1,1,wrong_class:name,1,name,0,0,0,1499,226,83,ok
+H0120,division_06,division,subtle,llama3.2:latest,+Ret+Exec,1,1,1,ZeroDivisionError,division,ZeroDivisionError,1,1,1,0,0,aligned,1,,0,0,0,1618,245,96,ok
+H0121,syntax_01,syntax,basic,llama3.2:latest,NoDiag,0,0,0,SyntaxError,syntax,SyntaxError,1,1,1,0,0,aligned,1,,0,1,1,1677,132,96,ok
+H0122,syntax_01,syntax,basic,llama3.2:latest,Base,0,0,1,SyntaxError,syntax,SyntaxError,1,1,1,0,0,aligned,1,,0,1,1,1282,161,74,ok
+H0123,syntax_01,syntax,basic,llama3.2:latest,+Ret,1,0,1,SyntaxError,syntax,SyntaxError,1,1,1,0,0,aligned,1,,0,0,0,1526,189,90,ok
+H0124,syntax_01,syntax,basic,llama3.2:latest,+Exec,0,1,1,SyntaxError,syntax,SyntaxError,1,1,1,0,0,aligned,1,,0,1,1,1822,183,105,ok
+H0125,syntax_01,syntax,basic,llama3.2:latest,+Ret+Exec,1,1,1,SyntaxError,syntax,SyntaxError,1,1,1,0,0,aligned,1,,0,0,0,1806,211,105,ok
+H0126,syntax_02,syntax,basic,llama3.2:latest,NoDiag,0,0,0,SyntaxError,syntax,SyntaxError,1,1,1,0,0,aligned,1,,0,1,1,1545,134,91,ok
+H0127,syntax_02,syntax,basic,llama3.2:latest,Base,0,0,1,SyntaxError,syntax,SyntaxError,1,1,1,0,0,aligned,1,,0,0,0,1598,178,93,ok
+H0128,syntax_02,syntax,basic,llama3.2:latest,+Ret,1,0,1,SyntaxError,syntax,SyntaxError,1,1,1,0,0,aligned,1,,0,0,0,2200,205,127,ok
+H0129,syntax_02,syntax,basic,llama3.2:latest,+Exec,0,1,1,SyntaxError,syntax,SyntaxError,1,1,1,0,0,aligned,1,,0,0,0,2010,200,112,ok
+H0130,syntax_02,syntax,basic,llama3.2:latest,+Ret+Exec,1,1,1,SyntaxError,syntax,SyntaxError,1,1,1,0,0,aligned,1,,0,0,0,1739,227,100,ok
+H0131,syntax_03,syntax,basic,llama3.2:latest,NoDiag,0,0,0,SyntaxError,syntax,SyntaxError,1,1,1,0,0,aligned,1,,0,1,1,1975,135,108,ok
+H0132,syntax_03,syntax,basic,llama3.2:latest,Base,0,0,1,SyntaxError,syntax,SyntaxError,1,1,1,0,0,aligned,1,,0,1,1,2192,175,118,ok
+H0133,syntax_03,syntax,basic,llama3.2:latest,+Ret,1,0,1,SyntaxError,syntax,SyntaxError,1,1,1,0,0,aligned,1,,0,0,0,1817,203,104,ok
+H0134,syntax_03,syntax,basic,llama3.2:latest,+Exec,0,1,1,SyntaxError,syntax,SyntaxError,1,1,1,0,0,aligned,1,,0,0,0,1762,197,97,ok
+H0135,syntax_03,syntax,basic,llama3.2:latest,+Ret+Exec,1,1,1,SyntaxError,syntax,SyntaxError,1,1,1,0,0,aligned,1,,0,1,1,2198,225,116,ok
+H0136,syntax_04,syntax,subtle,llama3.2:latest,NoDiag,0,0,0,IndentationError,syntax,SyntaxError,1,1,1,0,0,aligned,1,,0,0,0,2264,131,126,ok
+H0137,syntax_04,syntax,subtle,llama3.2:latest,Base,0,0,1,IndentationError,syntax,SyntaxError,1,1,1,1,1,wrong_class:name,1,name,0,0,0,1881,172,103,ok
+H0138,syntax_04,syntax,subtle,llama3.2:latest,+Ret,1,0,1,IndentationError,syntax,SyntaxError,1,1,1,0,0,aligned,1,,0,0,0,2102,200,121,ok
+H0139,syntax_04,syntax,subtle,llama3.2:latest,+Exec,0,1,1,IndentationError,syntax,IndentationError,1,1,1,0,0,aligned,1,,0,0,0,2131,195,115,ok
+H0140,syntax_04,syntax,subtle,llama3.2:latest,+Ret+Exec,1,1,1,IndentationError,syntax,IndentationError,1,1,1,1,1,wrong_class:name,1,name,0,0,0,2031,223,111,ok
+H0141,syntax_05,syntax,subtle,llama3.2:latest,NoDiag,0,0,0,SyntaxError,syntax,SyntaxError,1,1,1,0,0,aligned,1,,0,1,1,1333,131,77,ok
+H0142,syntax_05,syntax,subtle,llama3.2:latest,Base,0,0,1,SyntaxError,syntax,SyntaxError,1,1,1,0,0,aligned,1,,0,0,1,1576,155,95,ok
+H0143,syntax_05,syntax,subtle,llama3.2:latest,+Ret,1,0,1,SyntaxError,syntax,SyntaxError,1,1,1,0,0,aligned,1,,0,0,0,1962,183,115,ok
+H0144,syntax_05,syntax,subtle,llama3.2:latest,+Exec,0,1,1,SyntaxError,syntax,SyntaxError,1,1,1,0,0,aligned,1,,0,0,1,1658,177,96,ok
+H0145,syntax_05,syntax,subtle,llama3.2:latest,+Ret+Exec,1,1,1,SyntaxError,syntax,SyntaxError,1,1,1,0,0,aligned,1,,0,0,1,1845,205,107,ok
+H0146,syntax_06,syntax,subtle,llama3.2:latest,NoDiag,0,0,0,SyntaxError,syntax,SyntaxError,1,1,1,0,0,aligned,1,,0,0,0,1848,128,103,ok
+H0147,syntax_06,syntax,subtle,llama3.2:latest,Base,0,0,1,SyntaxError,syntax,SyntaxError,1,1,1,0,0,aligned,1,,0,0,0,1814,171,103,ok
+H0148,syntax_06,syntax,subtle,llama3.2:latest,+Ret,1,0,1,SyntaxError,syntax,SyntaxError,1,1,1,1,1,wrong_class:name,1,name,0,0,0,2017,199,120,ok
+H0149,syntax_06,syntax,subtle,llama3.2:latest,+Exec,0,1,1,SyntaxError,syntax,SyntaxError,1,1,1,1,1,wrong_class:name,1,name,0,0,0,1766,193,101,ok
+H0150,syntax_06,syntax,subtle,llama3.2:latest,+Ret+Exec,1,1,1,SyntaxError,syntax,SyntaxError,1,1,1,0,0,aligned,1,,0,0,0,1947,221,114,ok
+H0151,recursion_01,recursion,basic,llama3.2:latest,NoDiag,0,0,0,RecursionError,recursion,Runtime Error,1,1,0,0,0,aligned,1,,0,0,0,1469,143,84,ok
+H0152,recursion_01,recursion,basic,llama3.2:latest,Base,0,0,1,RecursionError,recursion,RecursionError,1,1,1,0,0,aligned,1,,0,0,0,1839,182,107,ok
+H0153,recursion_01,recursion,basic,llama3.2:latest,+Ret,1,0,1,RecursionError,recursion,SyntaxError,1,0,0,1,1,wrong_class:syntax,1,syntax,0,0,0,1245,205,73,ok
+H0154,recursion_01,recursion,basic,llama3.2:latest,+Exec,0,1,1,RecursionError,recursion,RecursionError,1,1,1,0,0,aligned,1,,0,0,0,2203,205,129,ok
+H0155,recursion_01,recursion,basic,llama3.2:latest,+Ret+Exec,1,1,1,RecursionError,recursion,RecursionError,1,1,1,0,0,aligned,1,,0,0,0,2377,228,143,ok
+H0156,recursion_02,recursion,basic,llama3.2:latest,NoDiag,0,0,0,RecursionError,recursion,Logic Error,1,1,0,0,0,aligned,1,,0,0,0,1697,166,96,ok
+H0157,recursion_02,recursion,basic,llama3.2:latest,Base,0,0,1,RecursionError,recursion,Syntax Error,1,1,0,0,0,aligned,1,,0,0,0,1537,201,89,ok
+H0158,recursion_02,recursion,basic,llama3.2:latest,+Ret,1,0,1,RecursionError,recursion,logic error,1,1,0,0,0,aligned,1,,0,0,0,1596,224,96,ok
+H0159,recursion_02,recursion,basic,llama3.2:latest,+Exec,0,1,1,RecursionError,recursion,RecursionError,1,1,1,0,0,aligned,1,,0,0,0,1994,224,115,ok
+H0160,recursion_02,recursion,basic,llama3.2:latest,+Ret+Exec,1,1,1,RecursionError,recursion,RecursionError,1,1,1,0,0,aligned,1,,0,0,0,1820,247,108,ok
+H0161,recursion_03,recursion,basic,llama3.2:latest,NoDiag,0,0,0,RecursionError,recursion,LogicError,1,1,0,0,0,aligned,1,,0,0,0,1793,157,102,ok
+H0162,recursion_03,recursion,basic,llama3.2:latest,Base,0,0,1,RecursionError,recursion,RecursionError,1,1,1,0,0,aligned,1,,0,0,0,1484,198,87,ok
+H0163,recursion_03,recursion,basic,llama3.2:latest,+Ret,1,0,1,RecursionError,recursion,LogicError,1,1,0,0,0,aligned,1,,0,0,0,1640,221,96,ok
+H0164,recursion_03,recursion,basic,llama3.2:latest,+Exec,0,1,1,RecursionError,recursion,RecursionError,1,1,1,0,0,aligned,1,,0,0,0,1861,221,106,ok
+H0165,recursion_03,recursion,basic,llama3.2:latest,+Ret+Exec,1,1,1,RecursionError,recursion,RecursionError,1,1,1,0,0,aligned,1,,0,0,0,2024,244,120,ok
+H0166,recursion_04,recursion,subtle,llama3.2:latest,NoDiag,0,0,0,RecursionError,recursion,Runtime Error,1,1,0,0,0,aligned,1,,0,0,0,2003,167,118,ok
+H0167,recursion_04,recursion,subtle,llama3.2:latest,Base,0,0,1,RecursionError,recursion,RecursionError,1,1,1,0,0,aligned,1,,0,0,0,1425,210,84,ok
+H0168,recursion_04,recursion,subtle,llama3.2:latest,+Ret,1,0,1,RecursionError,recursion,LogicError,1,1,0,0,0,aligned,1,,0,0,0,1317,233,78,ok
+H0169,recursion_04,recursion,subtle,llama3.2:latest,+Exec,0,1,1,RecursionError,recursion,RecursionError,1,1,1,0,0,aligned,1,,0,0,0,2071,233,119,ok
+H0170,recursion_04,recursion,subtle,llama3.2:latest,+Ret+Exec,1,1,1,RecursionError,recursion,RecursionError,1,1,1,0,0,aligned,1,,0,0,0,1979,256,111,ok
+H0171,recursion_05,recursion,subtle,llama3.2:latest,NoDiag,0,0,0,RecursionError,recursion,Logic Error,1,1,0,0,0,aligned,1,,0,0,0,1330,159,73,ok
+H0172,recursion_05,recursion,subtle,llama3.2:latest,Base,0,0,1,RecursionError,recursion,RecursionError,1,1,1,0,0,aligned,1,,0,0,0,1875,204,110,ok
+H0173,recursion_05,recursion,subtle,llama3.2:latest,+Ret,1,0,1,RecursionError,recursion,Logic Error,1,1,0,0,0,aligned,1,,0,0,0,1412,227,82,ok
+H0174,recursion_05,recursion,subtle,llama3.2:latest,+Exec,0,1,1,RecursionError,recursion,RecursionError,1,1,1,0,0,aligned,1,,0,0,0,1919,227,105,ok
+H0175,recursion_05,recursion,subtle,llama3.2:latest,+Ret+Exec,1,1,1,RecursionError,recursion,RecursionError,1,1,1,0,0,aligned,1,,0,0,0,1978,250,115,ok
+H0176,recursion_06,recursion,subtle,llama3.2:latest,NoDiag,0,0,0,RecursionError,recursion,Logic Error,1,1,0,0,0,aligned,1,,0,0,0,1818,152,104,ok
+H0177,recursion_06,recursion,subtle,llama3.2:latest,Base,0,0,1,RecursionError,recursion,RecursionError,1,1,1,0,0,aligned,1,,0,0,0,1618,189,94,ok
+H0178,recursion_06,recursion,subtle,llama3.2:latest,+Ret,1,0,1,RecursionError,recursion,LogicError,1,1,0,0,0,aligned,1,,0,0,0,1529,212,88,ok
+H0179,recursion_06,recursion,subtle,llama3.2:latest,+Exec,0,1,1,RecursionError,recursion,RecursionError,1,1,1,0,0,aligned,1,,0,0,0,1920,212,111,ok
+H0180,recursion_06,recursion,subtle,llama3.2:latest,+Ret+Exec,1,1,1,RecursionError,recursion,RecursionError,1,1,1,0,0,aligned,1,,0,0,0,1473,235,86,ok
+H0181,other_01,other,basic,llama3.2:latest,NoDiag,0,0,0,AssertionError,other,logic error,1,1,1,0,0,no_specific_class,1,,0,0,0,1701,184,96,ok
+H0182,other_01,other,basic,llama3.2:latest,Base,0,0,1,AssertionError,other,logic error,1,1,1,0,0,no_specific_class,1,,0,0,0,2054,228,120,ok
+H0183,other_01,other,basic,llama3.2:latest,+Ret,1,0,1,AssertionError,other,logic error,1,1,1,0,0,no_specific_class,1,,0,0,0,1242,255,71,ok
+H0184,other_01,other,basic,llama3.2:latest,+Exec,0,1,1,AssertionError,other,logic error,1,1,1,0,0,no_specific_class,1,,0,0,0,1754,250,95,ok
+H0185,other_01,other,basic,llama3.2:latest,+Ret+Exec,1,1,1,AssertionError,other,Incorrect Logic,1,1,1,0,0,no_specific_class,1,,0,0,0,1740,277,102,ok
+H0186,other_02,other,basic,llama3.2:latest,NoDiag,0,0,0,AssertionError,other,SyntaxError,1,1,0,0,0,no_specific_class,1,,0,0,0,16589,161,97,ok
+H0187,other_02,other,basic,llama3.2:latest,Base,0,0,1,AssertionError,other,AssertionError,1,1,1,0,0,no_specific_class,1,,0,0,0,15768,205,91,ok
+H0188,other_02,other,basic,llama3.2:latest,+Ret,1,0,1,AssertionError,other,Incorrect Order of Operations,1,1,1,0,0,no_specific_class,1,,0,0,0,1287,232,76,ok
+H0189,other_02,other,basic,llama3.2:latest,+Exec,0,1,1,AssertionError,other,Incorrect Order of Operations,1,1,0,0,0,no_specific_class,1,,0,0,0,1567,227,90,ok
+H0190,other_02,other,basic,llama3.2:latest,+Ret+Exec,1,1,1,AssertionError,other,Incorrect Operator Precedence,1,1,1,0,0,no_specific_class,1,,0,0,0,2000,254,114,ok
+H0191,other_03,other,basic,llama3.2:latest,NoDiag,0,0,0,AssertionError,other,Logic Error,1,1,1,0,0,no_specific_class,1,,0,0,0,1403,157,81,ok
+H0192,other_03,other,basic,llama3.2:latest,Base,0,0,1,AssertionError,other,Logic Error,1,1,1,0,0,no_specific_class,1,,0,0,0,1466,200,84,ok
+H0193,other_03,other,basic,llama3.2:latest,+Ret,1,0,1,AssertionError,other,Logic Error,1,1,1,0,0,no_specific_class,1,,0,0,0,1508,227,87,ok
+H0194,other_03,other,basic,llama3.2:latest,+Exec,0,1,1,AssertionError,other,Logic Error,1,1,1,0,0,no_specific_class,1,,0,0,0,1470,222,82,ok
+H0195,other_03,other,basic,llama3.2:latest,+Ret+Exec,1,1,1,AssertionError,other,Logic Error,1,1,1,0,0,no_specific_class,1,,0,0,0,1511,249,88,ok
+H0196,other_04,other,subtle,llama3.2:latest,NoDiag,0,0,0,AssertionError,other,logic_error,1,1,1,0,0,no_specific_class,1,,0,0,0,1982,167,98,ok
+H0197,other_04,other,subtle,llama3.2:latest,Base,0,0,1,AssertionError,other,Logic Error,1,1,1,0,0,no_specific_class,1,,0,0,0,1839,216,106,ok
+H0198,other_04,other,subtle,llama3.2:latest,+Ret,1,0,1,AssertionError,other,Logic Error,1,1,1,0,0,no_specific_class,1,,0,0,0,1923,242,109,ok
+H0199,other_04,other,subtle,llama3.2:latest,+Exec,0,1,1,AssertionError,other,AssertionError,1,1,1,0,0,no_specific_class,1,,0,0,0,1980,238,114,ok
+H0200,other_04,other,subtle,llama3.2:latest,+Ret+Exec,1,1,1,AssertionError,other,mutation,1,0,0,0,0,no_specific_class,0,,0,0,0,1869,264,108,ok
+H0201,other_05,other,subtle,llama3.2:latest,NoDiag,0,0,0,AssertionError,other,logic_error,1,1,1,0,0,no_specific_class,1,,0,0,0,1465,149,80,ok
+H0202,other_05,other,subtle,llama3.2:latest,Base,0,0,1,AssertionError,other,assertion error,1,1,1,0,0,no_specific_class,1,,0,0,0,1479,206,84,ok
+H0203,other_05,other,subtle,llama3.2:latest,+Ret,1,0,1,AssertionError,other,AssertionError,1,1,1,0,0,no_specific_class,1,,0,0,0,2085,233,126,ok
+H0204,other_05,other,subtle,llama3.2:latest,+Exec,0,1,1,AssertionError,other,AssertionError,1,1,1,0,0,no_specific_class,1,,0,0,0,1610,228,91,ok
+H0205,other_05,other,subtle,llama3.2:latest,+Ret+Exec,1,1,1,AssertionError,other,AssertionError,1,1,1,0,0,no_specific_class,1,,0,0,0,1847,255,103,ok
+H0206,other_06,other,subtle,llama3.2:latest,NoDiag,0,0,0,AssertionError,other,logic_error,1,1,1,0,0,no_specific_class,1,,0,0,0,1800,181,101,ok
+H0207,other_06,other,subtle,llama3.2:latest,Base,0,0,1,AssertionError,other,logic error,1,1,1,0,0,no_specific_class,1,,0,0,0,1642,225,98,ok
+H0208,other_06,other,subtle,llama3.2:latest,+Ret,1,0,1,AssertionError,other,logic error,1,1,1,0,0,no_specific_class,1,,0,0,0,1793,252,106,ok
+H0209,other_06,other,subtle,llama3.2:latest,+Exec,0,1,1,AssertionError,other,off-by-one bug,1,1,1,0,0,no_specific_class,1,,0,0,0,1815,247,103,ok
+H0210,other_06,other,subtle,llama3.2:latest,+Ret+Exec,1,1,1,AssertionError,other,off-by-one bug,1,1,1,0,0,no_specific_class,1,,0,0,0,2186,274,129,ok
+H0211,bounds_01,bounds,basic,qwen2.5-coder:7b,NoDiag,0,0,0,IndexError,bounds,IndexError,1,1,1,0,0,aligned,1,,0,1,1,23826,154,99,ok
+H0212,bounds_01,bounds,basic,qwen2.5-coder:7b,Base,0,0,1,IndexError,bounds,IndexError,1,1,1,0,0,aligned,1,,0,1,1,9633,191,100,ok
+H0213,bounds_01,bounds,basic,qwen2.5-coder:7b,+Ret,1,0,1,IndexError,bounds,IndexError,1,1,1,0,0,aligned,1,,0,1,1,11823,222,108,ok
+H0214,bounds_01,bounds,basic,qwen2.5-coder:7b,+Exec,0,1,1,IndexError,bounds,IndexError,1,1,1,0,0,aligned,1,,0,0,0,11523,213,106,ok
+H0215,bounds_01,bounds,basic,qwen2.5-coder:7b,+Ret+Exec,1,1,1,IndexError,bounds,IndexError,1,1,1,0,0,aligned,1,,0,1,1,11444,244,106,ok
+H0216,bounds_02,bounds,basic,qwen2.5-coder:7b,NoDiag,0,0,0,IndexError,bounds,IndexError,1,1,1,0,0,aligned,1,,0,0,0,9600,140,94,ok
+H0217,bounds_02,bounds,basic,qwen2.5-coder:7b,Base,0,0,1,IndexError,bounds,IndexError,1,1,1,0,0,aligned,1,,0,1,1,13938,180,129,ok
+H0218,bounds_02,bounds,basic,qwen2.5-coder:7b,+Ret,1,0,1,IndexError,bounds,IndexError,1,1,1,0,0,aligned,1,,0,1,1,12937,211,119,ok
+H0219,bounds_02,bounds,basic,qwen2.5-coder:7b,+Exec,0,1,1,IndexError,bounds,IndexError,1,1,1,0,0,aligned,1,,0,1,1,13429,202,122,ok
+H0220,bounds_02,bounds,basic,qwen2.5-coder:7b,+Ret+Exec,1,1,1,IndexError,bounds,IndexError,1,1,1,0,0,aligned,1,,0,1,1,12738,233,122,ok
+H0221,bounds_03,bounds,basic,qwen2.5-coder:7b,NoDiag,0,0,0,IndexError,bounds,IndexError,1,1,1,0,0,aligned,1,,0,0,0,10124,162,95,ok
+H0222,bounds_03,bounds,basic,qwen2.5-coder:7b,Base,0,0,1,IndexError,bounds,IndexError,1,1,1,0,0,aligned,1,,0,0,0,13701,209,126,ok
+H0223,bounds_03,bounds,basic,qwen2.5-coder:7b,+Ret,1,0,1,IndexError,bounds,IndexError,1,1,1,0,0,aligned,1,,0,1,1,12517,240,119,ok
+H0224,bounds_03,bounds,basic,qwen2.5-coder:7b,+Exec,0,1,1,IndexError,bounds,IndexError,1,1,1,0,0,aligned,1,,0,0,0,12721,231,115,ok
+H0225,bounds_03,bounds,basic,qwen2.5-coder:7b,+Ret+Exec,1,1,1,IndexError,bounds,IndexError,1,1,1,0,0,aligned,1,,0,1,1,12862,262,120,ok
+H0226,bounds_04,bounds,subtle,qwen2.5-coder:7b,NoDiag,0,0,0,IndexError,bounds,IndexError,1,1,1,0,0,aligned,1,,0,0,0,13002,146,121,ok
+H0227,bounds_04,bounds,subtle,qwen2.5-coder:7b,Base,0,0,1,IndexError,bounds,IndexError,1,1,1,0,0,aligned,1,,0,0,0,13950,191,129,ok
+H0228,bounds_04,bounds,subtle,qwen2.5-coder:7b,+Ret,1,0,1,IndexError,bounds,IndexError,1,1,1,0,0,aligned,1,,0,1,1,13078,222,124,ok
+H0229,bounds_04,bounds,subtle,qwen2.5-coder:7b,+Exec,0,1,1,IndexError,bounds,IndexError,1,1,1,0,0,aligned,1,,0,0,0,14845,213,140,ok
+H0230,bounds_04,bounds,subtle,qwen2.5-coder:7b,+Ret+Exec,1,1,1,IndexError,bounds,IndexError,1,1,1,0,0,aligned,1,,0,1,1,15406,244,142,ok
+H0231,bounds_05,bounds,subtle,qwen2.5-coder:7b,NoDiag,0,0,0,IndexError,bounds,IndexError,1,1,1,0,0,aligned,1,,0,0,0,11713,129,115,ok
+H0232,bounds_05,bounds,subtle,qwen2.5-coder:7b,Base,0,0,1,IndexError,bounds,IndexError,1,1,1,0,0,aligned,1,,0,0,0,9422,171,91,ok
+H0233,bounds_05,bounds,subtle,qwen2.5-coder:7b,+Ret,1,0,1,IndexError,bounds,IndexError,1,1,1,0,0,aligned,1,,0,1,1,11156,202,105,ok
+H0234,bounds_05,bounds,subtle,qwen2.5-coder:7b,+Exec,0,1,1,IndexError,bounds,IndexError,1,1,1,0,0,aligned,1,,0,1,1,13184,193,125,ok
+H0235,bounds_05,bounds,subtle,qwen2.5-coder:7b,+Ret+Exec,1,1,1,IndexError,bounds,IndexError,1,1,1,0,0,aligned,1,,0,1,1,12380,224,119,ok
+H0236,bounds_06,bounds,subtle,qwen2.5-coder:7b,NoDiag,0,0,0,IndexError,bounds,IndexError,1,1,1,0,0,aligned,1,,0,0,0,9640,165,93,ok
+H0237,bounds_06,bounds,subtle,qwen2.5-coder:7b,Base,0,0,1,IndexError,bounds,IndexError,1,1,1,0,0,aligned,1,,0,0,0,9730,209,97,ok
+H0238,bounds_06,bounds,subtle,qwen2.5-coder:7b,+Ret,1,0,1,IndexError,bounds,IndexError,1,1,1,0,0,aligned,1,,0,0,0,11853,240,108,ok
+H0239,bounds_06,bounds,subtle,qwen2.5-coder:7b,+Exec,0,1,1,IndexError,bounds,IndexError,1,1,1,0,0,aligned,1,,0,0,0,13820,231,138,ok
+H0240,bounds_06,bounds,subtle,qwen2.5-coder:7b,+Ret+Exec,1,1,1,IndexError,bounds,IndexError,1,1,1,0,0,aligned,1,,0,0,0,12453,262,125,ok
+H0241,name_01,name,basic,qwen2.5-coder:7b,NoDiag,0,0,0,NameError,name,SyntaxError,1,0,0,1,1,wrong_class:syntax,1,syntax,0,1,1,11068,118,97,ok
+H0242,name_01,name,basic,qwen2.5-coder:7b,Base,0,0,1,NameError,name,NameError,1,1,1,0,0,aligned,1,,0,1,1,11651,168,111,ok
+H0243,name_01,name,basic,qwen2.5-coder:7b,+Ret,1,0,1,NameError,name,NameError,1,1,1,0,0,aligned,1,,0,1,1,12274,191,108,ok
+H0244,name_01,name,basic,qwen2.5-coder:7b,+Exec,0,1,1,NameError,name,NameError,1,1,1,0,0,aligned,1,,0,1,1,10370,190,100,ok
+H0245,name_01,name,basic,qwen2.5-coder:7b,+Ret+Exec,1,1,1,NameError,name,NameError,1,1,1,0,0,aligned,1,,0,1,1,10693,213,98,ok
+H0246,name_02,name,basic,qwen2.5-coder:7b,NoDiag,0,0,0,NameError,name,SyntaxError,1,0,0,1,1,wrong_class:syntax,1,syntax,0,1,1,10401,147,105,ok
+H0247,name_02,name,basic,qwen2.5-coder:7b,Base,0,0,1,NameError,name,NameError,1,1,1,0,0,aligned,1,,0,1,1,10528,197,109,ok
+H0248,name_02,name,basic,qwen2.5-coder:7b,+Ret,1,0,1,NameError,name,NameError,1,1,1,0,0,aligned,1,,0,1,1,10055,220,94,ok
+H0249,name_02,name,basic,qwen2.5-coder:7b,+Exec,0,1,1,NameError,name,NameError,1,1,1,0,0,aligned,1,,0,1,1,11880,219,113,ok
+H0250,name_02,name,basic,qwen2.5-coder:7b,+Ret+Exec,1,1,1,NameError,name,NameError,1,1,1,0,0,aligned,1,,0,1,1,13049,242,117,ok
+H0251,name_03,name,basic,qwen2.5-coder:7b,NoDiag,0,0,0,NameError,name,UnboundLocalError,1,1,1,0,0,aligned,1,,0,1,1,11852,125,117,ok
+H0252,name_03,name,basic,qwen2.5-coder:7b,Base,0,0,1,NameError,name,NameError,1,1,1,0,0,aligned,1,,0,1,1,12689,163,123,ok
+H0253,name_03,name,basic,qwen2.5-coder:7b,+Ret,1,0,1,NameError,name,NameError,1,1,1,0,0,aligned,1,,0,1,1,13371,187,124,ok
+H0254,name_03,name,basic,qwen2.5-coder:7b,+Exec,0,1,1,NameError,name,NameError,1,1,1,0,0,aligned,1,,0,1,1,13462,185,123,ok
+H0255,name_03,name,basic,qwen2.5-coder:7b,+Ret+Exec,1,1,1,NameError,name,NameError,1,1,1,0,0,aligned,1,,0,1,1,13146,209,114,ok
+H0256,name_04,name,subtle,qwen2.5-coder:7b,NoDiag,0,0,0,NameError,name,SyntaxError,1,0,0,1,1,wrong_class:syntax,1,syntax,0,1,1,11604,126,106,ok
+H0257,name_04,name,subtle,qwen2.5-coder:7b,Base,0,0,1,NameError,name,NameError,1,1,1,0,0,aligned,1,,0,1,1,12093,168,115,ok
+H0258,name_04,name,subtle,qwen2.5-coder:7b,+Ret,1,0,1,NameError,name,NameError,1,1,1,0,0,aligned,1,,0,1,1,10225,192,95,ok
+H0259,name_04,name,subtle,qwen2.5-coder:7b,+Exec,0,1,1,NameError,name,NameError,1,1,1,0,0,aligned,1,,0,1,1,10949,190,109,ok
+H0260,name_04,name,subtle,qwen2.5-coder:7b,+Ret+Exec,1,1,1,NameError,name,NameError,1,1,1,0,0,aligned,1,,0,1,1,10597,214,95,ok
+H0261,name_05,name,subtle,qwen2.5-coder:7b,NoDiag,0,0,0,UnboundLocalError,name,Incorrect accumulation,1,1,0,0,0,aligned,1,,0,1,1,12282,148,116,ok
+H0262,name_05,name,subtle,qwen2.5-coder:7b,Base,0,0,1,UnboundLocalError,name,UnboundLocalError,1,1,1,0,0,aligned,1,,0,1,1,12665,194,117,ok
+H0263,name_05,name,subtle,qwen2.5-coder:7b,+Ret,1,0,1,UnboundLocalError,name,UnboundLocalError,1,1,1,0,0,aligned,1,,0,1,1,12138,218,108,ok
+H0264,name_05,name,subtle,qwen2.5-coder:7b,+Exec,0,1,1,UnboundLocalError,name,UnboundLocalError,1,1,1,0,0,aligned,1,,0,1,1,11673,218,114,ok
+H0265,name_05,name,subtle,qwen2.5-coder:7b,+Ret+Exec,1,1,1,UnboundLocalError,name,UnboundLocalError,1,1,1,0,0,aligned,1,,0,1,1,11394,242,104,ok
+H0266,name_06,name,subtle,qwen2.5-coder:7b,NoDiag,0,0,0,NameError,name,NameError,1,1,1,0,0,aligned,1,,0,1,1,14086,139,132,ok
+H0267,name_06,name,subtle,qwen2.5-coder:7b,Base,0,0,1,NameError,name,NameError,1,1,1,0,0,aligned,1,,0,1,1,13220,185,127,ok
+H0268,name_06,name,subtle,qwen2.5-coder:7b,+Ret,1,0,1,NameError,name,NameError,1,1,1,0,0,aligned,1,,0,1,1,15940,208,134,ok
+H0269,name_06,name,subtle,qwen2.5-coder:7b,+Exec,0,1,1,NameError,name,NameError,1,1,1,0,0,aligned,1,,0,1,1,15240,207,136,ok
+H0270,name_06,name,subtle,qwen2.5-coder:7b,+Ret+Exec,1,1,1,NameError,name,NameError,1,1,1,0,0,aligned,1,,0,1,1,18278,230,149,ok
+H0271,type_01,type,basic,qwen2.5-coder:7b,NoDiag,0,0,0,TypeError,type,Type Error,1,1,0,0,0,aligned,1,,0,1,1,12489,128,117,ok
+H0272,type_01,type,basic,qwen2.5-coder:7b,Base,0,0,1,TypeError,type,TypeError,1,1,1,0,0,aligned,1,,0,1,1,13806,176,133,ok
+H0273,type_01,type,basic,qwen2.5-coder:7b,+Ret,1,0,1,TypeError,type,TypeError,1,1,1,0,0,aligned,1,name,0,1,1,14267,208,138,ok
+H0274,type_01,type,basic,qwen2.5-coder:7b,+Exec,0,1,1,TypeError,type,TypeError,1,1,1,0,0,aligned,1,,0,1,1,11980,197,128,ok
+H0275,type_01,type,basic,qwen2.5-coder:7b,+Ret+Exec,1,1,1,TypeError,type,TypeError,1,1,1,0,0,aligned,1,,0,1,1,11360,229,125,ok
+H0276,type_02,type,basic,qwen2.5-coder:7b,NoDiag,0,0,0,TypeError,type,Type Error,1,1,0,0,0,aligned,1,,0,1,1,9605,125,111,ok
+H0277,type_02,type,basic,qwen2.5-coder:7b,Base,0,0,1,TypeError,type,TypeError,1,1,1,0,0,aligned,1,,0,1,1,12842,174,140,ok
+H0278,type_02,type,basic,qwen2.5-coder:7b,+Ret,1,0,1,TypeError,type,TypeError,1,1,1,0,0,aligned,1,name,0,1,1,11735,206,129,ok
+H0279,type_02,type,basic,qwen2.5-coder:7b,+Exec,0,1,1,TypeError,type,TypeError,1,1,1,0,0,aligned,1,,0,1,1,10659,195,115,ok
+H0280,type_02,type,basic,qwen2.5-coder:7b,+Ret+Exec,1,1,1,TypeError,type,TypeError,1,1,1,0,0,aligned,1,,0,1,1,12233,227,131,ok
+H0281,type_03,type,basic,qwen2.5-coder:7b,NoDiag,0,0,0,ValueError,type,ValueError,1,1,1,0,0,aligned,1,,0,1,1,10197,128,115,ok
+H0282,type_03,type,basic,qwen2.5-coder:7b,Base,0,0,1,ValueError,type,ValueError,1,1,1,0,0,aligned,1,,0,1,1,10490,179,116,ok
+H0283,type_03,type,basic,qwen2.5-coder:7b,+Ret,1,0,1,ValueError,type,ValueError,1,1,1,0,0,aligned,1,,0,1,1,11649,210,120,ok
+H0284,type_03,type,basic,qwen2.5-coder:7b,+Exec,0,1,1,ValueError,type,ValueError,1,1,1,0,0,aligned,1,,0,1,1,11280,201,112,ok
+H0285,type_03,type,basic,qwen2.5-coder:7b,+Ret+Exec,1,1,1,ValueError,type,ValueError,1,1,1,0,0,aligned,1,,0,1,1,12224,232,122,ok
+H0286,type_04,type,subtle,qwen2.5-coder:7b,NoDiag,0,0,0,TypeError,type,Incorrect function behavior,1,0,0,1,1,wrong_class:name,1,name,0,1,1,9507,138,101,ok
+H0287,type_04,type,subtle,qwen2.5-coder:7b,Base,0,0,1,TypeError,type,TypeError,1,1,1,0,0,aligned,1,,0,1,1,10987,195,115,ok
+H0288,type_04,type,subtle,qwen2.5-coder:7b,+Ret,1,0,1,TypeError,type,TypeError,1,1,1,0,0,aligned,1,,0,1,1,8728,226,96,ok
+H0289,type_04,type,subtle,qwen2.5-coder:7b,+Exec,0,1,1,TypeError,type,TypeError,1,1,1,0,0,aligned,1,,0,1,1,11311,216,119,ok
+H0290,type_04,type,subtle,qwen2.5-coder:7b,+Ret+Exec,1,1,1,TypeError,type,TypeError,1,1,1,0,0,aligned,1,,0,1,1,9888,247,102,ok
+H0291,type_05,type,subtle,qwen2.5-coder:7b,NoDiag,0,0,0,TypeError,type,TypeError,1,1,1,0,0,aligned,1,,0,1,1,13518,128,142,ok
+H0292,type_05,type,subtle,qwen2.5-coder:7b,Base,0,0,1,TypeError,type,TypeError,1,1,1,0,0,aligned,1,,0,1,1,11681,172,127,ok
+H0293,type_05,type,subtle,qwen2.5-coder:7b,+Ret,1,0,1,TypeError,type,TypeError,1,1,1,0,0,aligned,1,,0,1,1,12020,204,125,ok
+H0294,type_05,type,subtle,qwen2.5-coder:7b,+Exec,0,1,1,TypeError,type,TypeError,1,1,1,0,0,aligned,1,,0,1,1,15378,193,156,ok
+H0295,type_05,type,subtle,qwen2.5-coder:7b,+Ret+Exec,1,1,1,TypeError,type,TypeError,1,1,1,0,0,aligned,1,,0,1,1,12374,225,129,ok
+H0296,type_06,type,subtle,qwen2.5-coder:7b,NoDiag,0,0,0,TypeError,type,Type Error,1,1,0,0,0,aligned,1,,0,1,1,10391,138,107,ok
+H0297,type_06,type,subtle,qwen2.5-coder:7b,Base,0,0,1,TypeError,type,TypeError,1,1,1,0,0,aligned,1,,0,1,1,11154,180,115,ok
+H0298,type_06,type,subtle,qwen2.5-coder:7b,+Ret,1,0,1,TypeError,type,TypeError,1,1,1,0,0,aligned,1,,0,1,1,11453,212,120,ok
+H0299,type_06,type,subtle,qwen2.5-coder:7b,+Exec,0,1,1,TypeError,type,TypeError,1,1,1,0,0,aligned,1,,0,1,1,10737,201,115,ok
+H0300,type_06,type,subtle,qwen2.5-coder:7b,+Ret+Exec,1,1,1,TypeError,type,TypeError,1,1,1,0,0,aligned,1,,0,1,1,9983,233,106,ok
+H0301,division_01,division,basic,qwen2.5-coder:7b,NoDiag,0,0,0,ZeroDivisionError,division,ZeroDivisionError,1,1,1,0,0,aligned,1,,0,1,1,9254,127,95,ok
+H0302,division_01,division,basic,qwen2.5-coder:7b,Base,0,0,1,ZeroDivisionError,division,ZeroDivisionError,1,1,1,0,0,aligned,1,,0,1,1,10889,169,105,ok
+H0303,division_01,division,basic,qwen2.5-coder:7b,+Ret,1,0,1,ZeroDivisionError,division,ZeroDivisionError,1,1,1,0,0,aligned,1,,0,1,1,13315,188,129,ok
+H0304,division_01,division,basic,qwen2.5-coder:7b,+Exec,0,1,1,ZeroDivisionError,division,ZeroDivisionError,1,1,1,0,0,aligned,1,,0,1,1,10855,192,117,ok
+H0305,division_01,division,basic,qwen2.5-coder:7b,+Ret+Exec,1,1,1,ZeroDivisionError,division,ZeroDivisionError,1,1,1,0,0,aligned,1,,0,1,1,13174,211,117,ok
+H0306,division_02,division,basic,qwen2.5-coder:7b,NoDiag,0,0,0,ZeroDivisionError,division,ZeroDivisionError,1,1,1,0,0,aligned,1,,0,0,0,9332,143,103,ok
+H0307,division_02,division,basic,qwen2.5-coder:7b,Base,0,0,1,ZeroDivisionError,division,ZeroDivisionError,1,1,1,0,0,aligned,1,,0,0,0,10563,191,110,ok
+H0308,division_02,division,basic,qwen2.5-coder:7b,+Ret,1,0,1,ZeroDivisionError,division,ZeroDivisionError,1,1,1,0,0,aligned,1,,0,0,0,12733,210,115,ok
+H0309,division_02,division,basic,qwen2.5-coder:7b,+Exec,0,1,1,ZeroDivisionError,division,ZeroDivisionError,1,1,1,0,0,aligned,1,,0,1,1,9945,214,109,ok
+H0310,division_02,division,basic,qwen2.5-coder:7b,+Ret+Exec,1,1,1,ZeroDivisionError,division,ZeroDivisionError,1,1,1,0,0,aligned,1,,0,1,1,11515,233,109,ok
+H0311,division_03,division,basic,qwen2.5-coder:7b,NoDiag,0,0,0,ZeroDivisionError,division,ZeroDivisionError,1,1,1,0,0,aligned,1,,0,1,1,9255,132,102,ok
+H0312,division_03,division,basic,qwen2.5-coder:7b,Base,0,0,1,ZeroDivisionError,division,ZeroDivisionError,1,1,1,0,0,aligned,1,,0,1,1,9043,172,99,ok
+H0313,division_03,division,basic,qwen2.5-coder:7b,+Ret,1,0,1,ZeroDivisionError,division,ZeroDivisionError,1,1,1,0,0,aligned,1,,0,1,1,11041,191,102,ok
+H0314,division_03,division,basic,qwen2.5-coder:7b,+Exec,0,1,1,ZeroDivisionError,division,ZeroDivisionError,1,1,1,0,0,aligned,1,,0,1,1,9206,195,101,ok
+H0315,division_03,division,basic,qwen2.5-coder:7b,+Ret+Exec,1,1,1,ZeroDivisionError,division,ZeroDivisionError,1,1,1,0,0,aligned,1,,0,1,1,12063,214,111,ok
+H0316,division_04,division,subtle,qwen2.5-coder:7b,NoDiag,0,0,0,ZeroDivisionError,division,Incorrect result,1,0,0,0,0,aligned,0,,0,0,0,11186,159,122,ok
+H0317,division_04,division,subtle,qwen2.5-coder:7b,Base,0,0,1,ZeroDivisionError,division,ZeroDivisionError,1,1,1,0,0,aligned,1,,0,0,0,12069,210,126,ok
+H0318,division_04,division,subtle,qwen2.5-coder:7b,+Ret,1,0,1,ZeroDivisionError,division,ZeroDivisionError,1,1,1,0,0,aligned,1,,0,0,0,12421,229,112,ok
+H0319,division_04,division,subtle,qwen2.5-coder:7b,+Exec,0,1,1,ZeroDivisionError,division,ZeroDivisionError,1,1,1,0,0,aligned,1,,0,0,0,9380,233,100,ok
+H0320,division_04,division,subtle,qwen2.5-coder:7b,+Ret+Exec,1,1,1,ZeroDivisionError,division,ZeroDivisionError,1,1,1,0,0,aligned,1,,0,1,1,13079,252,119,ok
+H0321,division_05,division,subtle,qwen2.5-coder:7b,NoDiag,0,0,0,ZeroDivisionError,division,SyntaxError,1,0,0,1,1,wrong_class:syntax,1,syntax,0,1,1,9207,137,99,ok
+H0322,division_05,division,subtle,qwen2.5-coder:7b,Base,0,0,1,ZeroDivisionError,division,ZeroDivisionError,1,1,1,0,0,aligned,1,,0,1,1,9914,176,108,ok
+H0323,division_05,division,subtle,qwen2.5-coder:7b,+Ret,1,0,1,ZeroDivisionError,division,ZeroDivisionError,1,1,1,0,0,aligned,1,,0,1,1,11437,195,102,ok
+H0324,division_05,division,subtle,qwen2.5-coder:7b,+Exec,0,1,1,ZeroDivisionError,division,ZeroDivisionError,1,1,1,0,0,aligned,1,,0,1,1,9896,199,108,ok
+H0325,division_05,division,subtle,qwen2.5-coder:7b,+Ret+Exec,1,1,1,ZeroDivisionError,division,ZeroDivisionError,1,1,1,0,0,aligned,1,,0,1,1,11574,218,105,ok
+H0326,division_06,division,subtle,qwen2.5-coder:7b,NoDiag,0,0,0,ZeroDivisionError,division,ZeroDivisionError,1,1,1,0,0,aligned,1,,0,1,1,9850,141,109,ok
+H0327,division_06,division,subtle,qwen2.5-coder:7b,Base,0,0,1,ZeroDivisionError,division,ZeroDivisionError,1,1,1,0,0,aligned,1,,0,1,1,11454,191,125,ok
+H0328,division_06,division,subtle,qwen2.5-coder:7b,+Ret,1,0,1,ZeroDivisionError,division,ZeroDivisionError,1,1,1,0,0,aligned,1,,0,1,1,13305,210,118,ok
+H0329,division_06,division,subtle,qwen2.5-coder:7b,+Exec,0,1,1,ZeroDivisionError,division,ZeroDivisionError,1,1,1,0,0,aligned,1,,0,1,1,11891,214,123,ok
+H0330,division_06,division,subtle,qwen2.5-coder:7b,+Ret+Exec,1,1,1,ZeroDivisionError,division,ZeroDivisionError,1,1,1,0,0,aligned,1,,0,1,1,14550,233,134,ok
+H0331,syntax_01,syntax,basic,qwen2.5-coder:7b,NoDiag,0,0,0,SyntaxError,syntax,SyntaxError,1,1,1,0,0,aligned,1,,0,1,1,10123,120,112,ok
+H0332,syntax_01,syntax,basic,qwen2.5-coder:7b,Base,0,0,1,SyntaxError,syntax,SyntaxError,1,1,1,0,0,aligned,1,,0,1,1,10081,149,104,ok
+H0333,syntax_01,syntax,basic,qwen2.5-coder:7b,+Ret,1,0,1,SyntaxError,syntax,SyntaxError,1,1,1,0,0,aligned,1,,0,1,1,14892,177,144,ok
+H0334,syntax_01,syntax,basic,qwen2.5-coder:7b,+Exec,0,1,1,SyntaxError,syntax,SyntaxError,1,1,1,0,0,aligned,1,,0,1,1,11113,171,113,ok
+H0335,syntax_01,syntax,basic,qwen2.5-coder:7b,+Ret+Exec,1,1,1,SyntaxError,syntax,SyntaxError,1,1,1,0,0,aligned,1,,0,1,1,9737,199,101,ok
+H0336,syntax_02,syntax,basic,qwen2.5-coder:7b,NoDiag,0,0,0,SyntaxError,syntax,SyntaxError,1,1,1,0,0,aligned,1,,0,1,1,8530,122,90,ok
+H0337,syntax_02,syntax,basic,qwen2.5-coder:7b,Base,0,0,1,SyntaxError,syntax,SyntaxError,1,1,1,0,0,aligned,1,,0,1,1,9330,166,96,ok
+H0338,syntax_02,syntax,basic,qwen2.5-coder:7b,+Ret,1,0,1,SyntaxError,syntax,SyntaxError,1,1,1,0,0,aligned,1,,0,1,1,12003,193,110,ok
+H0339,syntax_02,syntax,basic,qwen2.5-coder:7b,+Exec,0,1,1,SyntaxError,syntax,SyntaxError,1,1,1,0,0,aligned,1,,0,1,1,9841,188,94,ok
+H0340,syntax_02,syntax,basic,qwen2.5-coder:7b,+Ret+Exec,1,1,1,SyntaxError,syntax,SyntaxError,1,1,1,0,0,aligned,1,,0,1,1,11140,215,109,ok
+H0341,syntax_03,syntax,basic,qwen2.5-coder:7b,NoDiag,0,0,0,SyntaxError,syntax,SyntaxError,1,1,1,0,0,aligned,1,,0,1,1,11457,125,103,ok
+H0342,syntax_03,syntax,basic,qwen2.5-coder:7b,Base,0,0,1,SyntaxError,syntax,SyntaxError,1,1,1,0,0,aligned,1,,0,1,1,12256,167,109,ok
+H0343,syntax_03,syntax,basic,qwen2.5-coder:7b,+Ret,1,0,1,SyntaxError,syntax,SyntaxError,1,1,1,0,0,aligned,1,,0,1,1,13401,195,119,ok
+H0344,syntax_03,syntax,basic,qwen2.5-coder:7b,+Exec,0,1,1,SyntaxError,syntax,SyntaxError,1,1,1,0,0,aligned,1,,0,1,1,11969,189,109,ok
+H0345,syntax_03,syntax,basic,qwen2.5-coder:7b,+Ret+Exec,1,1,1,SyntaxError,syntax,SyntaxError,1,1,1,0,0,aligned,1,,0,1,1,13111,217,129,ok
+H0346,syntax_04,syntax,subtle,qwen2.5-coder:7b,NoDiag,0,0,0,IndentationError,syntax,IndentationError,1,1,1,0,0,aligned,1,,0,1,1,11020,119,100,ok
+H0347,syntax_04,syntax,subtle,qwen2.5-coder:7b,Base,0,0,1,IndentationError,syntax,IndentationError,1,1,1,0,0,aligned,1,,0,1,1,9836,160,100,ok
+H0348,syntax_04,syntax,subtle,qwen2.5-coder:7b,+Ret,1,0,1,IndentationError,syntax,IndentationError,1,1,1,0,0,aligned,1,,0,1,1,11588,188,119,ok
+H0349,syntax_04,syntax,subtle,qwen2.5-coder:7b,+Exec,0,1,1,IndentationError,syntax,IndentationError,1,1,1,0,0,aligned,1,,0,1,1,11431,183,107,ok
+H0350,syntax_04,syntax,subtle,qwen2.5-coder:7b,+Ret+Exec,1,1,1,IndentationError,syntax,IndentationError,1,1,1,0,0,aligned,1,,0,1,1,12677,211,123,ok
+H0351,syntax_05,syntax,subtle,qwen2.5-coder:7b,NoDiag,0,0,0,SyntaxError,syntax,SyntaxError,1,1,1,0,0,aligned,1,,0,1,1,14022,119,131,ok
+H0352,syntax_05,syntax,subtle,qwen2.5-coder:7b,Base,0,0,1,SyntaxError,syntax,SyntaxError,1,1,1,0,0,aligned,1,,0,1,1,12664,143,119,ok
+H0353,syntax_05,syntax,subtle,qwen2.5-coder:7b,+Ret,1,0,1,SyntaxError,syntax,SyntaxError,1,1,1,0,0,aligned,1,,0,1,1,10456,171,107,ok
+H0354,syntax_05,syntax,subtle,qwen2.5-coder:7b,+Exec,0,1,1,SyntaxError,syntax,SyntaxError,1,1,1,0,0,aligned,1,,0,1,1,12120,165,116,ok
+H0355,syntax_05,syntax,subtle,qwen2.5-coder:7b,+Ret+Exec,1,1,1,SyntaxError,syntax,SyntaxError,1,1,1,0,0,aligned,1,,0,1,1,10314,193,105,ok
+H0356,syntax_06,syntax,subtle,qwen2.5-coder:7b,NoDiag,0,0,0,SyntaxError,syntax,SyntaxError,1,1,1,0,0,aligned,1,,0,1,1,10890,116,101,ok
+H0357,syntax_06,syntax,subtle,qwen2.5-coder:7b,Base,0,0,1,SyntaxError,syntax,SyntaxError,1,1,1,0,0,aligned,1,,0,1,1,9498,159,99,ok
+H0358,syntax_06,syntax,subtle,qwen2.5-coder:7b,+Ret,1,0,1,SyntaxError,syntax,SyntaxError,1,1,1,0,0,aligned,1,,0,1,1,10142,187,105,ok
+H0359,syntax_06,syntax,subtle,qwen2.5-coder:7b,+Exec,0,1,1,SyntaxError,syntax,SyntaxError,1,1,1,0,0,aligned,1,,0,1,1,8734,181,91,ok
+H0360,syntax_06,syntax,subtle,qwen2.5-coder:7b,+Ret+Exec,1,1,1,SyntaxError,syntax,SyntaxError,1,1,1,0,0,aligned,1,,0,1,1,9172,209,92,ok
+H0361,recursion_01,recursion,basic,qwen2.5-coder:7b,NoDiag,0,0,0,RecursionError,recursion,RecursionError,1,1,1,0,0,aligned,1,,0,1,1,11827,131,125,ok
+H0362,recursion_01,recursion,basic,qwen2.5-coder:7b,Base,0,0,1,RecursionError,recursion,Infinite Recursion,1,1,0,0,0,aligned,1,,0,1,1,9666,172,100,ok
+H0363,recursion_01,recursion,basic,qwen2.5-coder:7b,+Ret,1,0,1,RecursionError,recursion,Infinite Recursion,1,1,0,0,0,aligned,1,,0,1,1,11262,195,104,ok
+H0364,recursion_01,recursion,basic,qwen2.5-coder:7b,+Exec,0,1,1,RecursionError,recursion,RecursionError,1,1,1,0,0,aligned,1,,0,0,0,10769,195,109,ok
+H0365,recursion_01,recursion,basic,qwen2.5-coder:7b,+Ret+Exec,1,1,1,RecursionError,recursion,RecursionError,1,1,1,0,0,aligned,1,,0,1,1,11265,218,100,ok
+H0366,recursion_02,recursion,basic,qwen2.5-coder:7b,NoDiag,0,0,0,RecursionError,recursion,Infinite Recursion,1,1,0,0,0,aligned,1,,0,1,1,14817,154,150,ok
+H0367,recursion_02,recursion,basic,qwen2.5-coder:7b,Base,0,0,1,RecursionError,recursion,Infinite Recursion,1,1,0,0,0,aligned,1,,0,1,1,11734,189,108,ok
+H0368,recursion_02,recursion,basic,qwen2.5-coder:7b,+Ret,1,0,1,RecursionError,recursion,Infinite Recursion,1,1,0,0,0,aligned,1,,0,1,1,14243,212,125,ok
+H0369,recursion_02,recursion,basic,qwen2.5-coder:7b,+Exec,0,1,1,RecursionError,recursion,RecursionError,1,1,1,0,0,aligned,1,,0,1,1,11526,212,111,ok
+H0370,recursion_02,recursion,basic,qwen2.5-coder:7b,+Ret+Exec,1,1,1,RecursionError,recursion,RecursionError,1,1,1,0,0,aligned,1,,0,1,1,13235,235,122,ok
+H0371,recursion_03,recursion,basic,qwen2.5-coder:7b,NoDiag,0,0,0,RecursionError,recursion,Incorrect logic,1,1,0,0,0,aligned,1,,0,0,0,12384,145,120,ok
+H0372,recursion_03,recursion,basic,qwen2.5-coder:7b,Base,0,0,1,RecursionError,recursion,Infinite Recursion,1,1,0,0,0,aligned,1,,0,1,1,9329,188,96,ok
+H0373,recursion_03,recursion,basic,qwen2.5-coder:7b,+Ret,1,0,1,RecursionError,recursion,Infinite Recursion,1,1,0,0,0,aligned,1,,0,1,1,11714,211,109,ok
+H0374,recursion_03,recursion,basic,qwen2.5-coder:7b,+Exec,0,1,1,RecursionError,recursion,RecursionError,1,1,1,0,0,aligned,1,,0,1,1,10413,211,104,ok
+H0375,recursion_03,recursion,basic,qwen2.5-coder:7b,+Ret+Exec,1,1,1,RecursionError,recursion,RecursionError,1,1,1,0,0,aligned,1,,0,1,1,14112,234,122,ok
+H0376,recursion_04,recursion,subtle,qwen2.5-coder:7b,NoDiag,0,0,0,RecursionError,recursion,RecursionError,1,1,1,0,0,aligned,1,,0,0,0,9511,155,93,ok
+H0377,recursion_04,recursion,subtle,qwen2.5-coder:7b,Base,0,0,1,RecursionError,recursion,RecursionError,1,1,1,0,0,aligned,1,,0,1,1,11848,200,110,ok
+H0378,recursion_04,recursion,subtle,qwen2.5-coder:7b,+Ret,1,0,1,RecursionError,recursion,Infinite Recursion,1,1,0,0,0,aligned,1,,0,1,1,11292,223,98,ok
+H0379,recursion_04,recursion,subtle,qwen2.5-coder:7b,+Exec,0,1,1,RecursionError,recursion,RecursionError,1,1,1,0,0,aligned,1,,0,1,1,13023,223,119,ok
+H0380,recursion_04,recursion,subtle,qwen2.5-coder:7b,+Ret+Exec,1,1,1,RecursionError,recursion,RecursionError,1,1,1,0,0,aligned,1,,0,1,1,12540,246,112,ok
+H0381,recursion_05,recursion,subtle,qwen2.5-coder:7b,NoDiag,0,0,0,RecursionError,recursion,Infinite recursion,1,1,0,0,0,aligned,1,,0,1,1,10398,147,98,ok
+H0382,recursion_05,recursion,subtle,qwen2.5-coder:7b,Base,0,0,1,RecursionError,recursion,RecursionError,1,1,1,0,0,aligned,1,,0,1,1,9313,194,87,ok
+H0383,recursion_05,recursion,subtle,qwen2.5-coder:7b,+Ret,1,0,1,RecursionError,recursion,Infinite Recursion,1,1,0,0,0,aligned,1,,0,1,1,11868,217,102,ok
+H0384,recursion_05,recursion,subtle,qwen2.5-coder:7b,+Exec,0,1,1,RecursionError,recursion,RecursionError,1,1,1,0,0,aligned,1,,0,1,1,10421,217,95,ok
+H0385,recursion_05,recursion,subtle,qwen2.5-coder:7b,+Ret+Exec,1,1,1,RecursionError,recursion,RecursionError,1,1,1,0,0,aligned,1,,0,1,1,11726,240,101,ok
+H0386,recursion_06,recursion,subtle,qwen2.5-coder:7b,NoDiag,0,0,0,RecursionError,recursion,Incorrect function behavior,1,1,0,0,0,aligned,1,,0,0,0,11539,140,110,ok
+H0387,recursion_06,recursion,subtle,qwen2.5-coder:7b,Base,0,0,1,RecursionError,recursion,Infinite Recursion,1,1,0,0,0,aligned,1,,0,0,0,11812,179,110,ok
+H0388,recursion_06,recursion,subtle,qwen2.5-coder:7b,+Ret,1,0,1,RecursionError,recursion,Infinite Recursion,1,1,0,0,0,aligned,1,,0,0,0,13126,202,113,ok
+H0389,recursion_06,recursion,subtle,qwen2.5-coder:7b,+Exec,0,1,1,RecursionError,recursion,RecursionError,1,1,1,0,0,aligned,1,,0,0,0,12379,202,115,ok
+H0390,recursion_06,recursion,subtle,qwen2.5-coder:7b,+Ret+Exec,1,1,1,RecursionError,recursion,RecursionError,1,1,1,0,0,aligned,1,,0,0,0,11052,225,98,ok
+H0391,other_01,other,basic,qwen2.5-coder:7b,NoDiag,0,0,0,AssertionError,other,Incorrect logic for finding the maximum number,1,1,1,0,0,no_specific_class,1,,0,0,0,17486,172,170,ok
+H0392,other_01,other,basic,qwen2.5-coder:7b,Base,0,0,1,AssertionError,other,Incorrect logic in the function,1,1,1,0,0,no_specific_class,1,,0,0,0,12877,216,131,ok
+H0393,other_01,other,basic,qwen2.5-coder:7b,+Ret,1,0,1,AssertionError,other,Incorrect initial value for accumulator,1,1,1,0,0,no_specific_class,1,,0,1,1,14448,243,141,ok
+H0394,other_01,other,basic,qwen2.5-coder:7b,+Exec,0,1,1,AssertionError,other,AssertionError,1,1,1,0,0,no_specific_class,1,,0,0,0,12022,238,111,ok
+H0395,other_01,other,basic,qwen2.5-coder:7b,+Ret+Exec,1,1,1,AssertionError,other,AssertionError,1,1,1,0,0,no_specific_class,1,,0,0,0,13253,265,121,ok
+H0396,other_02,other,basic,qwen2.5-coder:7b,NoDiag,0,0,0,AssertionError,other,Incorrect order of operations,1,1,0,0,0,no_specific_class,1,,0,1,1,14802,151,127,ok
+H0397,other_02,other,basic,qwen2.5-coder:7b,Base,0,0,1,AssertionError,other,Incorrect order of operations,1,1,0,0,0,no_specific_class,1,,0,1,1,17002,197,157,ok
+H0398,other_02,other,basic,qwen2.5-coder:7b,+Ret,1,0,1,AssertionError,other,Incorrect operator precedence,1,1,1,0,0,no_specific_class,1,,0,1,1,13407,224,121,ok
+H0399,other_02,other,basic,qwen2.5-coder:7b,+Exec,0,1,1,AssertionError,other,AssertionError,1,1,1,0,0,no_specific_class,1,,0,0,0,13796,219,105,ok
+H0400,other_02,other,basic,qwen2.5-coder:7b,+Ret+Exec,1,1,1,AssertionError,other,AssertionError,1,1,1,0,0,no_specific_class,1,,0,1,1,15372,246,115,ok
+H0401,other_03,other,basic,qwen2.5-coder:7b,NoDiag,0,0,0,AssertionError,other,Incorrect logic,1,1,1,0,0,no_specific_class,1,,0,1,1,12090,145,106,ok
+H0402,other_03,other,basic,qwen2.5-coder:7b,Base,0,0,1,AssertionError,other,Logical Error,1,1,1,0,0,no_specific_class,1,,0,1,1,14003,188,130,ok
+H0403,other_03,other,basic,qwen2.5-coder:7b,+Ret,1,0,1,AssertionError,other,Logical Error,1,1,1,0,0,no_specific_class,1,,0,1,1,9294,215,100,ok
+H0404,other_03,other,basic,qwen2.5-coder:7b,+Exec,0,1,1,AssertionError,other,AssertionError,1,1,1,0,0,no_specific_class,1,,0,1,1,12674,210,128,ok
+H0405,other_03,other,basic,qwen2.5-coder:7b,+Ret+Exec,1,1,1,AssertionError,other,AssertionError,1,1,1,0,0,no_specific_class,1,,0,1,1,10795,237,117,ok
+H0406,other_04,other,subtle,qwen2.5-coder:7b,NoDiag,0,0,0,AssertionError,other,Infinite Loop,1,1,0,0,0,no_specific_class,1,,0,1,1,12727,155,131,ok
+H0407,other_04,other,subtle,qwen2.5-coder:7b,Base,0,0,1,AssertionError,other,Infinite Loop,1,1,1,0,0,no_specific_class,1,,0,1,1,12673,204,130,ok
+H0408,other_04,other,subtle,qwen2.5-coder:7b,+Ret,1,0,1,AssertionError,other,Infinite loop,1,1,0,0,0,no_specific_class,1,,0,1,1,12591,230,131,ok
+H0409,other_04,other,subtle,qwen2.5-coder:7b,+Exec,0,1,1,AssertionError,other,AssertionError,1,1,1,0,0,no_specific_class,1,,0,1,1,14333,226,144,ok
+H0410,other_04,other,subtle,qwen2.5-coder:7b,+Ret+Exec,1,1,1,AssertionError,other,AssertionError,1,1,1,0,0,no_specific_class,1,,0,1,1,14928,252,144,ok
+H0411,other_05,other,subtle,qwen2.5-coder:7b,NoDiag,0,0,0,AssertionError,other,Incorrect list initialization,1,1,1,0,0,no_specific_class,1,,0,1,1,13617,137,137,ok
+H0412,other_05,other,subtle,qwen2.5-coder:7b,Base,0,0,1,AssertionError,other,Incorrect list initialization,1,1,1,0,0,no_specific_class,1,,0,1,1,13521,194,135,ok
+H0413,other_05,other,subtle,qwen2.5-coder:7b,+Ret,1,0,1,AssertionError,other,Aliasing,1,1,1,0,0,no_specific_class,1,,0,1,1,10736,221,106,ok
+H0414,other_05,other,subtle,qwen2.5-coder:7b,+Exec,0,1,1,AssertionError,other,AssertionError,1,1,1,0,0,no_specific_class,1,,0,1,1,12929,216,127,ok
+H0415,other_05,other,subtle,qwen2.5-coder:7b,+Ret+Exec,1,1,1,AssertionError,other,Aliasing,1,1,1,0,0,no_specific_class,1,,0,1,1,13027,243,130,ok
+H0416,other_06,other,subtle,qwen2.5-coder:7b,NoDiag,0,0,0,AssertionError,other,Off-by-one error,1,1,1,0,0,no_specific_class,1,,0,0,0,10551,169,115,ok
+H0417,other_06,other,subtle,qwen2.5-coder:7b,Base,0,0,1,AssertionError,other,Off-by-one bug,1,1,1,0,0,no_specific_class,1,,0,0,0,8891,213,95,ok
+H0418,other_06,other,subtle,qwen2.5-coder:7b,+Ret,1,0,1,AssertionError,other,Off-by-one error,1,1,1,0,0,no_specific_class,1,,0,0,0,9544,240,98,ok
+H0419,other_06,other,subtle,qwen2.5-coder:7b,+Exec,0,1,1,AssertionError,other,off-by-one,1,1,0,0,0,no_specific_class,1,,0,0,0,9627,235,101,ok
+H0420,other_06,other,subtle,qwen2.5-coder:7b,+Ret+Exec,1,1,1,AssertionError,other,AssertionError,1,1,1,0,0,no_specific_class,1,,0,0,0,9051,262,93,ok

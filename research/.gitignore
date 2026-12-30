@@ -1,0 +1,6 @@
+.packages/
+.venv/
+__pycache__/
+events.json
+*.pyc
+.external-cache/

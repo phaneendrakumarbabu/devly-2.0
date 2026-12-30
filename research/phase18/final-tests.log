@@ -1,0 +1,65 @@
+64 conversation inputs unchanged by final grid extension
+equivalence exit 0
+
+> code-crafters@0.1.0 test
+> tsx --test tests/learning.test.ts tests/forecast.test.ts tests/mentor.test.ts tests/placement.test.ts tests/support-check.test.ts tests/hybrid-mentor.test.ts tests/phase16.test.ts tests/phase17.test.ts tests/upgrades.test.ts tests/phase18.test.ts
+
+✔ forecasts begin after the diagnostic and react to prior evidence (136.2355ms)
+✔ every logged forecast is identical to the prediction before the answer (5.5285ms)
+✔ training transfers only the supplied learner model and leaves it unmodified (1.7404ms)
+✔ final questions cannot affect model training, predictions or skill gaps (2.8302ms)
+✔ Brier, F1 and accuracy handle both classes and empty data (0.6112ms)
+✔ retrieval uses Devly excerpts, not answer keys or Python context for Java (41.6117ms)
+✔ default is local and cannot spill to cloud on invalid replies (164.22ms)
+✔ auto routes by complexity, validates output and falls back both ways (35.1721ms)
+✔ requests coalesce per learner, expire, isolate users and retry failures (21.4838ms)
+✔ bounded queues reject overflow and expire waiting tasks (69.2258ms)
+✔ guest requests cannot supply custom code through the example route (18.358ms)
+✔ curated examples use verified traces only for exact matches (10.981ms)
+✔ diagnostic alone cannot unlock prerequisites (3.0479ms)
+✔ weakest available skill comes first, even when a locked skill scores lower (0.6916ms)
+✔ missed practice can be recovered and a zero baseline can reach mastery (3.7732ms)
+✔ rejects malformed answers and client-supplied scores (1110.3286ms)
+✔ complete track has 28 questions, each with exactly one correct option and no key in the prompt (516.7089ms)
+✔ classifies the example diagnostics and supports traceback and compiler formats (7.127ms)
+✔ each category has progressive hints and a single valid drill answer (6.2606ms)
+✔ metadata excludes raw code and diagnostics, malformed Gemini feedback is rejected (10.3765ms)
+✔ reopening a report does not inflate counts and recent history is bounded (1.2114ms)
+✔ Gemini requests need authentication and are disabled for the local demo (42.8093ms)
+✔ mentor passes validated inputs to the model and handles invalid or unavailable output (32.8548ms)
+✔ local and cloud stay within provider boundaries, auto can recover (287.5467ms)
+✔ browser memory is scoped, validated and bounded for follow-ups (40.2326ms)
+✔ follow-ups carry context and retrieval while concurrent learners stay separate (1370.3732ms)
+✔ all probes resolve from explicit text and remembered questions (15.0601ms)
+✔ bounded Python subset handles signs, precedence and lazy branches (2.0785ms)
+✔ wrong model answer is replaced and missing expression prompts clarification (836.5462ms)
+✔ last assignment wins and inline expressions take precedence over stale history (172.6659ms)
+✔ seed zero and nonzero drive scheduling, forecasting and replay together (2312.9908ms)
+✔ admin model selection isolates cached and in-flight requests (2621.7565ms)
+✔ word boundaries, aliases and job coverage are deterministic (16.6821ms)
+✔ all seven career paths include a task for each template skill and three interview prompts (1.8289ms)
+✔ the plan prioritises gaps and excludes résumé text and invalid completion markers (5.6609ms)
+✔ interview checklist and AI feedback only use approved fields (65.5981ms)
+✔ support check respects the audit window and rejects inconsistent histories (153.5061ms)
+✔ first practice comparisons change only other topics and preserve actual records (23.0758ms)
+✔ a changed next question and a changed earlier path are excluded separately (202.2461ms)
+✔ a stronger forecast never triggers removal of help (5.3835ms)
+✔ verifyHintAgainstDiagnostic replaces explicitly mismatched diagnoses (97.6649ms)
+✔ verifyHintAgainstDiagnostic preserves aligned hints (8.0587ms)
+✔ extended bank adds 4 topics and 56 unique curated items (84 total) (0.8714ms)
+✔ nextItemFair balances Decisions vs Loops ties across seeds reproducibly (3.9052ms)
+ℹ tests 44
+ℹ suites 0
+ℹ pass 44
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 19828.4141
+test exit 0
+
+> code-crafters@0.1.0 typecheck
+> tsc --noEmit
+
+tsc exit 0
+lint exit 0

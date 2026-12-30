@@ -1,0 +1,255 @@
+% !TeX program = pdflatex
+% !TeX encoding = UTF-8
+% Elsevier SoftwareX — Original Software Publication template (elsarticle)
+% Journal: SoftwareX (ISSN 2352-7110, Scopus & SCIE indexed)
+% Replace placeholder author names, affiliations, email, and GitHub release tag.
+\documentclass[preprint,12pt]{elsarticle}
+
+\usepackage{amsmath,amssymb}
+\usepackage{booktabs}
+\usepackage{threeparttable}
+\usepackage{graphicx}
+\usepackage{hyperref}
+
+\journal{SoftwareX}
+
+\begin{document}
+
+\begin{frontmatter}
+
+\title{Devly: An Open-Source, Dual-Backend Computing Education Platform Unifying Collaborative Coding, Adaptive Practice, and Auditable AI Workflows}
+
+\author[inst1]{First Author\corref{cor1}}
+\ead{author@institution.edu}
+\author[inst1]{Second Author}
+
+\cortext[cor1]{Corresponding author.}
+\affiliation[inst1]{organization={Department of Computer Science and Engineering, Institution},
+  addressline={Street and number},
+  city={City},
+  postcode={00000},
+  country={Country}}
+
+\begin{abstract}
+Software engineering learners commonly rely on fragmented tools---static roadmap sites, standalone compilers, interview portals, and unstructured AI chat interfaces---that lack coordinated progress tracking, role-scoped classroom oversight, or auditable learner modeling. \textbf{Devly} is an open-source, MIT-licensed full-stack web platform built with Next.js~15, TypeScript, and Monaco Editor that unifies these workflows inside a dual-backend architecture. Real-time collaborative editing rooms, user profiles, and domain roadmaps run on Firebase Authentication and Cloud Firestore (10 collections, 5 composite indexes, schema-validated security rules), while transactional learning history, mentor diagnostics, placement plans, and classroom dashboards run on PostgreSQL (7 tables). Seven Google Gemini~2.5 Flash flows orchestrated via Firebase Genkit enforce strict Zod output schemas, and untrusted code executes across 20 languages via the sandboxed JDoodle API. An auditable adaptive Python pilot (4 topics, 28 items) pairs prerequisite mastery gating with a per-learner online logistic forecaster. Automated verification passes 20 unit and 6 database integration tests. Reproducible simulation audits (30 seeds, 200-learner tie-breaking counterfactual, and 1,000-learner benchmark comparing 11 predictors) characterize forecast calibration, revealing that unpooled online updates beat a smoothed running rate in only 3/30 seeds (mean $\Delta\mathrm{Brier}=+0.00186$), whereas pooled models cut calibration error (ECE) from 0.0875 to 0.0066--0.0087.
+\end{abstract}
+
+\begin{keyword}
+computing education \sep adaptive learning \sep collaborative IDE \sep knowledge tracing \sep schema-validated AI \sep open-source software
+\end{keyword}
+
+\end{frontmatter}
+
+% -----------------------------------------------------------------------------
+% Required SoftwareX Code Metadata Table
+% -----------------------------------------------------------------------------
+\section*{Code metadata}
+\begin{table}[!ht]
+\centering
+\small
+\begin{tabular}{p{0.07\textwidth} p{0.34\textwidth} p{0.51\textwidth}}
+\toprule
+\textbf{Nr.} & \textbf{Code metadata description} & \textbf{Please fill in this column} \\
+\midrule
+C1 & Current code version & v0.1.0 (replace with tagged release) \\
+C2 & Permanent link to code/repository used for this code version & \url{https://github.com/phaneendrakumarbabu/devly} \\
+C3 & Permanent link to reproducible capsule & \url{https://github.com/phaneendrakumarbabu/devly/tree/main/research/rmiq} (add Zenodo DOI before submission) \\
+C4 & Legal code license & MIT License \\
+C5 & Code versioning system used & git \\
+C6 & Software code languages, tools and services used & TypeScript, Next.js~15, React~18, Python~3.14 (benchmarks), Firebase Auth/Firestore, PostgreSQL~17, Genkit, Google Gemini~2.5 Flash, JDoodle API, Docker, Zod \\
+C7 & Compilation requirements, operating environments and dependencies & Node.js $\ge 20$, npm $\ge 10$, optional Docker for local PostgreSQL; Python $\ge 3.10$ with \texttt{matplotlib} for figures; cross-platform (Windows/macOS/Linux) \\
+C8 & Link to developer documentation/manual & \url{https://github.com/phaneendrakumarbabu/devly/blob/main/readme.md} \\
+C9 & Support email for questions & \texttt{author@institution.edu} \\
+\bottomrule
+\end{tabular}
+\caption{Mandatory SoftwareX code metadata summary for Devly.}\label{tab:metadata}
+\end{table}
+
+% -----------------------------------------------------------------------------
+\section{Motivation and significance}
+
+Computing education tools are typically built as isolated utilities: static curriculum websites, single-user code sandboxes, competitive puzzle platforms, or unconstrained large language model (LLM) chat interfaces. When learners switch among disconnected tools, instructors lose visibility into progress, AI outputs arrive as unstructured prose that breaks downstream UI validation, and heuristic mastery rules are rarely tested against proper scoring rules \citep{Gneiting2007,Saito2015}.
+
+Meanwhile, modern knowledge-tracing and AI-tutoring systems demonstrate growing maturity across programming education. For instance, \textbf{Open TutorAI} \citep{ElHajji2026} already supports both local Ollama models and commercial APIs, \citet{Zhu2025} deploy an AI-driven Python/MQTT learning system using local LLM/RAG tooling, \textbf{YatCC-AI} \citep{Wu2026} delivers LLM-powered course scaffolding with debugging support, and \textbf{SHARP} \citep{Wang2026} combines milestone progress estimation and knowledge tracing to adapt Socratic hints using a cloud LLM with local components. Related modeling work investigates logistic, Bayesian, code-aware, error-aware, test-case-informed, and resubmission-aware knowledge tracing \citep{Corbett1995,Pavlik2021,Shi2022,Shaka2024,Duan2025,Liu2026}.
+
+Accordingly, \textbf{we do not claim Devly is a first-of-its-kind platform, nor do we propose a novel ML algorithm or claim improved student learning.} Rather, Devly is an open-source \emph{design and software integration contribution} that combines: (1) local-first AI mentoring with explicit dual-backend boundaries (Cloud Firestore for real-time collaboration vs.\ PostgreSQL for transactional learning records); (2) schema-validated AI flows (all 7 flows verified to route through \texttt{DEVLY\_AI\_MODE}, defaulting to local Ollama); (3) prerequisite-gated adaptive Python practice with transparent, auditable mastery forecasting; and (4) faculty classroom analytics that report aggregate error categories without exposing students' raw source code. Table~\ref{tab:comparison} summarizes how Devly compares against five closest systems.
+
+\begin{table}[!ht]
+\centering
+\scriptsize
+\begin{threeparttable}
+\caption{Feature comparison of Devly against closest published systems.}\label{tab:comparison}
+\begin{tabular}{p{0.21\textwidth} c c c c c c}
+\toprule
+\textbf{System} & \textbf{Hybrid AI} & \textbf{Open src.} & \textbf{Prereq. / KT} & \textbf{Mentor / hints} & \textbf{No-raw-code staff view} & \textbf{Collab IDE} \\
+\midrule
+Open TutorAI \citep{ElHajji2026} & Yes (Ollama/API) & Yes & NR & Yes & NR & NR \\
+Okayama sys.\ \citep{Zhu2025} & Local LLM/RAG & NR & NR & Yes & NR & NR \\
+YatCC-AI \citep{Wu2026} & LLM course plat. & NR & Adapt.\ scaff. & Yes (debug) & NR & NR \\
+SHARP \citep{Wang2026} & Cloud + local & NR & Yes (KT/mile.) & Yes (Socratic) & NR & NR \\
+Code-DKT \citep{Shi2022} & No (KT model) & NR & Yes (DKT) & No & NR & No \\
+\textbf{Devly (this work)} & \textbf{Yes (Ollama/Gem.)} & \textbf{Yes (MIT)} & \textbf{Yes (4-topic)} & \textbf{Yes (7 cat.)} & \textbf{Yes (agg.\ only)} & \textbf{Yes (FS)} \\
+\bottomrule
+\end{tabular}
+\begin{tablenotes}[flushleft]\footnotesize
+\item NR = not verified from the checked summaries; confirm against full texts prior to camera-ready submission. Devly's ``local'' mode keeps AI inference on \texttt{127.0.0.1:11434}; executed code still goes to JDoodle and collaborative rooms persist in Cloud Firestore.
+\end{tablenotes}
+\end{threeparttable}
+\end{table}
+
+We explicitly frame this submission as a \emph{software architecture and reproducible verification paper}: no live student trial has yet been conducted, so no causal learning gains are claimed.
+
+% -----------------------------------------------------------------------------
+\section{Software description}
+
+\subsection{Software architecture}
+
+Devly uses Next.js~15 (App Router, Turbopack, TypeScript~5) with Tailwind CSS, Radix UI primitives, and Monaco Editor. The codebase comprises 22 routed pages, 6 API route handlers (\texttt{/api/compiler}, \texttt{/api/learn}, \texttt{/api/learn/history}, \texttt{/api/mentor}, \texttt{/api/placement}, and \texttt{/api/ai-health}), and 7 structured AI flows (Fig.~\ref{fig:arch}).
+
+\begin{figure}[!ht]
+\centering
+\includegraphics[width=\textwidth]{images/fig1-architecture.pdf}
+\caption{Devly dual-backend software architecture separating real-time collaborative state (Firebase Authentication and Cloud Firestore), transactional learning and classroom records (PostgreSQL), schema-validated AI orchestration (Google Gemini via Firebase Genkit), and sandboxed multi-language code execution (JDoodle). Guest and demo modes fall back locally without exposing credentials.}\label{fig:arch}
+\end{figure}
+
+\textbf{Real-time backend (Firebase).} Firebase Authentication handles Email/Password sign-up/sign-in, password reset, email-link sign-in, and Google OAuth. Cloud Firestore (\texttt{(default)} Native Standard database, region \texttt{nam5}) persists 10 collections and subcollections: \texttt{users}, \texttt{userStats} (with \texttt{events}), \texttt{userProgress/\{uid\}/domains}, \texttt{courses}, \texttt{modules}, \texttt{lessons}, \texttt{questions}, \texttt{studentProgress}, \texttt{userRoadmaps}, and \texttt{collabRooms}. Five composite indexes support ordered queries. Deployed security rules enforce authentication, owner isolation, strict schema/type validation, immutable \texttt{userType} fields (blocking self-escalation to \texttt{teacher} or \texttt{admin}), and \texttt{where('uid', '==', uid)} query scoping on \texttt{userRoadmaps}, with an explicit default deny rule elsewhere.
+
+\textbf{Transactional backend (PostgreSQL).} Signed-in learning history, mentor diagnostics, placement plans, and classroom dashboards persist in PostgreSQL~17 across 7 normalized tables (\texttt{devly\_runs}, \texttt{devly\_answers}, \texttt{devly\_mentor\_events}, \texttt{devly\_classes}, \texttt{devly\_enrollments}, \texttt{devly\_assignments}, and \texttt{devly\_placement\_plans}). Route handlers verify Firebase ID tokens server-side with \texttt{firebase-admin}, derive workspace-scoped learner IDs, and reject stale concurrent writes with HTTP~409 inside database transactions. A partial unique index enforces at most one open Python run per learner while preserving archived runs.
+
+\textbf{Verified AI routing, admin telemetry, and offline mode.} All 7 Genkit flows in \texttt{src/ai/flows/} call \texttt{generateWithRetryAndFallback()} $\rightarrow$ \texttt{infer()}, confirming that \emph{every flow obeys \texttt{DEVLY\_AI\_MODE}} (defaulting to \texttt{local} / Ollama at \texttt{127.0.0.1:11434}). Note the exact privacy boundary: \texttt{local} mode keeps \emph{AI inference} on the Devly host, whereas \texttt{/compiler} still executes code via the remote JDoodle API and collaborative rooms store shared code in Cloud Firestore. Both \texttt{/api/ai-health} and \texttt{/api/admin/settings} require verified Firebase Admin authentication and \texttt{DEVLY\_ADMIN\_UID} (\texttt{401} unauthenticated, \texttt{403} non-admin). The Genkit client initializes lazily through a JavaScript \texttt{Proxy} so non-AI routes run cleanly without a Gemini key, and local demo modes (\texttt{npm run demo}, \texttt{npm run demo:db}) operate offline without cloud credentials.
+
+\subsection{Software functionalities}
+
+\begin{itemize}
+  \item \textbf{Collaborative IDE and sandboxed compiler (\texttt{/compiler}):} Multi-user Monaco Editor rooms synced via Firestore \texttt{onSnapshot} (code, language, cursor positions, and outputs), paired with remote isolated execution across 20 languages via the JDoodle API.
+  \item \textbf{Progressive Coding Mentor (\texttt{/mentor} and compiler panel):} Deterministic classification of compiler/runtime diagnostics into 7 categories (\texttt{bounds}, \texttt{name}, \texttt{type}, \texttt{division}, \texttt{syntax}, \texttt{recursion}, and \texttt{other}), each providing 3 staged hints and a formative check question. Compiler self-healing defaults to \texttt{false} so hints precede automated fixes.
+  \item \textbf{Structured AI learning utilities:} Seven Zod-validated Genkit flows power resource summarization (\texttt{/summarizer}), personalized roadmaps (\texttt{/explore}), project ideas (\texttt{/project-generator}), career advising (\texttt{/career-paths}), code analysis (\texttt{/code-analysis}), concept explanations, and a tech-news assistant.
+  \item \textbf{Adaptive Python practice pilot (\texttt{/learn}):} Four prerequisite-linked Python topics (\emph{Expressions}, \emph{Decisions}, \emph{Loops}, \emph{Lists}) with 7 fixed items per topic (2 diagnostic, 3 cycling practice, 2 final; 28 items total). Mastery score $S_t$ combines diagnostic percentage $B_t$ and the latest practice window ($n_t \le 3$, $c_t$ correct):
+  \begin{equation}\label{eq:score}
+    S_t = \operatorname{round}\!\left(B_t\!\left(1 - \frac{0.8\,n_t}{3}\right) + \frac{80\,c_t}{3}\right).
+  \end{equation}
+  Mastery requires $n_t = 3$ and $S_t \ge 80$. A per-learner online logistic forecaster predicts $p_k = \sigma(\mathbf{w}_k^\top \mathbf{x}_k)$ strictly test-then-update over 9 features (intercept, smoothed overall/topic log-odds, recent 5-item accuracy in $[-1,1]$, prior same-item result, and 4 topic indicators) with step size $\eta_k = 0.12/\sqrt{1 + k/50}$ and L2 penalty $\lambda = 0.01$ on non-intercept weights, routing learners to \emph{Guided} ($p_k < 0.50$), \emph{Standard} ($0.50 \le p_k < 0.75$), or \emph{Challenge} ($p_k \ge 0.75$) modes with manual override.
+  \item \textbf{Classroom dashboards (\texttt{/classroom}):} Server-configured administrator (\texttt{DEVLY\_ADMIN\_UID}) creates/transfers classes; instructors publish assignments with UTC due dates, inspect aggregate mentor error counts (without raw code), and export formula-safe CSV rosters; students join via private invite codes.
+  \item \textbf{Placement preparation (\texttt{/placement}):} Client-side PDF résumé parsing (\texttt{pdfjs-dist}) matched deterministically against job descriptions and 7 career templates to produce prioritized study plans and mock interview feedback.
+\end{itemize}
+
+% -----------------------------------------------------------------------------
+\section{Illustrative examples}
+
+\subsection{Quick-start walkthrough and automated verification}
+
+Developers can launch the complete adaptive practice and classroom walkthrough locally using \texttt{npm ci && npm run demo:db} (Docker PostgreSQL~17 on \texttt{127.0.0.1:15439}) or \texttt{npm run demo} (browser storage only), then visit \texttt{http://127.0.0.1:4000/learn}. All core invariants are verified automatically:
+\begin{itemize}
+  \item \textbf{Unit tests (\texttt{npm run test}):} 37/37 pass (prerequisite gating, mastery recovery from zero baseline, leakage-free forecasting, final-item exclusion, mentor classification, hybrid Ollama/Gemini routing, phase 16/17 tutor/support checks, auth checks, and placement plans).
+  \item \textbf{Database integration tests (\texttt{npm run test:db}):} 6/6 pass (admin isolation, classroom enrollment/transfer, HTTP~409 stale-write rejection, idempotent mentor events, placement plan persistence, and CSV formula safety).
+  \item \textbf{Static checks (\texttt{npm run typecheck}):} TypeScript \texttt{tsc --noEmit} passes with 0 errors.
+\end{itemize}
+
+\subsection{Reproducible simulation benchmark (1,000 learners)}
+
+To evaluate Devly's forecasting layer rigorously without human-subject data, we benchmarked 11 predictors on a fixed-seed (137) synthetic cohort split by learner into 600 training (10,031 forecasts), 200 validation (3,403), and 200 held-out test learners (3,361 second-run practice forecasts; 569 mistakes; 0 capped runs). Table~\ref{tab:sim} and Fig.~\ref{fig:sim} compare unpooled online predictors against cohort-fitted logistic regressions, Random Forest, XGBoost \citep{Chen2016}, Bayesian Knowledge Tracing \citep{Corbett1995}, and a 32-unit LSTM Deep KT baseline.
+
+\begin{table}[!ht]
+\centering
+\begin{threeparttable}
+\caption{Simulation benchmark on held-out second-run practice answers (200 learners, $n = 3{,}361$ forecasts, 569 mistakes; seed 137).}\label{tab:sim}
+\begin{tabular}{lcccccc}
+\toprule
+\textbf{Method} & \textbf{Brier} & \textbf{ECE} & \textbf{ROC AUC} & \textbf{Mistake AP} & \textbf{Caught} & \textbf{False alerts} \\
+\midrule
+Current-run rate        & 0.15154 & 0.0851 & 0.5521 & 0.1999 & 485 & 2,292 \\
+Online logistic (live)  & 0.15228 & 0.0875 & 0.5586 & 0.1983 & 460 & 2,051 \\
+Cumulative rate         & 0.16609 & 0.1521 & 0.5511 & 0.2006 & 559 & 2,723 \\
+Training prevalence     & 0.14065 & 0.0045 & 0.5000 & 0.1693 & 569 & 2,792 \\
+\midrule
+Core logistic           & 0.13675 & 0.0070 & 0.6287 & 0.2463 & 404 & 1,489 \\
+Logistic + errors       & 0.13668 & 0.0066 & 0.6293 & 0.2470 & 350 & 1,200 \\
+Logistic + prereqs      & 0.13678 & 0.0087 & 0.6287 & 0.2453 & 346 & 1,205 \\
+Random forest           & 0.13703 & 0.0078 & 0.6229 & 0.2389 & 361 & 1,260 \\
+XGBoost                 & 0.13682 & 0.0085 & 0.6268 & 0.2426 & 363 & 1,302 \\
+Bayesian KT             & 0.13901 & 0.0195 & 0.6035 & 0.2291 & 256 & 930 \\
+Deep KT (LSTM)          & 0.13931 & 0.0080 & 0.5759 & 0.2133 & 496 & 2,203 \\
+\bottomrule
+\end{tabular}
+\begin{tablenotes}[flushleft]\footnotesize
+\item Cutoffs maximize validation mistake F1 over $[0.01, 0.99]$. Source: \texttt{research/results/metrics.csv}.
+\end{tablenotes}
+\end{threeparttable}
+\end{table}
+
+\begin{figure}[!ht]
+\centering
+\includegraphics[width=\textwidth]{images/fig2-simulation-benchmark.pdf}
+\caption{Simulation benchmark across 11 predictors on 3,361 held-out second-run practice answers: (a) Brier score (dashed line marks constant training prevalence) and (b) 10-bin expected calibration error (ECE).}\label{fig:sim}
+\end{figure}
+
+Pooled cohort training dramatically lowered ECE (from $0.0875$ to $0.0066$--$0.0087$) and Brier error (\emph{logistic + errors} vs.\ prevalence: $\Delta = -0.00398$, 95\% learner-clustered bootstrap CI $[-0.00623, -0.00178]$ \citep{Bouwmeester2013}). Extra error-history ($\Delta = -0.000072$, CI $[-0.000167, +0.000019]$) and prerequisite ($\Delta = +0.000103$, CI $[-0.000029, +0.000242]$) features yielded intervals crossing zero. F1-optimized alerting flagged 1,550 of 3,361 attempts (350 true mistakes, 1,200 false alerts; 22.6\% precision), illustrating why automated alerts require explicit distraction costs.
+
+\subsection{30-seed sensitivity and tie-breaking counterfactual}
+
+Across 30 independent seeds (100 learners per seed; Fig.~\ref{fig:sens}a), the live online logistic model beat the smoothed running rate in only \textbf{3/30 seeds} (mean Brier $0.15427 \pm 0.00500$ vs.\ $0.15241 \pm 0.00495$; mean $\Delta = +0.00186$, range $[-0.00027, +0.00464]$). Table~\ref{tab:ties} and Fig.~\ref{fig:sens}b further run a 5-policy tie-breaking counterfactual (200 simulated learners per policy, mirrored from \texttt{src/lib/learning.ts}). Reversing curriculum index flips the \emph{Decisions}-over-\emph{Loops} first-tie skew from 93/0 to 0/74 while shifting mean practice length by only $0.06$ items ($26.60$ vs.\ $26.65$) and keeping final simulated accuracy within $0.795$--$0.811$.
+
+\begin{table}[!ht]
+\centering
+\begin{threeparttable}
+\caption{Tie-breaking counterfactual across five scheduling policies (200 simulated learners per policy).}\label{tab:ties}
+\begin{tabular}{lcccc}
+\toprule
+\textbf{Policy} & \textbf{Mean steps (SD)} & \textbf{First tie (D / L)} & \textbf{Diag. acc.} & \textbf{Final acc.} \\
+\midrule
+Curriculum (live) & 26.60 (7.19) & 93 / 0  & 0.575 & 0.799 \\
+Reverse index     & 26.65 (7.83) & 0 / 74  & 0.575 & 0.796 \\
+Random tie-break  & 26.80 (7.64) & 45 / 35 & 0.575 & 0.805 \\
+Round robin       & 26.80 (7.23) & 82 / 0  & 0.575 & 0.811 \\
+Random eligible   & 26.89 (7.10) & 57 / 25 & 0.575 & 0.795 \\
+\bottomrule
+\end{tabular}
+\begin{tablenotes}[flushleft]\footnotesize
+\item Source: \texttt{research/rmiq/policy\_audit.csv}. Mean practice items per topic stayed between 6.21 and 7.09.
+\end{tablenotes}
+\end{threeparttable}
+\end{table}
+
+\begin{figure}[!ht]
+\centering
+\includegraphics[width=\textwidth]{images/fig3-sensitivity-ties.pdf}
+\caption{(a) Distribution of paired Brier differences (online logistic minus smoothed running rate) across 30 seeds. (b) First-tie Decisions vs.\ Loops selections across five counterfactual scheduling policies (200 learners).}\label{fig:sens}
+\end{figure}
+
+% -----------------------------------------------------------------------------
+\section{Impact}
+
+Devly provides educators, capstone teams, and computing-education researchers with a ready-to-deploy, MIT-licensed reference codebase demonstrating how to integrate generative AI safely alongside deterministic pedagogy and strict dual-backend access control. Three practical engineering lessons transfer directly to similar platforms:
+\begin{enumerate}
+  \item \textbf{Schema validation and graceful degradation:} Wrapping Genkit in a lazy \texttt{Proxy} and enforcing Zod schemas isolates AI failures from core auth, editor, and classroom workflows.
+  \item \textbf{Auditing beats assumptions:} The 30-seed sensitivity audit caught early-variance miscalibration in unpooled online updates ($\mathrm{ECE}=0.0875$), providing clear empirical justification to replace them with shrunk cohort priors before classroom deployment.
+  \item \textbf{Separating policy UX from completion:} Counterfactual simulation showed that deterministic tie-breaking shapes topic order (93--0) without materially changing mastery-gate length ($26.60$ vs.\ $26.65$ items).
+\end{enumerate}
+
+\textbf{Limitations:} No human-subjects trial has been executed, so pedagogical efficacy remains unproven; the audited Python pilot covers only 4 topics and 28 items without calibrated IRT difficulty; and live AI/compiler flows depend on external Gemini and JDoodle API quotas. A preregistered, ethics-approved classroom comparison against a fixed-order control with an expanded item bank and independent pre/post tests is the required next step.
+
+% -----------------------------------------------------------------------------
+\section{Conclusions}
+
+Devly unifies real-time collaborative coding, sandboxed 20-language execution, local-first AI mentoring, placement planning, aggregate-only classroom dashboards, and adaptive Python practice in a tested, MIT-licensed dual-backend web application. Reproducible automated tests (37 unit, 6 PostgreSQL integration) and simulation audits (1,000-learner benchmark, 30-seed sensitivity, 5-policy counterfactual) establish an honest software baseline and pinpoint concrete improvements---most notably shrinking per-learner online forecasts toward cohort-calibrated priors and running a controlled classroom trial---prior to claiming educational impact.
+
+% -----------------------------------------------------------------------------
+\section*{CRediT authorship contribution statement}
+Replace with verified human author contributions prior to submission.
+
+\section*{Declaration of competing interest}
+The authors declare that they have no known competing financial interests or personal relationships that could have appeared to influence the work reported in this paper.
+
+\section*{Acknowledgements}
+Replace with institutional acknowledgements prior to submission.
+
+\section*{Data and code availability}
+The complete Devly source code (MIT License), automated test suites, simulation scripts, figure generator (\texttt{research/rmiq/audit\_and\_figures.py}), and aggregate CSV outputs are hosted at \url{https://github.com/phaneendrakumarbabu/devly}. No raw student identifiers, API keys, or environment secrets are included.
+
+\section*{Use of generative AI}
+Generative AI tools assisted with software implementation, Firestore security-rule drafting, LaTeX formatting, and manuscript editing. Human authors reviewed, verified all code, figures, numbers, and citations, and take full responsibility for the final submission.
+
+\bibliographystyle{elsarticle-num}
+\bibliography{references}
+
+\end{document}

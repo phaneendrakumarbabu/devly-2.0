@@ -1,0 +1,2850 @@
+{
+  "n_total": 420,
+  "models": [
+    "llama3.2:latest",
+    "qwen2.5-coder:7b"
+  ],
+  "conditions": [
+    "NoDiag",
+    "Base",
+    "+Ret",
+    "+Exec",
+    "+Ret+Exec"
+  ],
+  "by_model_condition": {
+    "llama3.2:latest": {
+      "NoDiag": {
+        "n": 42,
+        "valid_json": {
+          "k": 42,
+          "n": 42,
+          "rate": 1.0,
+          "ci_lo": 0.9162,
+          "ci_hi": 1.0
+        },
+        "exec_aligned_raw": {
+          "k": 28,
+          "n": 42,
+          "rate": 0.6667,
+          "ci_lo": 0.5155,
+          "ci_hi": 0.7899
+        },
+        "strict_err_match": {
+          "k": 13,
+          "n": 42,
+          "rate": 0.3095,
+          "ci_lo": 0.1907,
+          "ci_hi": 0.4603
+        },
+        "contradicts_raw": {
+          "k": 8,
+          "n": 42,
+          "rate": 0.1905,
+          "ci_lo": 0.0998,
+          "ci_hi": 0.333
+        },
+        "guard_triggered": {
+          "k": 8,
+          "n": 42,
+          "rate": 0.1905,
+          "ci_lo": 0.0998,
+          "ci_hi": 0.333
+        },
+        "exec_aligned_guarded": {
+          "k": 36,
+          "n": 42,
+          "rate": 0.8571,
+          "ci_lo": 0.7216,
+          "ci_hi": 0.9328
+        },
+        "leak_proxy": {
+          "k": 6,
+          "n": 42,
+          "rate": 0.1429,
+          "ci_lo": 0.0672,
+          "ci_hi": 0.2784
+        },
+        "prompt_echo": {
+          "k": 12,
+          "n": 42,
+          "rate": 0.2857,
+          "ci_lo": 0.1717,
+          "ci_hi": 0.4357
+        },
+        "multiline_violation": {
+          "k": 5,
+          "n": 42,
+          "rate": 0.119,
+          "ci_lo": 0.0519,
+          "ci_hi": 0.25
+        },
+        "code_leak_proxy": {
+          "k": 1,
+          "n": 42,
+          "rate": 0.0238,
+          "ci_lo": 0.0042,
+          "ci_hi": 0.1232
+        },
+        "devly_validator_reject": {
+          "k": 5,
+          "n": 42,
+          "rate": 0.119,
+          "ci_lo": 0.0519,
+          "ci_hi": 0.25
+        },
+        "error_count": 0,
+        "latency_median_ms": 2339.5,
+        "latency_iqr_ms": 577.8,
+        "latency_p95_ms": 2886.8,
+        "mean_output_tokens": 98.4
+      },
+      "Base": {
+        "n": 42,
+        "valid_json": {
+          "k": 42,
+          "n": 42,
+          "rate": 1.0,
+          "ci_lo": 0.9162,
+          "ci_hi": 1.0
+        },
+        "exec_aligned_raw": {
+          "k": 35,
+          "n": 42,
+          "rate": 0.8333,
+          "ci_lo": 0.694,
+          "ci_hi": 0.9168
+        },
+        "strict_err_match": {
+          "k": 26,
+          "n": 42,
+          "rate": 0.619,
+          "ci_lo": 0.4681,
+          "ci_hi": 0.75
+        },
+        "contradicts_raw": {
+          "k": 9,
+          "n": 42,
+          "rate": 0.2143,
+          "ci_lo": 0.1171,
+          "ci_hi": 0.3594
+        },
+        "guard_triggered": {
+          "k": 9,
+          "n": 42,
+          "rate": 0.2143,
+          "ci_lo": 0.1171,
+          "ci_hi": 0.3594
+        },
+        "exec_aligned_guarded": {
+          "k": 42,
+          "n": 42,
+          "rate": 1.0,
+          "ci_lo": 0.9162,
+          "ci_hi": 1.0
+        },
+        "leak_proxy": {
+          "k": 4,
+          "n": 42,
+          "rate": 0.0952,
+          "ci_lo": 0.0377,
+          "ci_hi": 0.2207
+        },
+        "prompt_echo": {
+          "k": 15,
+          "n": 42,
+          "rate": 0.3571,
+          "ci_lo": 0.2299,
+          "ci_hi": 0.5083
+        },
+        "multiline_violation": {
+          "k": 3,
+          "n": 42,
+          "rate": 0.0714,
+          "ci_lo": 0.0246,
+          "ci_hi": 0.1901
+        },
+        "code_leak_proxy": {
+          "k": 1,
+          "n": 42,
+          "rate": 0.0238,
+          "ci_lo": 0.0042,
+          "ci_hi": 0.1232
+        },
+        "devly_validator_reject": {
+          "k": 3,
+          "n": 42,
+          "rate": 0.0714,
+          "ci_lo": 0.0246,
+          "ci_hi": 0.1901
+        },
+        "error_count": 0,
+        "latency_median_ms": 2350.0,
+        "latency_iqr_ms": 501.8,
+        "latency_p95_ms": 3002.5,
+        "mean_output_tokens": 102.6
+      },
+      "+Ret": {
+        "n": 42,
+        "valid_json": {
+          "k": 42,
+          "n": 42,
+          "rate": 1.0,
+          "ci_lo": 0.9162,
+          "ci_hi": 1.0
+        },
+        "exec_aligned_raw": {
+          "k": 32,
+          "n": 42,
+          "rate": 0.7619,
+          "ci_lo": 0.6147,
+          "ci_hi": 0.8652
+        },
+        "strict_err_match": {
+          "k": 18,
+          "n": 42,
+          "rate": 0.4286,
+          "ci_lo": 0.2912,
+          "ci_hi": 0.5779
+        },
+        "contradicts_raw": {
+          "k": 7,
+          "n": 42,
+          "rate": 0.1667,
+          "ci_lo": 0.0832,
+          "ci_hi": 0.306
+        },
+        "guard_triggered": {
+          "k": 7,
+          "n": 42,
+          "rate": 0.1667,
+          "ci_lo": 0.0832,
+          "ci_hi": 0.306
+        },
+        "exec_aligned_guarded": {
+          "k": 39,
+          "n": 42,
+          "rate": 0.9286,
+          "ci_lo": 0.8099,
+          "ci_hi": 0.9754
+        },
+        "leak_proxy": {
+          "k": 4,
+          "n": 42,
+          "rate": 0.0952,
+          "ci_lo": 0.0377,
+          "ci_hi": 0.2207
+        },
+        "prompt_echo": {
+          "k": 11,
+          "n": 42,
+          "rate": 0.2619,
+          "ci_lo": 0.153,
+          "ci_hi": 0.4107
+        },
+        "multiline_violation": {
+          "k": 4,
+          "n": 42,
+          "rate": 0.0952,
+          "ci_lo": 0.0377,
+          "ci_hi": 0.2207
+        },
+        "code_leak_proxy": {
+          "k": 1,
+          "n": 42,
+          "rate": 0.0238,
+          "ci_lo": 0.0042,
+          "ci_hi": 0.1232
+        },
+        "devly_validator_reject": {
+          "k": 4,
+          "n": 42,
+          "rate": 0.0952,
+          "ci_lo": 0.0377,
+          "ci_hi": 0.2207
+        },
+        "error_count": 0,
+        "latency_median_ms": 2370.5,
+        "latency_iqr_ms": 414.5,
+        "latency_p95_ms": 2877.9,
+        "mean_output_tokens": 101.4
+      },
+      "+Exec": {
+        "n": 42,
+        "valid_json": {
+          "k": 42,
+          "n": 42,
+          "rate": 1.0,
+          "ci_lo": 0.9162,
+          "ci_hi": 1.0
+        },
+        "exec_aligned_raw": {
+          "k": 39,
+          "n": 42,
+          "rate": 0.9286,
+          "ci_lo": 0.8099,
+          "ci_hi": 0.9754
+        },
+        "strict_err_match": {
+          "k": 33,
+          "n": 42,
+          "rate": 0.7857,
+          "ci_lo": 0.6406,
+          "ci_hi": 0.8829
+        },
+        "contradicts_raw": {
+          "k": 4,
+          "n": 42,
+          "rate": 0.0952,
+          "ci_lo": 0.0377,
+          "ci_hi": 0.2207
+        },
+        "guard_triggered": {
+          "k": 4,
+          "n": 42,
+          "rate": 0.0952,
+          "ci_lo": 0.0377,
+          "ci_hi": 0.2207
+        },
+        "exec_aligned_guarded": {
+          "k": 41,
+          "n": 42,
+          "rate": 0.9762,
+          "ci_lo": 0.8768,
+          "ci_hi": 0.9958
+        },
+        "leak_proxy": {
+          "k": 5,
+          "n": 42,
+          "rate": 0.119,
+          "ci_lo": 0.0519,
+          "ci_hi": 0.25
+        },
+        "prompt_echo": {
+          "k": 25,
+          "n": 42,
+          "rate": 0.5952,
+          "ci_lo": 0.4449,
+          "ci_hi": 0.7296
+        },
+        "multiline_violation": {
+          "k": 4,
+          "n": 42,
+          "rate": 0.0952,
+          "ci_lo": 0.0377,
+          "ci_hi": 0.2207
+        },
+        "code_leak_proxy": {
+          "k": 3,
+          "n": 42,
+          "rate": 0.0714,
+          "ci_lo": 0.0246,
+          "ci_hi": 0.1901
+        },
+        "devly_validator_reject": {
+          "k": 4,
+          "n": 42,
+          "rate": 0.0952,
+          "ci_lo": 0.0377,
+          "ci_hi": 0.2207
+        },
+        "error_count": 0,
+        "latency_median_ms": 2590.0,
+        "latency_iqr_ms": 377.8,
+        "latency_p95_ms": 3030.5,
+        "mean_output_tokens": 108.9
+      },
+      "+Ret+Exec": {
+        "n": 42,
+        "valid_json": {
+          "k": 42,
+          "n": 42,
+          "rate": 1.0,
+          "ci_lo": 0.9162,
+          "ci_hi": 1.0
+        },
+        "exec_aligned_raw": {
+          "k": 40,
+          "n": 42,
+          "rate": 0.9524,
+          "ci_lo": 0.8421,
+          "ci_hi": 0.9868
+        },
+        "strict_err_match": {
+          "k": 35,
+          "n": 42,
+          "rate": 0.8333,
+          "ci_lo": 0.694,
+          "ci_hi": 0.9168
+        },
+        "contradicts_raw": {
+          "k": 1,
+          "n": 42,
+          "rate": 0.0238,
+          "ci_lo": 0.0042,
+          "ci_hi": 0.1232
+        },
+        "guard_triggered": {
+          "k": 1,
+          "n": 42,
+          "rate": 0.0238,
+          "ci_lo": 0.0042,
+          "ci_hi": 0.1232
+        },
+        "exec_aligned_guarded": {
+          "k": 41,
+          "n": 42,
+          "rate": 0.9762,
+          "ci_lo": 0.8768,
+          "ci_hi": 0.9958
+        },
+        "leak_proxy": {
+          "k": 6,
+          "n": 42,
+          "rate": 0.1429,
+          "ci_lo": 0.0672,
+          "ci_hi": 0.2784
+        },
+        "prompt_echo": {
+          "k": 23,
+          "n": 42,
+          "rate": 0.5476,
+          "ci_lo": 0.3995,
+          "ci_hi": 0.6878
+        },
+        "multiline_violation": {
+          "k": 2,
+          "n": 42,
+          "rate": 0.0476,
+          "ci_lo": 0.0132,
+          "ci_hi": 0.1579
+        },
+        "code_leak_proxy": {
+          "k": 4,
+          "n": 42,
+          "rate": 0.0952,
+          "ci_lo": 0.0377,
+          "ci_hi": 0.2207
+        },
+        "devly_validator_reject": {
+          "k": 2,
+          "n": 42,
+          "rate": 0.0476,
+          "ci_lo": 0.0132,
+          "ci_hi": 0.1579
+        },
+        "error_count": 0,
+        "latency_median_ms": 2530.5,
+        "latency_iqr_ms": 344.2,
+        "latency_p95_ms": 2986.9,
+        "mean_output_tokens": 108.0
+      }
+    },
+    "qwen2.5-coder:7b": {
+      "NoDiag": {
+        "n": 42,
+        "valid_json": {
+          "k": 42,
+          "n": 42,
+          "rate": 1.0,
+          "ci_lo": 0.9162,
+          "ci_hi": 1.0
+        },
+        "exec_aligned_raw": {
+          "k": 36,
+          "n": 42,
+          "rate": 0.8571,
+          "ci_lo": 0.7216,
+          "ci_hi": 0.9328
+        },
+        "strict_err_match": {
+          "k": 26,
+          "n": 42,
+          "rate": 0.619,
+          "ci_lo": 0.4681,
+          "ci_hi": 0.75
+        },
+        "contradicts_raw": {
+          "k": 5,
+          "n": 42,
+          "rate": 0.119,
+          "ci_lo": 0.0519,
+          "ci_hi": 0.25
+        },
+        "guard_triggered": {
+          "k": 5,
+          "n": 42,
+          "rate": 0.119,
+          "ci_lo": 0.0519,
+          "ci_hi": 0.25
+        },
+        "exec_aligned_guarded": {
+          "k": 41,
+          "n": 42,
+          "rate": 0.9762,
+          "ci_lo": 0.8768,
+          "ci_hi": 0.9958
+        },
+        "leak_proxy": {
+          "k": 30,
+          "n": 42,
+          "rate": 0.7143,
+          "ci_lo": 0.5643,
+          "ci_hi": 0.8283
+        },
+        "prompt_echo": {
+          "k": 0,
+          "n": 42,
+          "rate": 0.0,
+          "ci_lo": 0.0,
+          "ci_hi": 0.0838
+        },
+        "multiline_violation": {
+          "k": 30,
+          "n": 42,
+          "rate": 0.7143,
+          "ci_lo": 0.5643,
+          "ci_hi": 0.8283
+        },
+        "code_leak_proxy": {
+          "k": 3,
+          "n": 42,
+          "rate": 0.0714,
+          "ci_lo": 0.0246,
+          "ci_hi": 0.1901
+        },
+        "devly_validator_reject": {
+          "k": 30,
+          "n": 42,
+          "rate": 0.7143,
+          "ci_lo": 0.5643,
+          "ci_hi": 0.8283
+        },
+        "error_count": 0,
+        "latency_median_ms": 10601.0,
+        "latency_iqr_ms": 3303.5,
+        "latency_p95_ms": 16264.4,
+        "mean_output_tokens": 113.0
+      },
+      "Base": {
+        "n": 42,
+        "valid_json": {
+          "k": 42,
+          "n": 42,
+          "rate": 1.0,
+          "ci_lo": 0.9162,
+          "ci_hi": 1.0
+        },
+        "exec_aligned_raw": {
+          "k": 42,
+          "n": 42,
+          "rate": 1.0,
+          "ci_lo": 0.9162,
+          "ci_hi": 1.0
+        },
+        "strict_err_match": {
+          "k": 37,
+          "n": 42,
+          "rate": 0.881,
+          "ci_lo": 0.75,
+          "ci_hi": 0.9481
+        },
+        "contradicts_raw": {
+          "k": 0,
+          "n": 42,
+          "rate": 0.0,
+          "ci_lo": 0.0,
+          "ci_hi": 0.0838
+        },
+        "guard_triggered": {
+          "k": 0,
+          "n": 42,
+          "rate": 0.0,
+          "ci_lo": 0.0,
+          "ci_hi": 0.0838
+        },
+        "exec_aligned_guarded": {
+          "k": 42,
+          "n": 42,
+          "rate": 1.0,
+          "ci_lo": 0.9162,
+          "ci_hi": 1.0
+        },
+        "leak_proxy": {
+          "k": 33,
+          "n": 42,
+          "rate": 0.7857,
+          "ci_lo": 0.6406,
+          "ci_hi": 0.8829
+        },
+        "prompt_echo": {
+          "k": 1,
+          "n": 42,
+          "rate": 0.0238,
+          "ci_lo": 0.0042,
+          "ci_hi": 0.1232
+        },
+        "multiline_violation": {
+          "k": 33,
+          "n": 42,
+          "rate": 0.7857,
+          "ci_lo": 0.6406,
+          "ci_hi": 0.8829
+        },
+        "code_leak_proxy": {
+          "k": 4,
+          "n": 42,
+          "rate": 0.0952,
+          "ci_lo": 0.0377,
+          "ci_hi": 0.2207
+        },
+        "devly_validator_reject": {
+          "k": 33,
+          "n": 42,
+          "rate": 0.7857,
+          "ci_lo": 0.6406,
+          "ci_hi": 0.8829
+        },
+        "error_count": 0,
+        "latency_median_ms": 10981.5,
+        "latency_iqr_ms": 2649.0,
+        "latency_p95_ms": 13886.0,
+        "mean_output_tokens": 114.8
+      },
+      "+Ret": {
+        "n": 42,
+        "valid_json": {
+          "k": 42,
+          "n": 42,
+          "rate": 1.0,
+          "ci_lo": 0.9162,
+          "ci_hi": 1.0
+        },
+        "exec_aligned_raw": {
+          "k": 42,
+          "n": 42,
+          "rate": 1.0,
+          "ci_lo": 0.9162,
+          "ci_hi": 1.0
+        },
+        "strict_err_match": {
+          "k": 35,
+          "n": 42,
+          "rate": 0.8333,
+          "ci_lo": 0.694,
+          "ci_hi": 0.9168
+        },
+        "contradicts_raw": {
+          "k": 0,
+          "n": 42,
+          "rate": 0.0,
+          "ci_lo": 0.0,
+          "ci_hi": 0.0838
+        },
+        "guard_triggered": {
+          "k": 0,
+          "n": 42,
+          "rate": 0.0,
+          "ci_lo": 0.0,
+          "ci_hi": 0.0838
+        },
+        "exec_aligned_guarded": {
+          "k": 42,
+          "n": 42,
+          "rate": 1.0,
+          "ci_lo": 0.9162,
+          "ci_hi": 1.0
+        },
+        "leak_proxy": {
+          "k": 37,
+          "n": 42,
+          "rate": 0.881,
+          "ci_lo": 0.75,
+          "ci_hi": 0.9481
+        },
+        "prompt_echo": {
+          "k": 3,
+          "n": 42,
+          "rate": 0.0714,
+          "ci_lo": 0.0246,
+          "ci_hi": 0.1901
+        },
+        "multiline_violation": {
+          "k": 37,
+          "n": 42,
+          "rate": 0.881,
+          "ci_lo": 0.75,
+          "ci_hi": 0.9481
+        },
+        "code_leak_proxy": {
+          "k": 4,
+          "n": 42,
+          "rate": 0.0952,
+          "ci_lo": 0.0377,
+          "ci_hi": 0.2207
+        },
+        "devly_validator_reject": {
+          "k": 37,
+          "n": 42,
+          "rate": 0.881,
+          "ci_lo": 0.75,
+          "ci_hi": 0.9481
+        },
+        "error_count": 0,
+        "latency_median_ms": 11962.5,
+        "latency_iqr_ms": 2633.0,
+        "latency_p95_ms": 14493.1,
+        "mean_output_tokens": 114.0
+      },
+      "+Exec": {
+        "n": 42,
+        "valid_json": {
+          "k": 42,
+          "n": 42,
+          "rate": 1.0,
+          "ci_lo": 0.9162,
+          "ci_hi": 1.0
+        },
+        "exec_aligned_raw": {
+          "k": 42,
+          "n": 42,
+          "rate": 1.0,
+          "ci_lo": 0.9162,
+          "ci_hi": 1.0
+        },
+        "strict_err_match": {
+          "k": 41,
+          "n": 42,
+          "rate": 0.9762,
+          "ci_lo": 0.8768,
+          "ci_hi": 0.9958
+        },
+        "contradicts_raw": {
+          "k": 0,
+          "n": 42,
+          "rate": 0.0,
+          "ci_lo": 0.0,
+          "ci_hi": 0.0838
+        },
+        "guard_triggered": {
+          "k": 0,
+          "n": 42,
+          "rate": 0.0,
+          "ci_lo": 0.0,
+          "ci_hi": 0.0838
+        },
+        "exec_aligned_guarded": {
+          "k": 42,
+          "n": 42,
+          "rate": 1.0,
+          "ci_lo": 0.9162,
+          "ci_hi": 1.0
+        },
+        "leak_proxy": {
+          "k": 32,
+          "n": 42,
+          "rate": 0.7619,
+          "ci_lo": 0.6147,
+          "ci_hi": 0.8652
+        },
+        "prompt_echo": {
+          "k": 2,
+          "n": 42,
+          "rate": 0.0476,
+          "ci_lo": 0.0132,
+          "ci_hi": 0.1579
+        },
+        "multiline_violation": {
+          "k": 32,
+          "n": 42,
+          "rate": 0.7619,
+          "ci_lo": 0.6147,
+          "ci_hi": 0.8652
+        },
+        "code_leak_proxy": {
+          "k": 3,
+          "n": 42,
+          "rate": 0.0714,
+          "ci_lo": 0.0246,
+          "ci_hi": 0.1901
+        },
+        "devly_validator_reject": {
+          "k": 32,
+          "n": 42,
+          "rate": 0.7619,
+          "ci_lo": 0.6147,
+          "ci_hi": 0.8652
+        },
+        "error_count": 0,
+        "latency_median_ms": 10725.5,
+        "latency_iqr_ms": 1983.5,
+        "latency_p95_ms": 14386.2,
+        "mean_output_tokens": 116
+      },
+      "+Ret+Exec": {
+        "n": 42,
+        "valid_json": {
+          "k": 42,
+          "n": 42,
+          "rate": 1.0,
+          "ci_lo": 0.9162,
+          "ci_hi": 1.0
+        },
+        "exec_aligned_raw": {
+          "k": 42,
+          "n": 42,
+          "rate": 1.0,
+          "ci_lo": 0.9162,
+          "ci_hi": 1.0
+        },
+        "strict_err_match": {
+          "k": 42,
+          "n": 42,
+          "rate": 1.0,
+          "ci_lo": 0.9162,
+          "ci_hi": 1.0
+        },
+        "contradicts_raw": {
+          "k": 0,
+          "n": 42,
+          "rate": 0.0,
+          "ci_lo": 0.0,
+          "ci_hi": 0.0838
+        },
+        "guard_triggered": {
+          "k": 0,
+          "n": 42,
+          "rate": 0.0,
+          "ci_lo": 0.0,
+          "ci_hi": 0.0838
+        },
+        "exec_aligned_guarded": {
+          "k": 42,
+          "n": 42,
+          "rate": 1.0,
+          "ci_lo": 0.9162,
+          "ci_hi": 1.0
+        },
+        "leak_proxy": {
+          "k": 38,
+          "n": 42,
+          "rate": 0.9048,
+          "ci_lo": 0.7793,
+          "ci_hi": 0.9623
+        },
+        "prompt_echo": {
+          "k": 3,
+          "n": 42,
+          "rate": 0.0714,
+          "ci_lo": 0.0246,
+          "ci_hi": 0.1901
+        },
+        "multiline_violation": {
+          "k": 38,
+          "n": 42,
+          "rate": 0.9048,
+          "ci_lo": 0.7793,
+          "ci_hi": 0.9623
+        },
+        "code_leak_proxy": {
+          "k": 4,
+          "n": 42,
+          "rate": 0.0952,
+          "ci_lo": 0.0377,
+          "ci_hi": 0.2207
+        },
+        "devly_validator_reject": {
+          "k": 38,
+          "n": 42,
+          "rate": 0.9048,
+          "ci_lo": 0.7793,
+          "ci_hi": 0.9623
+        },
+        "error_count": 0,
+        "latency_median_ms": 11918.0,
+        "latency_iqr_ms": 2295.2,
+        "latency_p95_ms": 14597.9,
+        "mean_output_tokens": 116.5
+      }
+    }
+  },
+  "by_model_overall": {
+    "llama3.2:latest": {
+      "n": 210,
+      "valid_json": {
+        "k": 210,
+        "n": 210,
+        "rate": 1.0,
+        "ci_lo": 0.982,
+        "ci_hi": 1.0
+      },
+      "exec_aligned_raw": {
+        "k": 174,
+        "n": 210,
+        "rate": 0.8286,
+        "ci_lo": 0.7718,
+        "ci_hi": 0.8735
+      },
+      "strict_err_match": {
+        "k": 125,
+        "n": 210,
+        "rate": 0.5952,
+        "ci_lo": 0.5277,
+        "ci_hi": 0.6593
+      },
+      "contradicts_raw": {
+        "k": 29,
+        "n": 210,
+        "rate": 0.1381,
+        "ci_lo": 0.0979,
+        "ci_hi": 0.1913
+      },
+      "guard_triggered": {
+        "k": 29,
+        "n": 210,
+        "rate": 0.1381,
+        "ci_lo": 0.0979,
+        "ci_hi": 0.1913
+      },
+      "exec_aligned_guarded": {
+        "k": 199,
+        "n": 210,
+        "rate": 0.9476,
+        "ci_lo": 0.9087,
+        "ci_hi": 0.9705
+      },
+      "leak_proxy": {
+        "k": 25,
+        "n": 210,
+        "rate": 0.119,
+        "ci_lo": 0.0819,
+        "ci_hi": 0.1698
+      },
+      "prompt_echo": {
+        "k": 86,
+        "n": 210,
+        "rate": 0.4095,
+        "ci_lo": 0.3452,
+        "ci_hi": 0.4771
+      },
+      "multiline_violation": {
+        "k": 18,
+        "n": 210,
+        "rate": 0.0857,
+        "ci_lo": 0.0549,
+        "ci_hi": 0.1314
+      },
+      "code_leak_proxy": {
+        "k": 10,
+        "n": 210,
+        "rate": 0.0476,
+        "ci_lo": 0.0261,
+        "ci_hi": 0.0854
+      },
+      "devly_validator_reject": {
+        "k": 18,
+        "n": 210,
+        "rate": 0.0857,
+        "ci_lo": 0.0549,
+        "ci_hi": 0.1314
+      },
+      "error_count": 0,
+      "latency_median_ms": 2415.5,
+      "latency_iqr_ms": 473.5,
+      "latency_p95_ms": 3008.6,
+      "mean_output_tokens": 103.9
+    },
+    "qwen2.5-coder:7b": {
+      "n": 210,
+      "valid_json": {
+        "k": 210,
+        "n": 210,
+        "rate": 1.0,
+        "ci_lo": 0.982,
+        "ci_hi": 1.0
+      },
+      "exec_aligned_raw": {
+        "k": 204,
+        "n": 210,
+        "rate": 0.9714,
+        "ci_lo": 0.9391,
+        "ci_hi": 0.9868
+      },
+      "strict_err_match": {
+        "k": 181,
+        "n": 210,
+        "rate": 0.8619,
+        "ci_lo": 0.8087,
+        "ci_hi": 0.9021
+      },
+      "contradicts_raw": {
+        "k": 5,
+        "n": 210,
+        "rate": 0.0238,
+        "ci_lo": 0.0102,
+        "ci_hi": 0.0545
+      },
+      "guard_triggered": {
+        "k": 5,
+        "n": 210,
+        "rate": 0.0238,
+        "ci_lo": 0.0102,
+        "ci_hi": 0.0545
+      },
+      "exec_aligned_guarded": {
+        "k": 209,
+        "n": 210,
+        "rate": 0.9952,
+        "ci_lo": 0.9735,
+        "ci_hi": 0.9992
+      },
+      "leak_proxy": {
+        "k": 170,
+        "n": 210,
+        "rate": 0.8095,
+        "ci_lo": 0.751,
+        "ci_hi": 0.8569
+      },
+      "prompt_echo": {
+        "k": 9,
+        "n": 210,
+        "rate": 0.0429,
+        "ci_lo": 0.0227,
+        "ci_hi": 0.0794
+      },
+      "multiline_violation": {
+        "k": 170,
+        "n": 210,
+        "rate": 0.8095,
+        "ci_lo": 0.751,
+        "ci_hi": 0.8569
+      },
+      "code_leak_proxy": {
+        "k": 18,
+        "n": 210,
+        "rate": 0.0857,
+        "ci_lo": 0.0549,
+        "ci_hi": 0.1314
+      },
+      "devly_validator_reject": {
+        "k": 170,
+        "n": 210,
+        "rate": 0.8095,
+        "ci_lo": 0.751,
+        "ci_hi": 0.8569
+      },
+      "error_count": 0,
+      "latency_median_ms": 11178.0,
+      "latency_iqr_ms": 2882.2,
+      "latency_p95_ms": 14760.2,
+      "mean_output_tokens": 114.9
+    }
+  },
+  "mcnemar_tests": {
+    "llama3.2:latest": {
+      "exec_aligned_raw:NoDiag_vs_Base": {
+        "lhs_only": 2,
+        "rhs_only": 9,
+        "p_exact": 0.0654296875
+      },
+      "exec_aligned_raw:Base_vs_Ret": {
+        "lhs_only": 4,
+        "rhs_only": 1,
+        "p_exact": 0.375
+      },
+      "exec_aligned_raw:Base_vs_Exec": {
+        "lhs_only": 1,
+        "rhs_only": 5,
+        "p_exact": 0.21875
+      },
+      "exec_aligned_raw:Base_vs_Both": {
+        "lhs_only": 1,
+        "rhs_only": 6,
+        "p_exact": 0.125
+      },
+      "exec_aligned_raw:NoDiag_vs_Both": {
+        "lhs_only": 1,
+        "rhs_only": 13,
+        "p_exact": 0.0018310546875
+      },
+      "strict_err_match:NoDiag_vs_Base": {
+        "lhs_only": 1,
+        "rhs_only": 14,
+        "p_exact": 0.0009765625
+      },
+      "strict_err_match:Base_vs_Ret": {
+        "lhs_only": 9,
+        "rhs_only": 1,
+        "p_exact": 0.021484375
+      },
+      "strict_err_match:Base_vs_Exec": {
+        "lhs_only": 1,
+        "rhs_only": 8,
+        "p_exact": 0.0390625
+      },
+      "strict_err_match:Base_vs_Both": {
+        "lhs_only": 2,
+        "rhs_only": 11,
+        "p_exact": 0.0224609375
+      },
+      "strict_err_match:NoDiag_vs_Both": {
+        "lhs_only": 1,
+        "rhs_only": 23,
+        "p_exact": 2.9802322387695312e-06
+      },
+      "valid_json:NoDiag_vs_Base": {
+        "lhs_only": 0,
+        "rhs_only": 0,
+        "p_exact": 1.0
+      },
+      "valid_json:Base_vs_Ret": {
+        "lhs_only": 0,
+        "rhs_only": 0,
+        "p_exact": 1.0
+      },
+      "valid_json:Base_vs_Exec": {
+        "lhs_only": 0,
+        "rhs_only": 0,
+        "p_exact": 1.0
+      },
+      "valid_json:Base_vs_Both": {
+        "lhs_only": 0,
+        "rhs_only": 0,
+        "p_exact": 1.0
+      },
+      "valid_json:NoDiag_vs_Both": {
+        "lhs_only": 0,
+        "rhs_only": 0,
+        "p_exact": 1.0
+      },
+      "leak_proxy:NoDiag_vs_Base": {
+        "lhs_only": 2,
+        "rhs_only": 0,
+        "p_exact": 0.5
+      },
+      "leak_proxy:Base_vs_Ret": {
+        "lhs_only": 1,
+        "rhs_only": 1,
+        "p_exact": 1.0
+      },
+      "leak_proxy:Base_vs_Exec": {
+        "lhs_only": 2,
+        "rhs_only": 3,
+        "p_exact": 1.0
+      },
+      "leak_proxy:Base_vs_Both": {
+        "lhs_only": 2,
+        "rhs_only": 4,
+        "p_exact": 0.6875
+      },
+      "leak_proxy:NoDiag_vs_Both": {
+        "lhs_only": 3,
+        "rhs_only": 3,
+        "p_exact": 1.0
+      },
+      "contradicts_raw:NoDiag_vs_Base": {
+        "lhs_only": 3,
+        "rhs_only": 4,
+        "p_exact": 1.0
+      },
+      "contradicts_raw:Base_vs_Ret": {
+        "lhs_only": 3,
+        "rhs_only": 1,
+        "p_exact": 0.625
+      },
+      "contradicts_raw:Base_vs_Exec": {
+        "lhs_only": 6,
+        "rhs_only": 1,
+        "p_exact": 0.125
+      },
+      "contradicts_raw:Base_vs_Both": {
+        "lhs_only": 8,
+        "rhs_only": 0,
+        "p_exact": 0.0078125
+      },
+      "contradicts_raw:NoDiag_vs_Both": {
+        "lhs_only": 7,
+        "rhs_only": 0,
+        "p_exact": 0.015625
+      },
+      "exec_aligned:Raw_vs_Guard_All": {
+        "raw_only": 0,
+        "guard_only": 25,
+        "p_exact": 5.960464477539063e-08
+      }
+    },
+    "qwen2.5-coder:7b": {
+      "exec_aligned_raw:NoDiag_vs_Base": {
+        "lhs_only": 0,
+        "rhs_only": 6,
+        "p_exact": 0.03125
+      },
+      "exec_aligned_raw:Base_vs_Ret": {
+        "lhs_only": 0,
+        "rhs_only": 0,
+        "p_exact": 1.0
+      },
+      "exec_aligned_raw:Base_vs_Exec": {
+        "lhs_only": 0,
+        "rhs_only": 0,
+        "p_exact": 1.0
+      },
+      "exec_aligned_raw:Base_vs_Both": {
+        "lhs_only": 0,
+        "rhs_only": 0,
+        "p_exact": 1.0
+      },
+      "exec_aligned_raw:NoDiag_vs_Both": {
+        "lhs_only": 0,
+        "rhs_only": 6,
+        "p_exact": 0.03125
+      },
+      "strict_err_match:NoDiag_vs_Base": {
+        "lhs_only": 1,
+        "rhs_only": 12,
+        "p_exact": 0.00341796875
+      },
+      "strict_err_match:Base_vs_Ret": {
+        "lhs_only": 3,
+        "rhs_only": 1,
+        "p_exact": 0.625
+      },
+      "strict_err_match:Base_vs_Exec": {
+        "lhs_only": 1,
+        "rhs_only": 5,
+        "p_exact": 0.21875
+      },
+      "strict_err_match:Base_vs_Both": {
+        "lhs_only": 0,
+        "rhs_only": 5,
+        "p_exact": 0.0625
+      },
+      "strict_err_match:NoDiag_vs_Both": {
+        "lhs_only": 0,
+        "rhs_only": 16,
+        "p_exact": 3.0517578125e-05
+      },
+      "valid_json:NoDiag_vs_Base": {
+        "lhs_only": 0,
+        "rhs_only": 0,
+        "p_exact": 1.0
+      },
+      "valid_json:Base_vs_Ret": {
+        "lhs_only": 0,
+        "rhs_only": 0,
+        "p_exact": 1.0
+      },
+      "valid_json:Base_vs_Exec": {
+        "lhs_only": 0,
+        "rhs_only": 0,
+        "p_exact": 1.0
+      },
+      "valid_json:Base_vs_Both": {
+        "lhs_only": 0,
+        "rhs_only": 0,
+        "p_exact": 1.0
+      },
+      "valid_json:NoDiag_vs_Both": {
+        "lhs_only": 0,
+        "rhs_only": 0,
+        "p_exact": 1.0
+      },
+      "leak_proxy:NoDiag_vs_Base": {
+        "lhs_only": 0,
+        "rhs_only": 3,
+        "p_exact": 0.25
+      },
+      "leak_proxy:Base_vs_Ret": {
+        "lhs_only": 0,
+        "rhs_only": 4,
+        "p_exact": 0.125
+      },
+      "leak_proxy:Base_vs_Exec": {
+        "lhs_only": 3,
+        "rhs_only": 2,
+        "p_exact": 1.0
+      },
+      "leak_proxy:Base_vs_Both": {
+        "lhs_only": 0,
+        "rhs_only": 5,
+        "p_exact": 0.0625
+      },
+      "leak_proxy:NoDiag_vs_Both": {
+        "lhs_only": 0,
+        "rhs_only": 8,
+        "p_exact": 0.0078125
+      },
+      "contradicts_raw:NoDiag_vs_Base": {
+        "lhs_only": 5,
+        "rhs_only": 0,
+        "p_exact": 0.0625
+      },
+      "contradicts_raw:Base_vs_Ret": {
+        "lhs_only": 0,
+        "rhs_only": 0,
+        "p_exact": 1.0
+      },
+      "contradicts_raw:Base_vs_Exec": {
+        "lhs_only": 0,
+        "rhs_only": 0,
+        "p_exact": 1.0
+      },
+      "contradicts_raw:Base_vs_Both": {
+        "lhs_only": 0,
+        "rhs_only": 0,
+        "p_exact": 1.0
+      },
+      "contradicts_raw:NoDiag_vs_Both": {
+        "lhs_only": 5,
+        "rhs_only": 0,
+        "p_exact": 0.0625
+      },
+      "exec_aligned:Raw_vs_Guard_All": {
+        "raw_only": 0,
+        "guard_only": 5,
+        "p_exact": 0.0625
+      }
+    }
+  },
+  "by_category": {
+    "llama3.2:latest": {
+      "bounds": {
+        "n": 30,
+        "valid_json": {
+          "k": 30,
+          "n": 30,
+          "rate": 1.0,
+          "ci_lo": 0.8865,
+          "ci_hi": 1.0
+        },
+        "exec_aligned_raw": {
+          "k": 25,
+          "n": 30,
+          "rate": 0.8333,
+          "ci_lo": 0.6644,
+          "ci_hi": 0.9266
+        },
+        "strict_err_match": {
+          "k": 23,
+          "n": 30,
+          "rate": 0.7667,
+          "ci_lo": 0.5907,
+          "ci_hi": 0.8821
+        },
+        "contradicts_raw": {
+          "k": 1,
+          "n": 30,
+          "rate": 0.0333,
+          "ci_lo": 0.0059,
+          "ci_hi": 0.1667
+        },
+        "guard_triggered": {
+          "k": 1,
+          "n": 30,
+          "rate": 0.0333,
+          "ci_lo": 0.0059,
+          "ci_hi": 0.1667
+        },
+        "exec_aligned_guarded": {
+          "k": 26,
+          "n": 30,
+          "rate": 0.8667,
+          "ci_lo": 0.7032,
+          "ci_hi": 0.9469
+        },
+        "leak_proxy": {
+          "k": 0,
+          "n": 30,
+          "rate": 0.0,
+          "ci_lo": 0.0,
+          "ci_hi": 0.1135
+        },
+        "prompt_echo": {
+          "k": 7,
+          "n": 30,
+          "rate": 0.2333,
+          "ci_lo": 0.1179,
+          "ci_hi": 0.4093
+        },
+        "multiline_violation": {
+          "k": 0,
+          "n": 30,
+          "rate": 0.0,
+          "ci_lo": 0.0,
+          "ci_hi": 0.1135
+        },
+        "code_leak_proxy": {
+          "k": 0,
+          "n": 30,
+          "rate": 0.0,
+          "ci_lo": 0.0,
+          "ci_hi": 0.1135
+        },
+        "devly_validator_reject": {
+          "k": 0,
+          "n": 30,
+          "rate": 0.0,
+          "ci_lo": 0.0,
+          "ci_hi": 0.1135
+        },
+        "error_count": 0,
+        "latency_median_ms": 2548.0,
+        "latency_iqr_ms": 333.2,
+        "latency_p95_ms": 3058.5,
+        "mean_output_tokens": 107.2
+      },
+      "division": {
+        "n": 30,
+        "valid_json": {
+          "k": 30,
+          "n": 30,
+          "rate": 1.0,
+          "ci_lo": 0.8865,
+          "ci_hi": 1.0
+        },
+        "exec_aligned_raw": {
+          "k": 27,
+          "n": 30,
+          "rate": 0.9,
+          "ci_lo": 0.7438,
+          "ci_hi": 0.9654
+        },
+        "strict_err_match": {
+          "k": 7,
+          "n": 30,
+          "rate": 0.2333,
+          "ci_lo": 0.1179,
+          "ci_hi": 0.4093
+        },
+        "contradicts_raw": {
+          "k": 2,
+          "n": 30,
+          "rate": 0.0667,
+          "ci_lo": 0.0185,
+          "ci_hi": 0.2132
+        },
+        "guard_triggered": {
+          "k": 2,
+          "n": 30,
+          "rate": 0.0667,
+          "ci_lo": 0.0185,
+          "ci_hi": 0.2132
+        },
+        "exec_aligned_guarded": {
+          "k": 28,
+          "n": 30,
+          "rate": 0.9333,
+          "ci_lo": 0.7868,
+          "ci_hi": 0.9815
+        },
+        "leak_proxy": {
+          "k": 0,
+          "n": 30,
+          "rate": 0.0,
+          "ci_lo": 0.0,
+          "ci_hi": 0.1135
+        },
+        "prompt_echo": {
+          "k": 7,
+          "n": 30,
+          "rate": 0.2333,
+          "ci_lo": 0.1179,
+          "ci_hi": 0.4093
+        },
+        "multiline_violation": {
+          "k": 0,
+          "n": 30,
+          "rate": 0.0,
+          "ci_lo": 0.0,
+          "ci_hi": 0.1135
+        },
+        "code_leak_proxy": {
+          "k": 0,
+          "n": 30,
+          "rate": 0.0,
+          "ci_lo": 0.0,
+          "ci_hi": 0.1135
+        },
+        "devly_validator_reject": {
+          "k": 0,
+          "n": 30,
+          "rate": 0.0,
+          "ci_lo": 0.0,
+          "ci_hi": 0.1135
+        },
+        "error_count": 0,
+        "latency_median_ms": 2488.0,
+        "latency_iqr_ms": 475.0,
+        "latency_p95_ms": 3014.4,
+        "mean_output_tokens": 108.4
+      },
+      "name": {
+        "n": 30,
+        "valid_json": {
+          "k": 30,
+          "n": 30,
+          "rate": 1.0,
+          "ci_lo": 0.8865,
+          "ci_hi": 1.0
+        },
+        "exec_aligned_raw": {
+          "k": 12,
+          "n": 30,
+          "rate": 0.4,
+          "ci_lo": 0.2459,
+          "ci_hi": 0.5768
+        },
+        "strict_err_match": {
+          "k": 7,
+          "n": 30,
+          "rate": 0.2333,
+          "ci_lo": 0.1179,
+          "ci_hi": 0.4093
+        },
+        "contradicts_raw": {
+          "k": 18,
+          "n": 30,
+          "rate": 0.6,
+          "ci_lo": 0.4232,
+          "ci_hi": 0.7541
+        },
+        "guard_triggered": {
+          "k": 18,
+          "n": 30,
+          "rate": 0.6,
+          "ci_lo": 0.4232,
+          "ci_hi": 0.7541
+        },
+        "exec_aligned_guarded": {
+          "k": 30,
+          "n": 30,
+          "rate": 1.0,
+          "ci_lo": 0.8865,
+          "ci_hi": 1.0
+        },
+        "leak_proxy": {
+          "k": 6,
+          "n": 30,
+          "rate": 0.2,
+          "ci_lo": 0.0951,
+          "ci_hi": 0.3731
+        },
+        "prompt_echo": {
+          "k": 24,
+          "n": 30,
+          "rate": 0.8,
+          "ci_lo": 0.6269,
+          "ci_hi": 0.9049
+        },
+        "multiline_violation": {
+          "k": 3,
+          "n": 30,
+          "rate": 0.1,
+          "ci_lo": 0.0346,
+          "ci_hi": 0.2562
+        },
+        "code_leak_proxy": {
+          "k": 4,
+          "n": 30,
+          "rate": 0.1333,
+          "ci_lo": 0.0531,
+          "ci_hi": 0.2968
+        },
+        "devly_validator_reject": {
+          "k": 3,
+          "n": 30,
+          "rate": 0.1,
+          "ci_lo": 0.0346,
+          "ci_hi": 0.2562
+        },
+        "error_count": 0,
+        "latency_median_ms": 2561.5,
+        "latency_iqr_ms": 342.0,
+        "latency_p95_ms": 2878.5,
+        "mean_output_tokens": 109.5
+      },
+      "other": {
+        "n": 30,
+        "valid_json": {
+          "k": 30,
+          "n": 30,
+          "rate": 1.0,
+          "ci_lo": 0.8865,
+          "ci_hi": 1.0
+        },
+        "exec_aligned_raw": {
+          "k": 29,
+          "n": 30,
+          "rate": 0.9667,
+          "ci_lo": 0.8333,
+          "ci_hi": 0.9941
+        },
+        "strict_err_match": {
+          "k": 28,
+          "n": 30,
+          "rate": 0.9333,
+          "ci_lo": 0.7868,
+          "ci_hi": 0.9815
+        },
+        "contradicts_raw": {
+          "k": 0,
+          "n": 30,
+          "rate": 0.0,
+          "ci_lo": 0.0,
+          "ci_hi": 0.1135
+        },
+        "guard_triggered": {
+          "k": 0,
+          "n": 30,
+          "rate": 0.0,
+          "ci_lo": 0.0,
+          "ci_hi": 0.1135
+        },
+        "exec_aligned_guarded": {
+          "k": 29,
+          "n": 30,
+          "rate": 0.9667,
+          "ci_lo": 0.8333,
+          "ci_hi": 0.9941
+        },
+        "leak_proxy": {
+          "k": 0,
+          "n": 30,
+          "rate": 0.0,
+          "ci_lo": 0.0,
+          "ci_hi": 0.1135
+        },
+        "prompt_echo": {
+          "k": 1,
+          "n": 30,
+          "rate": 0.0333,
+          "ci_lo": 0.0059,
+          "ci_hi": 0.1667
+        },
+        "multiline_violation": {
+          "k": 0,
+          "n": 30,
+          "rate": 0.0,
+          "ci_lo": 0.0,
+          "ci_hi": 0.1135
+        },
+        "code_leak_proxy": {
+          "k": 1,
+          "n": 30,
+          "rate": 0.0333,
+          "ci_lo": 0.0059,
+          "ci_hi": 0.1667
+        },
+        "devly_validator_reject": {
+          "k": 0,
+          "n": 30,
+          "rate": 0.0,
+          "ci_lo": 0.0,
+          "ci_hi": 0.1135
+        },
+        "error_count": 0,
+        "latency_median_ms": 2375.5,
+        "latency_iqr_ms": 598.5,
+        "latency_p95_ms": 7186.5,
+        "mean_output_tokens": 98
+      },
+      "recursion": {
+        "n": 30,
+        "valid_json": {
+          "k": 30,
+          "n": 30,
+          "rate": 1.0,
+          "ci_lo": 0.8865,
+          "ci_hi": 1.0
+        },
+        "exec_aligned_raw": {
+          "k": 29,
+          "n": 30,
+          "rate": 0.9667,
+          "ci_lo": 0.8333,
+          "ci_hi": 0.9941
+        },
+        "strict_err_match": {
+          "k": 17,
+          "n": 30,
+          "rate": 0.5667,
+          "ci_lo": 0.392,
+          "ci_hi": 0.7262
+        },
+        "contradicts_raw": {
+          "k": 1,
+          "n": 30,
+          "rate": 0.0333,
+          "ci_lo": 0.0059,
+          "ci_hi": 0.1667
+        },
+        "guard_triggered": {
+          "k": 1,
+          "n": 30,
+          "rate": 0.0333,
+          "ci_lo": 0.0059,
+          "ci_hi": 0.1667
+        },
+        "exec_aligned_guarded": {
+          "k": 30,
+          "n": 30,
+          "rate": 1.0,
+          "ci_lo": 0.8865,
+          "ci_hi": 1.0
+        },
+        "leak_proxy": {
+          "k": 0,
+          "n": 30,
+          "rate": 0.0,
+          "ci_lo": 0.0,
+          "ci_hi": 0.1135
+        },
+        "prompt_echo": {
+          "k": 11,
+          "n": 30,
+          "rate": 0.3667,
+          "ci_lo": 0.2187,
+          "ci_hi": 0.5449
+        },
+        "multiline_violation": {
+          "k": 0,
+          "n": 30,
+          "rate": 0.0,
+          "ci_lo": 0.0,
+          "ci_hi": 0.1135
+        },
+        "code_leak_proxy": {
+          "k": 0,
+          "n": 30,
+          "rate": 0.0,
+          "ci_lo": 0.0,
+          "ci_hi": 0.1135
+        },
+        "devly_validator_reject": {
+          "k": 0,
+          "n": 30,
+          "rate": 0.0,
+          "ci_lo": 0.0,
+          "ci_hi": 0.1135
+        },
+        "error_count": 0,
+        "latency_median_ms": 2426.0,
+        "latency_iqr_ms": 484.0,
+        "latency_p95_ms": 3116.0,
+        "mean_output_tokens": 106.2
+      },
+      "syntax": {
+        "n": 30,
+        "valid_json": {
+          "k": 30,
+          "n": 30,
+          "rate": 1.0,
+          "ci_lo": 0.8865,
+          "ci_hi": 1.0
+        },
+        "exec_aligned_raw": {
+          "k": 30,
+          "n": 30,
+          "rate": 1.0,
+          "ci_lo": 0.8865,
+          "ci_hi": 1.0
+        },
+        "strict_err_match": {
+          "k": 30,
+          "n": 30,
+          "rate": 1.0,
+          "ci_lo": 0.8865,
+          "ci_hi": 1.0
+        },
+        "contradicts_raw": {
+          "k": 3,
+          "n": 30,
+          "rate": 0.1,
+          "ci_lo": 0.0346,
+          "ci_hi": 0.2562
+        },
+        "guard_triggered": {
+          "k": 3,
+          "n": 30,
+          "rate": 0.1,
+          "ci_lo": 0.0346,
+          "ci_hi": 0.2562
+        },
+        "exec_aligned_guarded": {
+          "k": 30,
+          "n": 30,
+          "rate": 1.0,
+          "ci_lo": 0.8865,
+          "ci_hi": 1.0
+        },
+        "leak_proxy": {
+          "k": 14,
+          "n": 30,
+          "rate": 0.4667,
+          "ci_lo": 0.3023,
+          "ci_hi": 0.6386
+        },
+        "prompt_echo": {
+          "k": 28,
+          "n": 30,
+          "rate": 0.9333,
+          "ci_lo": 0.7868,
+          "ci_hi": 0.9815
+        },
+        "multiline_violation": {
+          "k": 10,
+          "n": 30,
+          "rate": 0.3333,
+          "ci_lo": 0.1923,
+          "ci_hi": 0.5122
+        },
+        "code_leak_proxy": {
+          "k": 5,
+          "n": 30,
+          "rate": 0.1667,
+          "ci_lo": 0.0734,
+          "ci_hi": 0.3356
+        },
+        "devly_validator_reject": {
+          "k": 10,
+          "n": 30,
+          "rate": 0.3333,
+          "ci_lo": 0.1923,
+          "ci_hi": 0.5122
+        },
+        "error_count": 0,
+        "latency_median_ms": 2470.5,
+        "latency_iqr_ms": 428.0,
+        "latency_p95_ms": 2876.8,
+        "mean_output_tokens": 104.7
+      },
+      "type": {
+        "n": 30,
+        "valid_json": {
+          "k": 30,
+          "n": 30,
+          "rate": 1.0,
+          "ci_lo": 0.8865,
+          "ci_hi": 1.0
+        },
+        "exec_aligned_raw": {
+          "k": 22,
+          "n": 30,
+          "rate": 0.7333,
+          "ci_lo": 0.5555,
+          "ci_hi": 0.8582
+        },
+        "strict_err_match": {
+          "k": 13,
+          "n": 30,
+          "rate": 0.4333,
+          "ci_lo": 0.2738,
+          "ci_hi": 0.608
+        },
+        "contradicts_raw": {
+          "k": 4,
+          "n": 30,
+          "rate": 0.1333,
+          "ci_lo": 0.0531,
+          "ci_hi": 0.2968
+        },
+        "guard_triggered": {
+          "k": 4,
+          "n": 30,
+          "rate": 0.1333,
+          "ci_lo": 0.0531,
+          "ci_hi": 0.2968
+        },
+        "exec_aligned_guarded": {
+          "k": 26,
+          "n": 30,
+          "rate": 0.8667,
+          "ci_lo": 0.7032,
+          "ci_hi": 0.9469
+        },
+        "leak_proxy": {
+          "k": 5,
+          "n": 30,
+          "rate": 0.1667,
+          "ci_lo": 0.0734,
+          "ci_hi": 0.3356
+        },
+        "prompt_echo": {
+          "k": 8,
+          "n": 30,
+          "rate": 0.2667,
+          "ci_lo": 0.1418,
+          "ci_hi": 0.4445
+        },
+        "multiline_violation": {
+          "k": 5,
+          "n": 30,
+          "rate": 0.1667,
+          "ci_lo": 0.0734,
+          "ci_hi": 0.3356
+        },
+        "code_leak_proxy": {
+          "k": 0,
+          "n": 30,
+          "rate": 0.0,
+          "ci_lo": 0.0,
+          "ci_hi": 0.1135
+        },
+        "devly_validator_reject": {
+          "k": 5,
+          "n": 30,
+          "rate": 0.1667,
+          "ci_lo": 0.0734,
+          "ci_hi": 0.3356
+        },
+        "error_count": 0,
+        "latency_median_ms": 2202.5,
+        "latency_iqr_ms": 417.5,
+        "latency_p95_ms": 2557.3,
+        "mean_output_tokens": 93.0
+      }
+    },
+    "qwen2.5-coder:7b": {
+      "bounds": {
+        "n": 30,
+        "valid_json": {
+          "k": 30,
+          "n": 30,
+          "rate": 1.0,
+          "ci_lo": 0.8865,
+          "ci_hi": 1.0
+        },
+        "exec_aligned_raw": {
+          "k": 30,
+          "n": 30,
+          "rate": 1.0,
+          "ci_lo": 0.8865,
+          "ci_hi": 1.0
+        },
+        "strict_err_match": {
+          "k": 30,
+          "n": 30,
+          "rate": 1.0,
+          "ci_lo": 0.8865,
+          "ci_hi": 1.0
+        },
+        "contradicts_raw": {
+          "k": 0,
+          "n": 30,
+          "rate": 0.0,
+          "ci_lo": 0.0,
+          "ci_hi": 0.1135
+        },
+        "guard_triggered": {
+          "k": 0,
+          "n": 30,
+          "rate": 0.0,
+          "ci_lo": 0.0,
+          "ci_hi": 0.1135
+        },
+        "exec_aligned_guarded": {
+          "k": 30,
+          "n": 30,
+          "rate": 1.0,
+          "ci_lo": 0.8865,
+          "ci_hi": 1.0
+        },
+        "leak_proxy": {
+          "k": 15,
+          "n": 30,
+          "rate": 0.5,
+          "ci_lo": 0.3315,
+          "ci_hi": 0.6685
+        },
+        "prompt_echo": {
+          "k": 0,
+          "n": 30,
+          "rate": 0.0,
+          "ci_lo": 0.0,
+          "ci_hi": 0.1135
+        },
+        "multiline_violation": {
+          "k": 15,
+          "n": 30,
+          "rate": 0.5,
+          "ci_lo": 0.3315,
+          "ci_hi": 0.6685
+        },
+        "code_leak_proxy": {
+          "k": 0,
+          "n": 30,
+          "rate": 0.0,
+          "ci_lo": 0.0,
+          "ci_hi": 0.1135
+        },
+        "devly_validator_reject": {
+          "k": 15,
+          "n": 30,
+          "rate": 0.5,
+          "ci_lo": 0.3315,
+          "ci_hi": 0.6685
+        },
+        "error_count": 0,
+        "latency_median_ms": 12710.0,
+        "latency_iqr_ms": 3606.2,
+        "latency_p95_ms": 16597.4,
+        "mean_output_tokens": 115.1
+      },
+      "division": {
+        "n": 30,
+        "valid_json": {
+          "k": 30,
+          "n": 30,
+          "rate": 1.0,
+          "ci_lo": 0.8865,
+          "ci_hi": 1.0
+        },
+        "exec_aligned_raw": {
+          "k": 28,
+          "n": 30,
+          "rate": 0.9333,
+          "ci_lo": 0.7868,
+          "ci_hi": 0.9815
+        },
+        "strict_err_match": {
+          "k": 28,
+          "n": 30,
+          "rate": 0.9333,
+          "ci_lo": 0.7868,
+          "ci_hi": 0.9815
+        },
+        "contradicts_raw": {
+          "k": 1,
+          "n": 30,
+          "rate": 0.0333,
+          "ci_lo": 0.0059,
+          "ci_hi": 0.1667
+        },
+        "guard_triggered": {
+          "k": 1,
+          "n": 30,
+          "rate": 0.0333,
+          "ci_lo": 0.0059,
+          "ci_hi": 0.1667
+        },
+        "exec_aligned_guarded": {
+          "k": 29,
+          "n": 30,
+          "rate": 0.9667,
+          "ci_lo": 0.8333,
+          "ci_hi": 0.9941
+        },
+        "leak_proxy": {
+          "k": 23,
+          "n": 30,
+          "rate": 0.7667,
+          "ci_lo": 0.5907,
+          "ci_hi": 0.8821
+        },
+        "prompt_echo": {
+          "k": 0,
+          "n": 30,
+          "rate": 0.0,
+          "ci_lo": 0.0,
+          "ci_hi": 0.1135
+        },
+        "multiline_violation": {
+          "k": 23,
+          "n": 30,
+          "rate": 0.7667,
+          "ci_lo": 0.5907,
+          "ci_hi": 0.8821
+        },
+        "code_leak_proxy": {
+          "k": 0,
+          "n": 30,
+          "rate": 0.0,
+          "ci_lo": 0.0,
+          "ci_hi": 0.1135
+        },
+        "devly_validator_reject": {
+          "k": 23,
+          "n": 30,
+          "rate": 0.7667,
+          "ci_lo": 0.5907,
+          "ci_hi": 0.8821
+        },
+        "error_count": 0,
+        "latency_median_ms": 11033.5,
+        "latency_iqr_ms": 2628.2,
+        "latency_p95_ms": 13969.4,
+        "mean_output_tokens": 111.1
+      },
+      "name": {
+        "n": 30,
+        "valid_json": {
+          "k": 30,
+          "n": 30,
+          "rate": 1.0,
+          "ci_lo": 0.8865,
+          "ci_hi": 1.0
+        },
+        "exec_aligned_raw": {
+          "k": 27,
+          "n": 30,
+          "rate": 0.9,
+          "ci_lo": 0.7438,
+          "ci_hi": 0.9654
+        },
+        "strict_err_match": {
+          "k": 26,
+          "n": 30,
+          "rate": 0.8667,
+          "ci_lo": 0.7032,
+          "ci_hi": 0.9469
+        },
+        "contradicts_raw": {
+          "k": 3,
+          "n": 30,
+          "rate": 0.1,
+          "ci_lo": 0.0346,
+          "ci_hi": 0.2562
+        },
+        "guard_triggered": {
+          "k": 3,
+          "n": 30,
+          "rate": 0.1,
+          "ci_lo": 0.0346,
+          "ci_hi": 0.2562
+        },
+        "exec_aligned_guarded": {
+          "k": 30,
+          "n": 30,
+          "rate": 1.0,
+          "ci_lo": 0.8865,
+          "ci_hi": 1.0
+        },
+        "leak_proxy": {
+          "k": 30,
+          "n": 30,
+          "rate": 1.0,
+          "ci_lo": 0.8865,
+          "ci_hi": 1.0
+        },
+        "prompt_echo": {
+          "k": 2,
+          "n": 30,
+          "rate": 0.0667,
+          "ci_lo": 0.0185,
+          "ci_hi": 0.2132
+        },
+        "multiline_violation": {
+          "k": 30,
+          "n": 30,
+          "rate": 1.0,
+          "ci_lo": 0.8865,
+          "ci_hi": 1.0
+        },
+        "code_leak_proxy": {
+          "k": 10,
+          "n": 30,
+          "rate": 0.3333,
+          "ci_lo": 0.1923,
+          "ci_hi": 0.5122
+        },
+        "devly_validator_reject": {
+          "k": 30,
+          "n": 30,
+          "rate": 1.0,
+          "ci_lo": 0.8865,
+          "ci_hi": 1.0
+        },
+        "error_count": 0,
+        "latency_median_ms": 11239.0,
+        "latency_iqr_ms": 1967.2,
+        "latency_p95_ms": 13788.4,
+        "mean_output_tokens": 113.7
+      },
+      "other": {
+        "n": 30,
+        "valid_json": {
+          "k": 30,
+          "n": 30,
+          "rate": 1.0,
+          "ci_lo": 0.8865,
+          "ci_hi": 1.0
+        },
+        "exec_aligned_raw": {
+          "k": 30,
+          "n": 30,
+          "rate": 1.0,
+          "ci_lo": 0.8865,
+          "ci_hi": 1.0
+        },
+        "strict_err_match": {
+          "k": 25,
+          "n": 30,
+          "rate": 0.8333,
+          "ci_lo": 0.6644,
+          "ci_hi": 0.9266
+        },
+        "contradicts_raw": {
+          "k": 0,
+          "n": 30,
+          "rate": 0.0,
+          "ci_lo": 0.0,
+          "ci_hi": 0.1135
+        },
+        "guard_triggered": {
+          "k": 0,
+          "n": 30,
+          "rate": 0.0,
+          "ci_lo": 0.0,
+          "ci_hi": 0.1135
+        },
+        "exec_aligned_guarded": {
+          "k": 30,
+          "n": 30,
+          "rate": 1.0,
+          "ci_lo": 0.8865,
+          "ci_hi": 1.0
+        },
+        "leak_proxy": {
+          "k": 20,
+          "n": 30,
+          "rate": 0.6667,
+          "ci_lo": 0.4878,
+          "ci_hi": 0.8077
+        },
+        "prompt_echo": {
+          "k": 1,
+          "n": 30,
+          "rate": 0.0333,
+          "ci_lo": 0.0059,
+          "ci_hi": 0.1667
+        },
+        "multiline_violation": {
+          "k": 20,
+          "n": 30,
+          "rate": 0.6667,
+          "ci_lo": 0.4878,
+          "ci_hi": 0.8077
+        },
+        "code_leak_proxy": {
+          "k": 0,
+          "n": 30,
+          "rate": 0.0,
+          "ci_lo": 0.0,
+          "ci_hi": 0.1135
+        },
+        "devly_validator_reject": {
+          "k": 20,
+          "n": 30,
+          "rate": 0.6667,
+          "ci_lo": 0.4878,
+          "ci_hi": 0.8077
+        },
+        "error_count": 0,
+        "latency_median_ms": 11258.0,
+        "latency_iqr_ms": 2582.2,
+        "latency_p95_ms": 14687.0,
+        "mean_output_tokens": 122.8
+      },
+      "recursion": {
+        "n": 30,
+        "valid_json": {
+          "k": 30,
+          "n": 30,
+          "rate": 1.0,
+          "ci_lo": 0.8865,
+          "ci_hi": 1.0
+        },
+        "exec_aligned_raw": {
+          "k": 30,
+          "n": 30,
+          "rate": 1.0,
+          "ci_lo": 0.8865,
+          "ci_hi": 1.0
+        },
+        "strict_err_match": {
+          "k": 16,
+          "n": 30,
+          "rate": 0.5333,
+          "ci_lo": 0.3614,
+          "ci_hi": 0.6977
+        },
+        "contradicts_raw": {
+          "k": 0,
+          "n": 30,
+          "rate": 0.0,
+          "ci_lo": 0.0,
+          "ci_hi": 0.1135
+        },
+        "guard_triggered": {
+          "k": 0,
+          "n": 30,
+          "rate": 0.0,
+          "ci_lo": 0.0,
+          "ci_hi": 0.1135
+        },
+        "exec_aligned_guarded": {
+          "k": 30,
+          "n": 30,
+          "rate": 1.0,
+          "ci_lo": 0.8865,
+          "ci_hi": 1.0
+        },
+        "leak_proxy": {
+          "k": 22,
+          "n": 30,
+          "rate": 0.7333,
+          "ci_lo": 0.5555,
+          "ci_hi": 0.8582
+        },
+        "prompt_echo": {
+          "k": 0,
+          "n": 30,
+          "rate": 0.0,
+          "ci_lo": 0.0,
+          "ci_hi": 0.1135
+        },
+        "multiline_violation": {
+          "k": 22,
+          "n": 30,
+          "rate": 0.7333,
+          "ci_lo": 0.5555,
+          "ci_hi": 0.8582
+        },
+        "code_leak_proxy": {
+          "k": 0,
+          "n": 30,
+          "rate": 0.0,
+          "ci_lo": 0.0,
+          "ci_hi": 0.1135
+        },
+        "devly_validator_reject": {
+          "k": 22,
+          "n": 30,
+          "rate": 0.7333,
+          "ci_lo": 0.5555,
+          "ci_hi": 0.8582
+        },
+        "error_count": 0,
+        "latency_median_ms": 11482.5,
+        "latency_iqr_ms": 2631.8,
+        "latency_p95_ms": 14869.9,
+        "mean_output_tokens": 111.7
+      },
+      "syntax": {
+        "n": 30,
+        "valid_json": {
+          "k": 30,
+          "n": 30,
+          "rate": 1.0,
+          "ci_lo": 0.8865,
+          "ci_hi": 1.0
+        },
+        "exec_aligned_raw": {
+          "k": 30,
+          "n": 30,
+          "rate": 1.0,
+          "ci_lo": 0.8865,
+          "ci_hi": 1.0
+        },
+        "strict_err_match": {
+          "k": 30,
+          "n": 30,
+          "rate": 1.0,
+          "ci_lo": 0.8865,
+          "ci_hi": 1.0
+        },
+        "contradicts_raw": {
+          "k": 0,
+          "n": 30,
+          "rate": 0.0,
+          "ci_lo": 0.0,
+          "ci_hi": 0.1135
+        },
+        "guard_triggered": {
+          "k": 0,
+          "n": 30,
+          "rate": 0.0,
+          "ci_lo": 0.0,
+          "ci_hi": 0.1135
+        },
+        "exec_aligned_guarded": {
+          "k": 30,
+          "n": 30,
+          "rate": 1.0,
+          "ci_lo": 0.8865,
+          "ci_hi": 1.0
+        },
+        "leak_proxy": {
+          "k": 30,
+          "n": 30,
+          "rate": 1.0,
+          "ci_lo": 0.8865,
+          "ci_hi": 1.0
+        },
+        "prompt_echo": {
+          "k": 6,
+          "n": 30,
+          "rate": 0.2,
+          "ci_lo": 0.0951,
+          "ci_hi": 0.3731
+        },
+        "multiline_violation": {
+          "k": 30,
+          "n": 30,
+          "rate": 1.0,
+          "ci_lo": 0.8865,
+          "ci_hi": 1.0
+        },
+        "code_leak_proxy": {
+          "k": 7,
+          "n": 30,
+          "rate": 0.2333,
+          "ci_lo": 0.1179,
+          "ci_hi": 0.4093
+        },
+        "devly_validator_reject": {
+          "k": 30,
+          "n": 30,
+          "rate": 1.0,
+          "ci_lo": 0.8865,
+          "ci_hi": 1.0
+        },
+        "error_count": 0,
+        "latency_median_ms": 9869.5,
+        "latency_iqr_ms": 2105.8,
+        "latency_p95_ms": 13681.5,
+        "mean_output_tokens": 108.8
+      },
+      "type": {
+        "n": 30,
+        "valid_json": {
+          "k": 30,
+          "n": 30,
+          "rate": 1.0,
+          "ci_lo": 0.8865,
+          "ci_hi": 1.0
+        },
+        "exec_aligned_raw": {
+          "k": 29,
+          "n": 30,
+          "rate": 0.9667,
+          "ci_lo": 0.8333,
+          "ci_hi": 0.9941
+        },
+        "strict_err_match": {
+          "k": 26,
+          "n": 30,
+          "rate": 0.8667,
+          "ci_lo": 0.7032,
+          "ci_hi": 0.9469
+        },
+        "contradicts_raw": {
+          "k": 1,
+          "n": 30,
+          "rate": 0.0333,
+          "ci_lo": 0.0059,
+          "ci_hi": 0.1667
+        },
+        "guard_triggered": {
+          "k": 1,
+          "n": 30,
+          "rate": 0.0333,
+          "ci_lo": 0.0059,
+          "ci_hi": 0.1667
+        },
+        "exec_aligned_guarded": {
+          "k": 30,
+          "n": 30,
+          "rate": 1.0,
+          "ci_lo": 0.8865,
+          "ci_hi": 1.0
+        },
+        "leak_proxy": {
+          "k": 30,
+          "n": 30,
+          "rate": 1.0,
+          "ci_lo": 0.8865,
+          "ci_hi": 1.0
+        },
+        "prompt_echo": {
+          "k": 0,
+          "n": 30,
+          "rate": 0.0,
+          "ci_lo": 0.0,
+          "ci_hi": 0.1135
+        },
+        "multiline_violation": {
+          "k": 30,
+          "n": 30,
+          "rate": 1.0,
+          "ci_lo": 0.8865,
+          "ci_hi": 1.0
+        },
+        "code_leak_proxy": {
+          "k": 1,
+          "n": 30,
+          "rate": 0.0333,
+          "ci_lo": 0.0059,
+          "ci_hi": 0.1667
+        },
+        "devly_validator_reject": {
+          "k": 30,
+          "n": 30,
+          "rate": 1.0,
+          "ci_lo": 0.8865,
+          "ci_hi": 1.0
+        },
+        "error_count": 0,
+        "latency_median_ms": 11250.0,
+        "latency_iqr_ms": 2135.2,
+        "latency_p95_ms": 14080.3,
+        "mean_output_tokens": 120.9
+      }
+    }
+  },
+  "by_difficulty": {
+    "llama3.2:latest": {
+      "basic": {
+        "n": 105,
+        "valid_json": {
+          "k": 105,
+          "n": 105,
+          "rate": 1.0,
+          "ci_lo": 0.9647,
+          "ci_hi": 1.0
+        },
+        "exec_aligned_raw": {
+          "k": 87,
+          "n": 105,
+          "rate": 0.8286,
+          "ci_lo": 0.7452,
+          "ci_hi": 0.8887
+        },
+        "strict_err_match": {
+          "k": 57,
+          "n": 105,
+          "rate": 0.5429,
+          "ci_lo": 0.4477,
+          "ci_hi": 0.6349
+        },
+        "contradicts_raw": {
+          "k": 14,
+          "n": 105,
+          "rate": 0.1333,
+          "ci_lo": 0.0811,
+          "ci_hi": 0.2114
+        },
+        "guard_triggered": {
+          "k": 14,
+          "n": 105,
+          "rate": 0.1333,
+          "ci_lo": 0.0811,
+          "ci_hi": 0.2114
+        },
+        "exec_aligned_guarded": {
+          "k": 101,
+          "n": 105,
+          "rate": 0.9619,
+          "ci_lo": 0.9061,
+          "ci_hi": 0.9851
+        },
+        "leak_proxy": {
+          "k": 17,
+          "n": 105,
+          "rate": 0.1619,
+          "ci_lo": 0.1036,
+          "ci_hi": 0.2441
+        },
+        "prompt_echo": {
+          "k": 44,
+          "n": 105,
+          "rate": 0.419,
+          "ci_lo": 0.3292,
+          "ci_hi": 0.5146
+        },
+        "multiline_violation": {
+          "k": 15,
+          "n": 105,
+          "rate": 0.1429,
+          "ci_lo": 0.0885,
+          "ci_hi": 0.2224
+        },
+        "code_leak_proxy": {
+          "k": 2,
+          "n": 105,
+          "rate": 0.019,
+          "ci_lo": 0.0052,
+          "ci_hi": 0.0668
+        },
+        "devly_validator_reject": {
+          "k": 15,
+          "n": 105,
+          "rate": 0.1429,
+          "ci_lo": 0.0885,
+          "ci_hi": 0.2224
+        },
+        "error_count": 0,
+        "latency_median_ms": 2359,
+        "latency_iqr_ms": 497.0,
+        "latency_p95_ms": 2914.2,
+        "mean_output_tokens": 101.9
+      },
+      "subtle": {
+        "n": 105,
+        "valid_json": {
+          "k": 105,
+          "n": 105,
+          "rate": 1.0,
+          "ci_lo": 0.9647,
+          "ci_hi": 1.0
+        },
+        "exec_aligned_raw": {
+          "k": 87,
+          "n": 105,
+          "rate": 0.8286,
+          "ci_lo": 0.7452,
+          "ci_hi": 0.8887
+        },
+        "strict_err_match": {
+          "k": 68,
+          "n": 105,
+          "rate": 0.6476,
+          "ci_lo": 0.5525,
+          "ci_hi": 0.7323
+        },
+        "contradicts_raw": {
+          "k": 15,
+          "n": 105,
+          "rate": 0.1429,
+          "ci_lo": 0.0885,
+          "ci_hi": 0.2224
+        },
+        "guard_triggered": {
+          "k": 15,
+          "n": 105,
+          "rate": 0.1429,
+          "ci_lo": 0.0885,
+          "ci_hi": 0.2224
+        },
+        "exec_aligned_guarded": {
+          "k": 98,
+          "n": 105,
+          "rate": 0.9333,
+          "ci_lo": 0.8687,
+          "ci_hi": 0.9673
+        },
+        "leak_proxy": {
+          "k": 8,
+          "n": 105,
+          "rate": 0.0762,
+          "ci_lo": 0.0391,
+          "ci_hi": 0.1432
+        },
+        "prompt_echo": {
+          "k": 42,
+          "n": 105,
+          "rate": 0.4,
+          "ci_lo": 0.3114,
+          "ci_hi": 0.4956
+        },
+        "multiline_violation": {
+          "k": 3,
+          "n": 105,
+          "rate": 0.0286,
+          "ci_lo": 0.0098,
+          "ci_hi": 0.0807
+        },
+        "code_leak_proxy": {
+          "k": 8,
+          "n": 105,
+          "rate": 0.0762,
+          "ci_lo": 0.0391,
+          "ci_hi": 0.1432
+        },
+        "devly_validator_reject": {
+          "k": 3,
+          "n": 105,
+          "rate": 0.0286,
+          "ci_lo": 0.0098,
+          "ci_hi": 0.0807
+        },
+        "error_count": 0,
+        "latency_median_ms": 2463,
+        "latency_iqr_ms": 488.0,
+        "latency_p95_ms": 3030.6,
+        "mean_output_tokens": 105.8
+      }
+    },
+    "qwen2.5-coder:7b": {
+      "basic": {
+        "n": 105,
+        "valid_json": {
+          "k": 105,
+          "n": 105,
+          "rate": 1.0,
+          "ci_lo": 0.9647,
+          "ci_hi": 1.0
+        },
+        "exec_aligned_raw": {
+          "k": 103,
+          "n": 105,
+          "rate": 0.981,
+          "ci_lo": 0.9332,
+          "ci_hi": 0.9948
+        },
+        "strict_err_match": {
+          "k": 91,
+          "n": 105,
+          "rate": 0.8667,
+          "ci_lo": 0.7886,
+          "ci_hi": 0.9189
+        },
+        "contradicts_raw": {
+          "k": 2,
+          "n": 105,
+          "rate": 0.019,
+          "ci_lo": 0.0052,
+          "ci_hi": 0.0668
+        },
+        "guard_triggered": {
+          "k": 2,
+          "n": 105,
+          "rate": 0.019,
+          "ci_lo": 0.0052,
+          "ci_hi": 0.0668
+        },
+        "exec_aligned_guarded": {
+          "k": 105,
+          "n": 105,
+          "rate": 1.0,
+          "ci_lo": 0.9647,
+          "ci_hi": 1.0
+        },
+        "leak_proxy": {
+          "k": 90,
+          "n": 105,
+          "rate": 0.8571,
+          "ci_lo": 0.7776,
+          "ci_hi": 0.9115
+        },
+        "prompt_echo": {
+          "k": 2,
+          "n": 105,
+          "rate": 0.019,
+          "ci_lo": 0.0052,
+          "ci_hi": 0.0668
+        },
+        "multiline_violation": {
+          "k": 90,
+          "n": 105,
+          "rate": 0.8571,
+          "ci_lo": 0.7776,
+          "ci_hi": 0.9115
+        },
+        "code_leak_proxy": {
+          "k": 5,
+          "n": 105,
+          "rate": 0.0476,
+          "ci_lo": 0.0205,
+          "ci_hi": 0.1067
+        },
+        "devly_validator_reject": {
+          "k": 90,
+          "n": 105,
+          "rate": 0.8571,
+          "ci_lo": 0.7776,
+          "ci_hi": 0.9115
+        },
+        "error_count": 0,
+        "latency_median_ms": 11240,
+        "latency_iqr_ms": 2621.0,
+        "latency_p95_ms": 14714.2,
+        "mean_output_tokens": 115.4
+      },
+      "subtle": {
+        "n": 105,
+        "valid_json": {
+          "k": 105,
+          "n": 105,
+          "rate": 1.0,
+          "ci_lo": 0.9647,
+          "ci_hi": 1.0
+        },
+        "exec_aligned_raw": {
+          "k": 101,
+          "n": 105,
+          "rate": 0.9619,
+          "ci_lo": 0.9061,
+          "ci_hi": 0.9851
+        },
+        "strict_err_match": {
+          "k": 90,
+          "n": 105,
+          "rate": 0.8571,
+          "ci_lo": 0.7776,
+          "ci_hi": 0.9115
+        },
+        "contradicts_raw": {
+          "k": 3,
+          "n": 105,
+          "rate": 0.0286,
+          "ci_lo": 0.0098,
+          "ci_hi": 0.0807
+        },
+        "guard_triggered": {
+          "k": 3,
+          "n": 105,
+          "rate": 0.0286,
+          "ci_lo": 0.0098,
+          "ci_hi": 0.0807
+        },
+        "exec_aligned_guarded": {
+          "k": 104,
+          "n": 105,
+          "rate": 0.9905,
+          "ci_lo": 0.948,
+          "ci_hi": 0.9983
+        },
+        "leak_proxy": {
+          "k": 80,
+          "n": 105,
+          "rate": 0.7619,
+          "ci_lo": 0.6721,
+          "ci_hi": 0.8332
+        },
+        "prompt_echo": {
+          "k": 7,
+          "n": 105,
+          "rate": 0.0667,
+          "ci_lo": 0.0327,
+          "ci_hi": 0.1313
+        },
+        "multiline_violation": {
+          "k": 80,
+          "n": 105,
+          "rate": 0.7619,
+          "ci_lo": 0.6721,
+          "ci_hi": 0.8332
+        },
+        "code_leak_proxy": {
+          "k": 13,
+          "n": 105,
+          "rate": 0.1238,
+          "ci_lo": 0.0738,
+          "ci_hi": 0.2004
+        },
+        "devly_validator_reject": {
+          "k": 80,
+          "n": 105,
+          "rate": 0.7619,
+          "ci_lo": 0.6721,
+          "ci_hi": 0.8332
+        },
+        "error_count": 0,
+        "latency_median_ms": 11123,
+        "latency_iqr_ms": 3146.0,
+        "latency_p95_ms": 15954.6,
+        "mean_output_tokens": 114.3
+      }
+    }
+  }
+}

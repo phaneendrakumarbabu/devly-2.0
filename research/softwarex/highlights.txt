@@ -1,0 +1,5 @@
+- MIT-licensed dual-backend web app unifying Firebase collaboration and PostgreSQL.
+- Integrates 7 Zod-validated Gemini flows, 20-language sandbox, and Coding Mentor.
+- Passes 20 unit and 6 PostgreSQL integration tests with role-scoped security rules.
+- Online logistic forecast beat running rate in only 3/30 seeds (dBrier = +0.00186).
+- Tie-breaking skews order (93-0) with minimal length effect (26.60 vs 26.65 items).

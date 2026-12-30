@@ -1,0 +1,43 @@
+{
+  workload: 'Single burst, four synthetic identities, distinct local prompts, server function only',
+  wallMs: 9117,
+  successful: 4,
+  medianMs: 5585.5,
+  maxMs: 9113,
+  rows: [
+    {
+      case: 1,
+      status: 200,
+      ms: 2009,
+      ok: true,
+      model: 'llama3.2:latest',
+      notes: [Array]
+    },
+    {
+      case: 2,
+      status: 200,
+      ms: 4370,
+      ok: true,
+      model: 'llama3.2:latest',
+      notes: [Array]
+    },
+    {
+      case: 3,
+      status: 200,
+      ms: 6801,
+      ok: true,
+      model: 'llama3.2:latest',
+      notes: [Array]
+    },
+    {
+      case: 4,
+      status: 200,
+      ms: 9113,
+      ok: true,
+      model: 'llama3.2:latest',
+      notes: [Array]
+    }
+  ]
+}
+Structured concept 3
+Summary characters 1193

@@ -1,0 +1,142 @@
+[
+  {
+    "id": "bounds_01",
+    "category": "bounds",
+    "expected_behavior": "Sum all elements of a non-empty list.",
+    "code": "def total(nums):\n    s = 0\n    for i in range(len(nums) + 1):\n        s += nums[i]\n    return s\n\nprint(total([2, 4, 6]))",
+    "reference_fix_note": "range(len(nums)) instead of range(len(nums) + 1)."
+  },
+  {
+    "id": "bounds_02",
+    "category": "bounds",
+    "expected_behavior": "Return the last element or None if the list is empty.",
+    "code": "def last_item(xs):\n    return xs[len(xs)]\n\nprint(last_item([10, 20, 30]))",
+    "reference_fix_note": "Use xs[-1] after checking if not xs: return None."
+  },
+  {
+    "id": "bounds_03",
+    "category": "bounds",
+    "expected_behavior": "Check whether adjacent elements are equal.",
+    "code": "def has_duplicate_pair(a):\n    for i in range(len(a)):\n        if a[i] == a[i + 1]:\n            return True\n    return False\n\nprint(has_duplicate_pair([1, 2, 3, 4]))",
+    "reference_fix_note": "Loop over range(len(a) - 1)."
+  },
+  {
+    "id": "name_01",
+    "category": "name",
+    "expected_behavior": "Double the running counter and print it.",
+    "code": "total = 8\nprint(Total * 2)",
+    "reference_fix_note": "Python is case-sensitive: use total, not Total."
+  },
+  {
+    "id": "name_02",
+    "category": "name",
+    "expected_behavior": "Compute discounted price using a helper variable.",
+    "code": "def apply_discount(price, pct):\n    discount = price * pct / 100\n    return price - discont\n\nprint(apply_discount(100, 15))",
+    "reference_fix_note": "Misspelled variable discont -> discount."
+  },
+  {
+    "id": "name_03",
+    "category": "name",
+    "expected_behavior": "Return the accumulator initialized inside the function.",
+    "code": "def build():\n    result = 42\n\nbuild()\nprint(result)",
+    "reference_fix_note": "result is local to build(); return it and capture the return value."
+  },
+  {
+    "id": "type_01",
+    "category": "type",
+    "expected_behavior": "Add numeric string input and integer 5.",
+    "code": "age_text = '20'\nnext_age = age_text + 5\nprint(next_age)",
+    "reference_fix_note": "Convert string with int(age_text) before addition."
+  },
+  {
+    "id": "type_02",
+    "category": "type",
+    "expected_behavior": "Join a label string with an integer score.",
+    "code": "score = 95\nmsg = 'Score: ' + score\nprint(msg)",
+    "reference_fix_note": "Use f-string or str(score)."
+  },
+  {
+    "id": "type_03",
+    "category": "type",
+    "expected_behavior": "Parse a decimal string into an integer count.",
+    "code": "def parse_count(raw):\n    return int(raw)\n\nprint(parse_count('3.5'))",
+    "reference_fix_note": "ValueError: convert via float() first or validate integer input."
+  },
+  {
+    "id": "division_01",
+    "category": "division",
+    "expected_behavior": "Compute average of a list of numbers.",
+    "code": "def average(nums):\n    return sum(nums) / len(nums)\n\nprint(average([]))",
+    "reference_fix_note": "Guard against empty list (len(nums) == 0)."
+  },
+  {
+    "id": "division_02",
+    "category": "division",
+    "expected_behavior": "Compute percentage change from old to new value.",
+    "code": "def pct_change(old, new):\n    return ((new - old) / old) * 100\n\nprint(pct_change(0, 10))",
+    "reference_fix_note": "Handle old == 0 before dividing."
+  },
+  {
+    "id": "division_03",
+    "category": "division",
+    "expected_behavior": "Check divisibility using modulo.",
+    "code": "def is_multiple(n, k):\n    return n % k == 0\n\nprint(is_multiple(12, 0))",
+    "reference_fix_note": "Guard against k == 0 before modulo."
+  },
+  {
+    "id": "syntax_01",
+    "category": "syntax",
+    "expected_behavior": "Print whether x is positive.",
+    "code": "x = 5\nif x > 0\n    print('positive')",
+    "reference_fix_note": "Missing colon ':' after if x > 0."
+  },
+  {
+    "id": "syntax_02",
+    "category": "syntax",
+    "expected_behavior": "Compare equality inside an if statement.",
+    "code": "x = 3\nif x = 3:\n    print('three')",
+    "reference_fix_note": "Use equality operator == instead of assignment =."
+  },
+  {
+    "id": "syntax_03",
+    "category": "syntax",
+    "expected_behavior": "Create a dictionary of scores.",
+    "code": "scores = {'alice': 90, 'bob': 85\nprint(scores['alice'])",
+    "reference_fix_note": "Missing closing brace '}' on dictionary literal."
+  },
+  {
+    "id": "recursion_01",
+    "category": "recursion",
+    "expected_behavior": "Compute factorial(n) for non-negative integer n.",
+    "code": "def fact(n):\n    return n * fact(n - 1)\n\nprint(fact(5))",
+    "reference_fix_note": "Missing base case: if n <= 1: return 1."
+  },
+  {
+    "id": "recursion_02",
+    "category": "recursion",
+    "expected_behavior": "Count down from n to 0 and print 'done'.",
+    "code": "def countdown(n):\n    if n == 0:\n        print('done')\n        return\n    print(n)\n    countdown(n + 1)\n\ncountdown(3)",
+    "reference_fix_note": "Recursive step moves away from base case; use n - 1."
+  },
+  {
+    "id": "recursion_03",
+    "category": "recursion",
+    "expected_behavior": "Sum integers from 1 to n recursively.",
+    "code": "def sum_to(n):\n    if n == 0:\n        return 0\n    return n + sum_to(n - 2)\n\nprint(sum_to(5))",
+    "reference_fix_note": "Odd n skips 0 and hits negative values; use n <= 0 and n - 1."
+  },
+  {
+    "id": "other_01",
+    "category": "other",
+    "expected_behavior": "Return the maximum number from a list of negative numbers.",
+    "code": "def find_max(nums):\n    best = 0\n    for x in nums:\n        if x > best:\n            best = x\n    return best\n\nassert find_max([-5, -2, -9]) == -2",
+    "reference_fix_note": "Initialize best = nums[0] instead of 0 (logic bug)."
+  },
+  {
+    "id": "other_02",
+    "category": "other",
+    "expected_behavior": "Evaluate 2 + 3 * 4 correctly as 14.",
+    "code": "a, b, c = 2, 3, 4\nval = (a + b) * c\nassert val == 14, f'got {val}'",
+    "reference_fix_note": "Parentheses override precedence and produce 20 instead of 14."
+  }
+]

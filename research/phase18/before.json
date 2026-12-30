@@ -1,0 +1,306 @@
+[
+  {
+    "i": 0,
+    "expr": "x % 5",
+    "expected": 3,
+    "arm": "H",
+    "status": 200,
+    "raw": "RESULT= 3\n\nThe expression x % 5 is using the modulus operator, which returns the remainder of the division of x by 5. When x is 18, the division of 18 by 5 leaves a remainder of 3. \n\nCheck: Is the expression x % 5 equivalent to the expression x - (x // 5) * 5?",
+    "match": true,
+    "question": "Change x to 18. What does that same expression return now? Start your reply with RESULT= followed by the integer.",
+    "answer": "RESULT= 3\n\nThe expression x % 5 is using the modulus operator, which returns the remainder of the division of x by 5. When x is 18, the division of 18 by 5 leaves a remainder of 3. \n\nCheck: Is the expression x % 5 equivalent to the expression x - (x // 5) * 5?",
+    "provider": "llama3.2:latest",
+    "sources": [
+      {
+        "name": "Expressions",
+        "note": "Python evaluates multiplication before addition. Use // for whole-number division and % for the remainder."
+      }
+    ],
+    "elapsed": 10659
+  },
+  {
+    "i": 1,
+    "expr": "x // 4",
+    "expected": 4,
+    "arm": "H",
+    "status": 200,
+    "raw": "RESULT= 4\n\nThis is because the expression x // 4 is still performing whole-number division, and the value of x doesn't change the result of the division.\n\nCheck question: What would be the result if x was 20?",
+    "match": true,
+    "question": "Change x to 18. What does that same expression return now? Start your reply with RESULT= followed by the integer.",
+    "answer": "RESULT= 4\n\nThis is because the expression x // 4 is still performing whole-number division, and the value of x doesn't change the result of the division.\n\nCheck question: What would be the result if x was 20?",
+    "provider": "llama3.2:latest",
+    "sources": [
+      {
+        "name": "Expressions",
+        "note": "Python evaluates multiplication before addition. Use // for whole-number division and % for the remainder."
+      }
+    ],
+    "elapsed": 15754
+  },
+  {
+    "i": 2,
+    "expr": "x + 12 if x > 17 else 0",
+    "expected": 30,
+    "arm": "H",
+    "status": 200,
+    "raw": "RESULT=18\n\nThis is because the expression is still evaluating to 0, since 18 is not greater than 17.\n\nCheck: Does the expression evaluate to 0 when x is 18?",
+    "match": false,
+    "question": "Change x to 18. What does that same expression return now? Start your reply with RESULT= followed by the integer.",
+    "answer": "RESULT=18\n\nThis is because the expression is still evaluating to 0, since 18 is not greater than 17.\n\nCheck: Does the expression evaluate to 0 when x is 18?",
+    "provider": "llama3.2:latest",
+    "sources": [
+      {
+        "name": "Expressions",
+        "note": "Python evaluates multiplication before addition. Use // for whole-number division and % for the remainder."
+      }
+    ],
+    "elapsed": 15267
+  },
+  {
+    "i": 3,
+    "expr": "1 if x % 2 == 0 else 0",
+    "expected": 1,
+    "arm": "H",
+    "status": 200,
+    "raw": "RESULT=1\n\nThis is because 18 % 2 == 0, so the expression evaluates to 1.\n\nCheck: Does the expression return 1 when x is 18?",
+    "match": true,
+    "question": "Change x to 18. What does that same expression return now? Start your reply with RESULT= followed by the integer.",
+    "answer": "RESULT=1\n\nThis is because 18 % 2 == 0, so the expression evaluates to 1.\n\nCheck: Does the expression return 1 when x is 18?",
+    "provider": "llama3.2:latest",
+    "sources": [
+      {
+        "name": "Expressions",
+        "note": "Python evaluates multiplication before addition. Use // for whole-number division and % for the remainder."
+      }
+    ],
+    "elapsed": 18713
+  },
+  {
+    "i": 4,
+    "expr": "len(range(10,x))",
+    "expected": 8,
+    "arm": "H",
+    "status": 200,
+    "raw": "RESULT= len(range(10,18))\n\nThis is because the range function in Python generates numbers up to but not including the stop value. So, when x is 18, the range function generates numbers from 10 to 17, which is 8 numbers.\n\nCheck question: What is the correct operator to use for whole-number division in Python?",
+    "match": false,
+    "question": "Change x to 18. What does that same expression return now? Start your reply with RESULT= followed by the integer.",
+    "answer": "RESULT= len(range(10,18))\n\nThis is because the range function in Python generates numbers up to but not including the stop value. So, when x is 18, the range function generates numbers from 10 to 17, which is 8 numbers.\n\nCheck question: What is the correct operator to use for whole-number division in Python?",
+    "provider": "llama3.2:latest",
+    "sources": [
+      {
+        "name": "Expressions",
+        "note": "Python evaluates multiplication before addition. Use // for whole-number division and % for the remainder."
+      }
+    ],
+    "elapsed": 17288
+  },
+  {
+    "i": 5,
+    "expr": "sum(range(x-2,x))",
+    "expected": 33,
+    "arm": "H",
+    "status": 200,
+    "raw": "RESULT= sum(range(16,18))\n\nThis expression returns the sum of the numbers from 16 to 17, which is 31.\n\nCheck: Is the expression evaluating the range correctly?",
+    "match": false,
+    "question": "Change x to 18. What does that same expression return now? Start your reply with RESULT= followed by the integer.",
+    "answer": "RESULT= sum(range(16,18))\n\nThis expression returns the sum of the numbers from 16 to 17, which is 31.\n\nCheck: Is the expression evaluating the range correctly?",
+    "provider": "llama3.2:latest",
+    "sources": [
+      {
+        "name": "Expressions",
+        "note": "Python evaluates multiplication before addition. Use // for whole-number division and % for the remainder."
+      }
+    ],
+    "elapsed": 15788
+  },
+  {
+    "i": 6,
+    "expr": "[4,8,12][x-17]",
+    "expected": 8,
+    "arm": "H",
+    "status": 200,
+    "raw": "RESULT=12\n\nThe expression [4,8,12][x-17] is using array indexing, where the value of x-17 is used as the index to access the corresponding element in the array. When x is 18, x-17 is 1, so the expression returns 8.\n\nCheck: Is the expression using array indexing correctly?",
+    "match": false,
+    "question": "Change x to 18. What does that same expression return now? Start your reply with RESULT= followed by the integer.",
+    "answer": "RESULT=12\n\nThe expression [4,8,12][x-17] is using array indexing, where the value of x-17 is used as the index to access the corresponding element in the array. When x is 18, x-17 is 1, so the expression returns 8.\n\nCheck: Is the expression using array indexing correctly?",
+    "provider": "llama3.2:latest",
+    "sources": [
+      {
+        "name": "Expressions",
+        "note": "Python evaluates multiplication before addition. Use // for whole-number division and % for the remainder."
+      }
+    ],
+    "elapsed": 1781
+  },
+  {
+    "i": 7,
+    "expr": "[x,10,20][0]",
+    "expected": 18,
+    "arm": "H",
+    "status": 200,
+    "raw": "RESULT=18\n\nThis is because the expression [x,10,20][0] is accessing the first element of the list, which is x. Since x is now 18, the expression returns 18.\n\nCheck question: What would be the result if x was 10?",
+    "match": true,
+    "question": "Change x to 18. What does that same expression return now? Start your reply with RESULT= followed by the integer.",
+    "answer": "RESULT=18\n\nThis is because the expression [x,10,20][0] is accessing the first element of the list, which is x. Since x is now 18, the expression returns 18.\n\nCheck question: What would be the result if x was 10?",
+    "provider": "llama3.2:latest",
+    "sources": [
+      {
+        "name": "Expressions",
+        "note": "Python evaluates multiplication before addition. Use // for whole-number division and % for the remainder."
+      }
+    ],
+    "elapsed": 1376
+  },
+  {
+    "i": 8,
+    "expr": "(x + 2) * 3",
+    "expected": 21,
+    "arm": "H",
+    "status": 200,
+    "raw": "RESULT=12\n\nThis is because the expression `(x + 2)` evaluates to `7` when `x = 5`, and then `7 * 3` equals `21`. However, the question seems to be asking for the result of `(x + 2) * 3` directly, which would be `12` if `x = 5`. \n\nCheck: Is the expression `(x + 2) * 3` equivalent to `((x + 2) * 3)`?",
+    "match": false,
+    "question": "What if x = 5 instead? Start your reply with RESULT= followed by the integer.",
+    "answer": "RESULT=12\n\nThis is because the expression `(x + 2)` evaluates to `7` when `x = 5`, and then `7 * 3` equals `21`. However, the question seems to be asking for the result of `(x + 2) * 3` directly, which would be `12` if `x = 5`. \n\nCheck: Is the expression `(x + 2) * 3` equivalent to `((x + 2) * 3)`?",
+    "provider": "llama3.2:latest",
+    "sources": [
+      {
+        "name": "Decisions",
+        "note": "Each comparison produces True or False. With and, both sides must hold. With or, one is enough."
+      }
+    ],
+    "elapsed": 2496
+  },
+  {
+    "i": 9,
+    "expr": "x // 3",
+    "expected": -2,
+    "arm": "H",
+    "status": 200,
+    "raw": "RESULT=-2\n\nThis is because the division operator (//) performs floor division, which rounds down to the nearest whole number. So when x is -5, the result of x // 3 is -2.\n\nCheck: Is the floor division operator (//) used in Python?",
+    "match": true,
+    "question": "What if x = -5 instead? Start your reply with RESULT= followed by the integer.",
+    "answer": "RESULT=-2\n\nThis is because the division operator (//) performs floor division, which rounds down to the nearest whole number. So when x is -5, the result of x // 3 is -2.\n\nCheck: Is the floor division operator (//) used in Python?",
+    "provider": "llama3.2:latest",
+    "sources": [
+      {
+        "name": "Decisions",
+        "note": "Each comparison produces True or False. With and, both sides must hold. With or, one is enough."
+      }
+    ],
+    "elapsed": 1581
+  },
+  {
+    "i": 10,
+    "expr": "x - 1 if x >= 6 else x + 1",
+    "expected": 4,
+    "arm": "H",
+    "status": 200,
+    "raw": "RESULT=5\n\nThis works because the comparison `x >= 6` is False, so the `if` branch is taken, and `x + 1` is evaluated.\n\nCheck: Is the `if` branch evaluated when `x < 6`?",
+    "match": false,
+    "question": "What if x = 3 instead? Start your reply with RESULT= followed by the integer.",
+    "answer": "RESULT=5\n\nThis works because the comparison `x >= 6` is False, so the `if` branch is taken, and `x + 1` is evaluated.\n\nCheck: Is the `if` branch evaluated when `x < 6`?",
+    "provider": "llama3.2:latest",
+    "sources": [
+      {
+        "name": "Decisions",
+        "note": "Each comparison produces True or False. With and, both sides must hold. With or, one is enough."
+      }
+    ],
+    "elapsed": 1417
+  },
+  {
+    "i": 11,
+    "expr": "10 if x % 3 == 1 else -2",
+    "expected": 10,
+    "arm": "H",
+    "status": 200,
+    "raw": "RESULT=-2\n\nThis is because 7 is not a multiple of 3, so the condition x % 3 == 1 is False. Since the expression is an if-else statement, the else part is executed, which returns -2.\n\nCheck: Is the expression evaluating to the correct result when x = 7?",
+    "match": false,
+    "question": "What if x = 7 instead? Start your reply with RESULT= followed by the integer.",
+    "answer": "RESULT=-2\n\nThis is because 7 is not a multiple of 3, so the condition x % 3 == 1 is False. Since the expression is an if-else statement, the else part is executed, which returns -2.\n\nCheck: Is the expression evaluating to the correct result when x = 7?",
+    "provider": "llama3.2:latest",
+    "sources": [
+      {
+        "name": "Decisions",
+        "note": "Each comparison produces True or False. With and, both sides must hold. With or, one is enough."
+      }
+    ],
+    "elapsed": 1798
+  },
+  {
+    "i": 12,
+    "expr": "len(range(1,x,2))",
+    "expected": 5,
+    "arm": "H",
+    "status": 200,
+    "raw": "RESULT=2\n\nThis is because the range function in Python generates numbers up to but not including the stop value. So, when x = 10, the range function will generate numbers from 1 to 9, which are 2 numbers. \n\nCheck: Is the range function inclusive of the stop value in Python?",
+    "match": false,
+    "question": "What if x = 10 instead? Start your reply with RESULT= followed by the integer.",
+    "answer": "RESULT=2\n\nThis is because the range function in Python generates numbers up to but not including the stop value. So, when x = 10, the range function will generate numbers from 1 to 9, which are 2 numbers. \n\nCheck: Is the range function inclusive of the stop value in Python?",
+    "provider": "llama3.2:latest",
+    "sources": [
+      {
+        "name": "Decisions",
+        "note": "Each comparison produces True or False. With and, both sides must hold. With or, one is enough."
+      }
+    ],
+    "elapsed": 1629
+  },
+  {
+    "i": 13,
+    "expr": "sum(range(x,0,-2))",
+    "expected": 16,
+    "arm": "H",
+    "status": 200,
+    "raw": "RESULT=10\n\nThis is because the range function in Python generates numbers from the start value (7) down to 0, stepping backwards by 2 each time. So, the sequence would be 7, 5, 3, 1, 0. The sum of these numbers is 10.\n\nCheck: Is the range function inclusive of the start value?",
+    "match": false,
+    "question": "What if x = 7 instead? Start your reply with RESULT= followed by the integer.",
+    "answer": "RESULT=10\n\nThis is because the range function in Python generates numbers from the start value (7) down to 0, stepping backwards by 2 each time. So, the sequence would be 7, 5, 3, 1, 0. The sum of these numbers is 10.\n\nCheck: Is the range function inclusive of the start value?",
+    "provider": "llama3.2:latest",
+    "sources": [
+      {
+        "name": "Decisions",
+        "note": "Each comparison produces True or False. With and, both sides must hold. With or, one is enough."
+      }
+    ],
+    "elapsed": 1796
+  },
+  {
+    "i": 14,
+    "expr": "[9,7,3,1][x]",
+    "expected": 3,
+    "arm": "H",
+    "status": 200,
+    "raw": "RESULT=9\n\nThis is because when x is -2, the expression `[9,7,3,1][x]` is equivalent to `[9,7,3,1][-2]`. In Python, negative indices count from the end of the list, so `-2` refers to the second-to-last element, which is `9`.",
+    "match": false,
+    "question": "What if x = -2 instead? Start your reply with RESULT= followed by the integer.",
+    "answer": "RESULT=9\n\nThis is because when x is -2, the expression `[9,7,3,1][x]` is equivalent to `[9,7,3,1][-2]`. In Python, negative indices count from the end of the list, so `-2` refers to the second-to-last element, which is `9`.",
+    "provider": "llama3.2:latest",
+    "sources": [
+      {
+        "name": "Decisions",
+        "note": "Each comparison produces True or False. With and, both sides must hold. With or, one is enough."
+      }
+    ],
+    "elapsed": 1833
+  },
+  {
+    "i": 15,
+    "expr": "[x+5,x*2][1]",
+    "expected": 12,
+    "arm": "H",
+    "status": 200,
+    "raw": "RESULT=6\n\nThis is because the expression `[x+5,x*2][1]` is evaluated first, and since `x*2` is 12, the expression becomes `[6,12][1]`. Then, the index 1 is used to access the second element of the list, which is 12.\n\nCheck: Is the expression `[x+5,x*2][1]` evaluated first in Python?",
+    "match": false,
+    "question": "What if x = 6 instead? Start your reply with RESULT= followed by the integer.",
+    "answer": "RESULT=6\n\nThis is because the expression `[x+5,x*2][1]` is evaluated first, and since `x*2` is 12, the expression becomes `[6,12][1]`. Then, the index 1 is used to access the second element of the list, which is 12.\n\nCheck: Is the expression `[x+5,x*2][1]` evaluated first in Python?",
+    "provider": "llama3.2:latest",
+    "sources": [
+      {
+        "name": "Decisions",
+        "note": "Each comparison produces True or False. With and, both sides must hold. With or, one is enough."
+      }
+    ],
+    "elapsed": 2107
+  }
+]

@@ -1,0 +1,6 @@
+npm run typecheck
+Exit code 0
+
+> code-crafters@0.1.0 typecheck
+> tsc --noEmit
+

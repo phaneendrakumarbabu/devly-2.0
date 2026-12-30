@@ -1,0 +1,36 @@
+{
+  "timestamp_utc": "2026-12-25T15:43:10.235474+00:00",
+  "platform": "Windows-11-10.0.26300-SP0",
+  "python_version": "3.14.7",
+  "processor": "Intel64 Family 6 Model 154 Stepping 3, GenuineIntel",
+  "dataset": "benchmark_programs.json",
+  "dataset_sha256": "742b6623faca5f97",
+  "n_programs": 42,
+  "models": [
+    "llama3.2:latest",
+    "qwen2.5-coder:7b"
+  ],
+  "ollama_models": [
+    {
+      "name": "llama3.2:latest",
+      "digest": "a80c4f17acd55265",
+      "size_bytes": 2019393189,
+      "params": "3.2B",
+      "quant": "Q4_K_M",
+      "family": "llama"
+    },
+    {
+      "name": "qwen2.5-coder:7b",
+      "digest": "dae161e27b0e90dd",
+      "size_bytes": 4683087561,
+      "params": "7.6B",
+      "quant": "Q4_K_M",
+      "family": "qwen2"
+    }
+  ],
+  "sampling": {
+    "seed": 15,
+    "temperature": 0.1,
+    "num_ctx": 2048
+  }
+}

@@ -1,0 +1,263 @@
+% !TeX program = pdflatex
+% !TeX encoding = UTF-8
+% !TeX spellcheck = en_US
+% !BIB program = biber
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+%  Standalone Devly manuscript formatted strictly with rmiq-autores.cls.
+%  All external UFCG Java / JEDM-overlapping content has been removed.
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+\documentclass{rmiq-autores}
+\addbibresource{references.bib}
+
+%-------------------------------------------------------------- Title
+\tituloen{Devly: Architecture, Algorithmic Audit, and Reproducible Simulation Evaluation of a Dual-Backend Computing Education Platform}
+\tituloes{Devly: arquitectura, auditoría algorítmica y evaluación reproducible por simulación de una plataforma educativa de cómputo con doble respaldo}
+
+%-------------------------------------------------------------- Authors
+\autores{F.~A.~Author\afil{1}\corresp, S.~Author\afil{2}}
+\autorcorto{Author \etal}
+\correo{author@institution.edu}
+
+\afiliacion{1}{Department of Computer Science and Engineering, Institution, Street and number, City, Postal code, Country.}
+\afiliacion{2}{Faculty Advisor / Department, Institution, Street and number, City, Postal code, Country.}
+
+%-------------------------------------------------------------- Abstract
+\resumenen{Programming learners frequently navigate fragmented workflows across static tutorials, standalone editors, interview portals, and unstructured AI chats without coordinated progress tracking or calibrated learner modeling. This paper presents Devly, an open-source, MIT-licensed computing education web platform combining Next.js~15, Firebase Authentication, schema-validated Cloud Firestore (10 collections, 5 composite indexes), transactional PostgreSQL (7 tables), Google Gemini via Firebase Genkit with strict Zod schemas (7 flows), a 20-language sandboxed compiler, a progressive Coding Mentor, placement preparation, classroom dashboards, and an adaptive Python practice pilot (4 topics, 28 items). Without claiming unmeasured learning gains, we evaluate Devly through automated verification (20 unit tests, 6 PostgreSQL integration tests), a 30-seed sensitivity analysis, a 5-policy tie-breaking counterfactual (200 simulated learners per policy), and a 1,000-learner simulation benchmark comparing 11 predictors. Devly's unpooled online logistic forecast beat a smoothed running rate in only 3/30 seeds (mean $\Delta\mathrm{Brier}=+0.00186$), whereas pooled cohort models reduced calibration error from 0.0875 to 0.0066--0.0087. Deterministic curriculum tie-breaking produced a 93--0 Decisions-over-Loops skew with minimal length impact (26.60 vs.\ 26.65 items). We conclude with concrete engineering safeguards and a prospective classroom evaluation protocol.}
+\keywords{computing education, adaptive learning, collaborative IDE, knowledge tracing, software verification}
+
+\resumenes{Los estudiantes de programación suelen trabajar con herramientas fragmentadas---tutoriales estáticos, editores aislados, portales de entrevistas y chats de IA---sin seguimiento coordinado ni modelado calibrado. Presentamos Devly, una plataforma web de código abierto (licencia MIT) que integra Next.js~15, Firebase Authentication, Cloud Firestore con validación de esquemas (10 colecciones, 5 índices compuestos), PostgreSQL transaccional (7 tablas), Google Gemini vía Genkit con esquemas Zod (7 flujos), compilador aislado de 20 lenguajes, mentor progresivo, preparación laboral, tableros de aula y un piloto adaptativo de Python (4 temas, 28 ítems). Sin reclamar mejoras no medidas, evaluamos Devly mediante pruebas automatizadas (20 unitarias, 6 de integración en PostgreSQL), análisis de sensibilidad en 30 semillas, un contrafactual de desempate con 5 políticas (200 aprendices simulados por política) y un estudio con 1,000 aprendices comparando 11 predictores. El modelo logístico en línea superó la tasa suavizada en solo 3/30 semillas ($\Delta\mathrm{Brier}=+0.00186$), mientras que los modelos agrupados redujeron el error de calibración de 0.0875 a 0.0066--0.0087. El desempate determinista generó un sesgo 93--0 con efecto mínimo en la longitud (26.60 vs.\ 26.65 ítems). Concluimos con salvaguardas técnicas y un protocolo prospectivo.}
+\palabrasclave{educación en computación, aprendizaje adaptativo, IDE colaborativo, seguimiento de conocimiento, verificación de software}
+
+\begin{document}
+\maketitle
+
+\section{Introduction}
+
+Computing learners commonly assemble ad hoc workflows from static roadmap websites, standalone online compilers, competitive puzzle banks, and general-purpose large language model (LLM) chat interfaces. Fragmenting these activities disrupts continuity across skill diagnosis, scaffolding, code execution, debugging guidance, and instructor oversight. In parallel, educational data mining literature demonstrates that learner-modeling predictions are highly sensitive to evaluation protocol, probability calibration, and alert thresholding \citep{Corbett1995,Pavlik2021,Gneiting2007,Saito2015}. Recent programming-specific knowledge-tracing approaches incorporate code structure, error signals, test-case outcomes, and resubmission history \citep{Shi2022,Shaka2024,Duan2025,Liu2026}, yet lightweight developer education platforms frequently adopt heuristic scoring or opaque AI prompts without auditing how their rules and predictors actually behave.
+
+This paper presents \textbf{Devly}, an open-source, MIT-licensed, dual-backend developer learning and classroom platform, accompanied by a reproducible engineering and algorithmic audit. Because \emph{no live student trial has yet been conducted}, we explicitly refrain from claiming improved learning outcomes. Instead, we address three core questions directly reflecting methodological requirements for early computing-education software papers:
+\begin{enumerate}
+  \item \textbf{Platform scope beyond the pilot bank:} How do schema-validated generative AI flows, real-time collaborative editing, multi-language sandboxed execution, progressive error mentoring, placement preparation, and role-scoped classroom administration integrate within a testable dual-backend architecture (Firebase plus PostgreSQL)?
+  \item \textbf{Predictive reliability of the live online forecaster:} Does Devly's per-learner online logistic regression outperform a simple smoothed running success rate across 30 simulation seeds and a 1,000-learner benchmark comparing pooled logistic, tree-based \citep{Chen2016}, Bayesian \citep{Corbett1995}, and recurrent baselines?
+  \item \textbf{Rule-induced bias vs.\ outcome impact:} Do deterministic curriculum-order tie-breaking rules alter total practice length or final simulated accuracy relative to reversed, randomized, or round-robin selectors?
+\end{enumerate}
+
+The main contributions are: (i) a complete, tested dual-backend architecture separating collaborative real-time state from transactional learning records; (ii) a multi-seed and counterfactual audit demonstrating when heuristic design choices are benign versus when unpooled online forecasting degrades calibration; and (iii) concrete engineering safeguards alongside an ethics-ready prospective classroom evaluation protocol.
+
+\section{Materials and methods}
+
+\subsection{Full-stack platform architecture}
+
+Devly is implemented in Next.js~15 (App Router, Turbopack, TypeScript~5) with Tailwind CSS, Radix UI primitives, and Monaco Editor. Figure~\ref{fig:arch} summarizes the full platform, which spans 22 routed pages, 6 API route handlers, and 7 structured AI flows---distinct from the scoped 4-topic, 28-item adaptive Python pilot described in the next subsection.
+
+\begin{figure*}
+\centering
+\includegraphics[width=\textwidth]{images/fig1-architecture.pdf}
+\caption{Devly dual-backend system architecture separating real-time collaborative state (Firebase Authentication and Cloud Firestore), transactional learning and classroom records (PostgreSQL), structured AI orchestration (Google Gemini via Firebase Genkit with Zod validation), and sandboxed multi-language code execution (JDoodle). Guest and demo modes fall back locally without exposing server credentials.}\label{fig:arch}
+\end{figure*}
+
+\subsubsection{Authentication, Cloud Firestore, and security rules}
+
+User authentication uses Firebase Authentication supporting Email/Password sign-up/sign-in, password reset, email-link sign-in, and Google OAuth. Real-time client state is stored in Cloud Firestore (\texttt{(default)} Native Standard database, region \texttt{nam5}) across 10 collections and subcollections: \texttt{users}, \texttt{userStats} (with \texttt{events}), \texttt{userProgress/\{uid\}/domains}, \texttt{courses}, \texttt{modules}, \texttt{lessons}, \texttt{questions}, \texttt{studentProgress}, \texttt{userRoadmaps}, and \texttt{collabRooms}. Five composite indexes support ordered teacher, course, module, lesson, and student queries. Security rules enforce authentication, owner isolation, strict schema/type bounds, immutable \texttt{userType} fields (preventing self-escalation to \texttt{teacher} or \texttt{admin}), and \texttt{where('uid', '==', uid)} query scoping on \texttt{userRoadmaps}, with an explicit default deny rule elsewhere.
+
+\subsubsection{Transactional PostgreSQL backend and classroom roles}
+
+Signed-in learning history, mentor diagnostics, placement plans, and classroom dashboards run on a dedicated PostgreSQL~17 database (7 tables: \texttt{devly\_runs}, \texttt{devly\_answers}, \texttt{devly\_mentor\_events}, \texttt{devly\_classes}, \texttt{devly\_enrollments}, \texttt{devly\_assignments}, and \texttt{devly\_placement\_plans}). API endpoints verify Firebase ID tokens server-side via \texttt{firebase-admin}, derive a workspace-scoped learner identifier, and reject stale writes with HTTP~409 inside transactions. A partial unique index enforces at most one open Python run per learner while preserving archived runs. Classroom administration grants management privileges only to the server-configured \texttt{DEVLY\_ADMIN\_UID}; instructors manage assigned classes via invite codes and CSV exports, while students cannot enumerate rosters or other learners' statistics.
+
+\subsubsection{Structured AI flows, compiler sandbox, mentor, and placement}
+
+Seven Genkit flows backed by Google Gemini~2.5 Flash provide resource summarization, personalized roadmaps, project ideas, career advising, code analysis, concept explanations, and tech news updates. Every flow enforces strict Zod output schemas, and the Genkit instance initializes lazily via a JavaScript \texttt{Proxy} so non-AI routes (authentication, Firestore sync, classroom dashboards) boot even when no Gemini API key is configured. Code execution delegates untrusted scripts to the isolated JDoodle API across 20 languages (Python, JavaScript, TypeScript, Java, C++, C, Go, Rust, Ruby, PHP, C\#, Swift, Kotlin, Scala, Haskell, Bash, Lua, R, Dart, and Elixir). The progressive Coding Mentor classifies compiler and runtime diagnostics into 7 categories (\texttt{bounds}, \texttt{name}, \texttt{type}, \texttt{division}, \texttt{syntax}, \texttt{recursion}, and \texttt{other}), providing 3 staged hints plus a formative comprehension check; automated self-healing in the compiler defaults to off so learners engage with hints before seeing patches. Placement preparation compares PDF or pasted résumés (parsed client-side with \texttt{pdfjs-dist}) against target job descriptions and 7 career templates to produce deterministic skill-gap plans and mock interview feedback.
+
+\subsection{Adaptive Python pilot and mastery scoring}
+
+To maintain full auditability of recommendation logic, the current adaptive track intentionally scopes to four foundational Python topics arranged as a prerequisite directed acyclic graph: \emph{Expressions} (index 0, root), \emph{Decisions} (1, requires 0), \emph{Loops} (2, requires 0), and \emph{Lists} (3, requires 2). Each topic contains 7 fixed items (2 diagnostic, 3 cycling practice, and 2 final), totaling 28 items.
+
+Let $B_t \in \{0, 50, 100\}$ denote the diagnostic percentage on topic $t$, $n_t \in \{0,1,2,3\}$ the size of the latest practice window (capped at 3 attempts), and $c_t \in \{0,\ldots,n_t\}$ the correct count in that window. The mastery score $S_t$ is given by Eq.~(\ref{eq:score}):
+\begin{equation}\label{eq:score}
+  S_t = \operatorname{round}\!\left(B_t\!\left(1 - \frac{0.8\,n_t}{3}\right) + \frac{80\,c_t}{3}\right)
+\end{equation}
+Mastery requires both $n_t = 3$ and $S_t \ge 80$, ensuring that diagnostic scores alone never unlock prerequisites while allowing a learner starting at $B_t = 0$ to reach mastery after three consecutive correct practice responses. Final items never alter mastery or forecasting weights. Among unmastered prerequisite-eligible topics, Devly selects the minimum $S_t$, breaking ties deterministically by curriculum index $t$.
+
+\subsection{Online logistic mastery forecaster}
+
+Before each practice response $y_k \in \{0,1\}$ (strictly test-then-update; final items excluded), Devly computes a success probability $p_k$ using a per-learner online logistic model, Eq.~(\ref{eq:logit}):
+\begin{equation}\label{eq:logit}
+  p_k = \sigma(\mathbf{w}_k^\top \mathbf{x}_k) = \frac{1}{1 + \exp(-\mathbf{w}_k^\top \mathbf{x}_k)}
+\end{equation}
+where $\mathbf{x}_k \in \mathbb{R}^9$ contains an intercept, smoothed overall log-odds, smoothed topic log-odds, recent 5-item practice accuracy rescaled to $[-1,1]$, the previous result on the same item ($\{-1,0,1\}$), and four topic indicators. Initial weights place $0.5$ on each log-odds feature and $0$ elsewhere. After observing $y_k$, weights update via regularized stochastic gradient ascent with step size $\eta_k = 0.12 / \sqrt{1 + k/50}$ and L2 penalty $\lambda = 0.01$ on non-intercept terms. A smoothed baseline comparator predicts $(1 + h)/(2 + m)$ from prior diagnostic and practice hits $h$ and attempts $m$. Mode thresholds route $p_k < 0.50$ to \emph{Guided} (worked example), $0.50 \le p_k < 0.75$ to \emph{Standard} (brief review), and $p_k \ge 0.75$ to \emph{Challenge} (hidden options until requested); learners may override the mode at any time.
+
+\subsection{Verification and simulation protocol}
+
+We evaluate Devly across four reproducible, self-contained evidence layers (using zero human-subject records and zero overlap with external datasets):
+\begin{enumerate}
+  \item \textbf{Automated verification:} 20 TypeScript unit tests covering prerequisite gating, scoring, leakage-free forecasting, mentor categorization, auth boundaries, and placement plans, plus 6 PostgreSQL integration tests covering concurrency, learner isolation, archiving, idempotency, and CSV injection safety.
+  \item \textbf{30-seed sensitivity analysis:} 30 independent random seeds simulating 100 learners each (mean 1,697.5 second-run practice forecasts per seed) comparing Devly's live online logistic model directly against its smoothed running rate.
+  \item \textbf{Tie-breaking counterfactual audit:} 200 simulated learners (seeds 1000--1199; initial topic success probabilities drawn uniformly from $[0.30, 0.85]$, $+0.035$ learning increment per practice attempt capped at $0.94$) comparing five selection rules: \emph{curriculum} (live app), \emph{reverse index}, \emph{random tie-break}, \emph{round robin}, and \emph{random eligible}.
+  \item \textbf{1,000-learner simulation benchmark:} Fixed seed 137 partitioned by learner into 600 training (10,031 forecasts), 200 validation (3,403), and 200 test learners (3,361 forecasts; 569 mistakes; 0 runs hit the 100-step cap). Comparators include pooled logistic regressions (core, +error history, +prerequisite accuracy), Random Forest, XGBoost \citep{Chen2016}, Bayesian Knowledge Tracing (BKT; grid-selected $p_0=0.5, l=0.2, g=0.2, s=0.12$) \citep{Corbett1995}, and a 32-unit LSTM Deep KT model. Metrics follow proper scoring rules \citep{Gneiting2007} (Brier score), expected calibration error (ECE, 10 equal-width bins), mistake average precision (AP) \citep{Saito2015}, and 2,000 learner-clustered paired bootstrap intervals \citep{Bouwmeester2013}.
+\end{enumerate}
+
+\section{Results and discussion}
+
+\subsection{Automated engineering verification and security coverage}
+
+All 20 unit tests (\texttt{npm run test}), all 6 PostgreSQL integration tests (\texttt{npm run test:db}), TypeScript strict checking (\texttt{tsc --noEmit}), and production Next.js route checks pass with exit code~0. Key verified invariants include: diagnostic scores alone cannot unlock prerequisites; final responses cannot influence forecasts or training updates; concurrent stale writes are rejected with HTTP~409; unauthenticated or invalid Bearer tokens are rejected prior to database access; and Firestore rules block unauthenticated reads, cross-user roadmap scans, and client-side role escalation.
+
+\subsection{Controlled 1,000-learner simulation benchmark}
+
+Table~\ref{tab:sim} and Fig.~\ref{fig:sim} report second-run forecast performance on the held-out cohort of 200 simulated learners (3,361 practice answers, 569 mistakes, base success rate 83.1\%). Notably, Devly's live \emph{online logistic} model (Brier $0.15228$, ECE $0.0875$) performed slightly worse than the simple \emph{current-run rate} ($0.15154$, ECE $0.0851$) and substantially worse than a constant \emph{training prevalence} predictor ($0.14065$, ECE $0.0045$). Poor online calibration reflects the high early variance of unpooled per-learner updates with only 8 diagnostic observations.
+
+\begin{table*}
+\begin{threeparttable}
+\caption{Simulation benchmark on held-out second-run practice answers (200 simulated learners, $n = 3{,}361$ forecasts, 569 mistakes; seed 137).}\label{tab:sim}
+\begin{tabular}{lcccccc}
+\toprule
+\textbf{Method} & \textbf{\encab{Brier\\(lower better)}} & \textbf{\encab{ECE\\(10 bins)}} & \textbf{\encab{ROC\\AUC}} & \textbf{\encab{Mistake\\AP}} & \textbf{\encab{Caught\\mistakes}} & \textbf{\encab{False\\alerts}} \\
+\midrule
+\filagrupo{7}{Unpooled / simple comparators}
+Current-run rate        & 0.15154 & 0.0851 & 0.5521 & 0.1999 & 485 & 2,292 \\
+Online logistic (live)  & 0.15228 & 0.0875 & 0.5586 & 0.1983 & 460 & 2,051 \\
+Cumulative rate         & 0.16609 & 0.1521 & 0.5511 & 0.2006 & 559 & 2,723 \\
+Training prevalence     & 0.14065 & 0.0045 & 0.5000 & 0.1693 & 569 & 2,792 \\
+\filagrupo{7}{Cohort-fitted models (600 train / 200 val.)}
+Core logistic           & 0.13675 & 0.0070 & 0.6287 & 0.2463 & 404 & 1,489 \\
+Logistic + errors       & 0.13668 & 0.0066 & 0.6293 & 0.2470 & 350 & 1,200 \\
+Logistic + prereqs      & 0.13678 & 0.0087 & 0.6287 & 0.2453 & 346 & 1,205 \\
+Random forest           & 0.13703 & 0.0078 & 0.6229 & 0.2389 & 361 & 1,260 \\
+XGBoost                 & 0.13682 & 0.0085 & 0.6268 & 0.2426 & 363 & 1,302 \\
+Bayesian KT             & 0.13901 & 0.0195 & 0.6035 & 0.2291 & 256 & 930 \\
+Deep KT (LSTM)          & 0.13931 & 0.0080 & 0.5759 & 0.2133 & 496 & 2,203 \\
+\bottomrule
+\end{tabular}
+\notatabla{Thresholds maximize validation mistake F1 over $[0.01, 0.99]$. All cohort-fitted models achieve identical 0.50-threshold accuracy (0.8307) due to class imbalance. Source: \texttt{research/results/metrics.csv}.}
+\end{threeparttable}
+\end{table*}
+
+\begin{figure*}
+\centering
+\includegraphics[width=\textwidth]{images/fig2-simulation-benchmark.pdf}
+\caption{Simulation benchmark across 11 predictors on 3,361 held-out second-run practice answers: (a) Brier score (dashed line marks constant training prevalence) and (b) 10-bin expected calibration error (ECE). Pooled logistic models reduce both error and miscalibration substantially relative to unpooled online updates.}\label{fig:sim}
+\end{figure*}
+
+Pooled cohort training dramatically reduced calibration error (ECE dropped from $0.0875$ to $0.0066$--$0.0087$) and Brier score ($0.13668$ for \emph{logistic + errors}, $\Delta = -0.00398$ vs.\ training prevalence, 95\% paired bootstrap CI $[-0.00623, -0.00178]$). However, adding error history beyond core logistic features yielded a negligible, uncertain difference ($\Delta = -0.000072$, 95\% CI $[-0.000167, +0.000019]$), and adding prerequisite accuracy slightly degraded Brier score ($\Delta = +0.000103$, 95\% CI $[-0.000029, +0.000242]$). Moreover, optimizing mistake F1 without an explicit distraction cost flagged 1,550 of 3,361 attempts (350 true mistakes, 1,200 false alerts; 22.6\% precision), demonstrating why automated interventions should not be triggered solely by F1-tuned cutoffs.
+
+\subsection{Sensitivity analysis and tie-breaking counterfactual}
+
+Across 30 independent random seeds (100 learners per seed; Fig.~\ref{fig:sens}a), the live online logistic model achieved lower Brier error than the smoothed running rate in only \textbf{3 of 30 seeds} (mean Brier $0.15427 \pm 0.00500$ vs.\ $0.15241 \pm 0.00495$; mean $\Delta = +0.00186$, range $[-0.00027, +0.00464]$). This confirms the single-seed benchmark was not an outlier and establishes a concrete engineering recommendation: Devly should initialize or shrink per-learner weights toward a cohort-calibrated prior rather than relying on unpooled online updates in production.
+
+\begin{table}
+\begin{threeparttable}
+\caption{Tie-breaking counterfactual across five scheduling policies (200 simulated learners per policy; mirrored from \texttt{src/lib/learning.ts}).}\label{tab:sens}
+\begin{tabular}{lcccc}
+\toprule
+\textbf{Policy} & \textbf{\encab{Mean\\steps (SD)}} & \textbf{\encab{First tie\\D / L}} & \textbf{\encab{Diag.\\acc.}} & \textbf{\encab{Final\\acc.}} \\
+\midrule
+Curriculum (live) & 26.60 (7.19) & 93 / 0  & 0.575 & 0.799 \\
+Reverse index     & 26.65 (7.83) & 0 / 74  & 0.575 & 0.796 \\
+Random tie-break  & 26.80 (7.64) & 45 / 35 & 0.575 & 0.805 \\
+Round robin       & 26.80 (7.23) & 82 / 0  & 0.575 & 0.811 \\
+Random eligible   & 26.89 (7.10) & 57 / 25 & 0.575 & 0.795 \\
+\bottomrule
+\end{tabular}
+\notatabla{D / L counts the first encountered Decisions vs.\ Loops tie after Expressions unlocks both topics. Practice items per topic remained balanced (6.21--7.09). Source: \texttt{research/rmiq/policy\_audit.csv}.}
+\end{threeparttable}
+\end{table}
+
+\begin{figure*}
+\centering
+\includegraphics[width=\textwidth]{images/fig3-sensitivity-ties.pdf}
+\caption{(a) Distribution of paired Brier differences (online logistic minus smoothed running rate) across 30 simulation seeds; the online model won in only 3/30 seeds. (b) First-tie Decisions vs.\ Loops selection counts across five counterfactual scheduling policies (200 learners).}\label{fig:sens}
+\end{figure*}
+
+Directly answering concerns that auditing our own tie-breaking rule merely confirms its specification, Table~\ref{tab:sens} and Fig.~\ref{fig:sens}b isolate the rule's \emph{causal} consequence inside the simulator. While deterministic curriculum ordering produces a 93--0 Decisions-over-Loops first-tie skew and reversing the index flips it completely to 0--74, mean practice length shifts by only $0.06$ items ($26.60$ vs.\ $26.65$) and simulated final accuracy shifts by at most $0.016$ across all five policies ($0.795$--$0.811$). Thus, tie-breaking strongly controls \emph{topic exposure order}---relevant to learner fatigue or time-limited sessions---but exerts minimal leverage over mastery completion under the 3-in-a-row gate.
+
+\subsection{Limitations and prospective classroom study design}
+
+We highlight three primary limitations honestly:
+\begin{itemize}
+  \item \textbf{No human-subjects study:} No live students participated in this evaluation; simulated learning gains ($+0.035$ per attempt) and response probabilities cannot establish pedagogical effectiveness.
+  \item \textbf{Small pilot content bank:} While the broader Devly platform spans 22 pages, 7 AI flows, and 20 compiler languages, the formally audited adaptive Python bank comprises only 4 topics and 28 items without empirically calibrated item difficulty (IRT) or forgetting parameters.
+  \item \textbf{External API dependency:} Live Gemini flows and JDoodle compilation require network access and API quotas; offline demo mode covers only local adaptive practice and deterministic mentor templates.
+\end{itemize}
+
+To move from software verification to causal educational evidence, a prospective study requires institutional ethics approval, informed consent, a randomized or counterbalanced comparison of Devly's adaptive/mentor track against a fixed-order control with matched practice time, an expanded multi-week item bank with independent pre/post assessments (separate from the practice bank), and preregistered reporting of dropout and paired learning-gain uncertainty intervals.
+
+\section*{Conclusions}
+
+Devly demonstrates a clean, reproducible dual-backend architecture unifying Firebase real-time collaboration, schema-validated Cloud Firestore security, transactional PostgreSQL classroom analytics, Zod-constrained Gemini AI flows, and a 20-language sandboxed compiler. Our multi-layer simulation and verification audit shows that: (1) all 20 unit and 6 PostgreSQL integration tests pass; (2) unpooled online logistic forecasting fails to beat a smoothed running rate in 27 of 30 simulation seeds, motivating cohort-regularized priors; (3) pooled cohort models reduce ECE from 0.0875 to 0.0066--0.0087; and (4) deterministic curriculum tie-breaking creates a 93--0 Decisions-over-Loops first-tie skew without meaningfully altering practice length or final simulated accuracy. Future work will expand the adaptive content bank beyond 28 items, replace unpooled online weights with shrunk cohort priors, and execute the preregistered classroom trial.
+
+\seccionfinal{Acknowledgements}
+
+Replace with institutional acknowledgements prior to submission.
+
+\seccionfinal{CRediT authorship contribution statement}
+
+Replace with verified human author contributions prior to submission (e.g., Conceptualization, Software, Validation, Formal analysis, Writing --- original draft, Writing --- review and editing).
+
+\seccionfinal{Funding}
+
+No external funding is declared for this draft. Authors must update this statement prior to submission.
+
+\seccionfinal{Conflict of interest}
+
+The authors declare no known competing financial interests or personal relationships.
+
+\seccionfinal{Data availability}
+
+All Devly application code (MIT License), automated test suites, simulation scripts, policy counterfactual script (\texttt{research/rmiq/audit\_and\_figures.py}), and aggregate CSV outputs are included in the public repository. No raw student identifiers, API keys, or local credentials are distributed.
+
+\seccionfinal{Use of AI}
+
+Generative AI assistance was used during software engineering, security-rule drafting, LaTeX formatting, and manuscript editing. Human authors must review, verify every numerical claim and citation, and approve the final submitted manuscript in accordance with target-journal AI policies.
+
+%-------------------------------------------------------------- Nomenclature
+\nomenclature[AB]{$B_t$}{diagnostic baseline percentage for topic $t$, \%}
+\nomenclature[Ac]{$c_t$}{correct answers in the latest practice window for topic $t$}
+\nomenclature[An]{$n_t$}{number of attempts in the latest practice window ($\le 3$)}
+\nomenclature[Ap]{$p_k$}{predicted success probability prior to attempt $k$}
+\nomenclature[AS]{$S_t$}{mastery score for topic $t$ ($0$--$100$)}
+\nomenclature[Aw]{$\mathbf{w}_k$}{online logistic regression weight vector at step $k$}
+\nomenclature[Ax]{$\mathbf{x}_k$}{feature vector prior to practice attempt $k$}
+\nomenclature[Ay]{$y_k$}{observed binary correctness outcome ($\{0,1\}$)}
+\nomenclature[G]{$\eta_k$}{learning rate step size at update $k$}
+\nomenclature[Gl]{$\lambda$}{L2 regularization penalty ($0.01$)}
+\nomenclature[Gs]{$\sigma(\cdot)$}{logistic sigmoid function}
+\nomenclature[S]{$k$}{practice attempt index}
+\nomenclature[St]{$t$}{curriculum topic index ($\{0,1,2,3\}$)}
+\printnomenclature
+
+%-------------------------------------------------------------- References
+\printbibliography
+
+%-------------------------------------------------------------- Appendices
+\appendix
+
+\section{Reproducibility commands and repository artifacts}\label{app:A}
+
+Table~\ref{tab:repro} maps every quantitative claim in this manuscript to its exact executable command and repository artifact. The automated online update rule evaluated in the 30-seed sensitivity analysis follows Eq.~(\ref{eq:A1}):
+\begin{equation}\label{eq:A1}
+  w_{k+1,i} = w_{k,i} + \frac{0.12}{\sqrt{1 + k/50}}
+  \left[(y_k - p_k)x_{k,i} - \lambda\,\mathbf{1}_{i \ne 0}\,w_{k,i}\right]
+\end{equation}
+where $\lambda = 0.01$ and the intercept ($i = 0$) is unregularized.
+
+\begin{table}[h]
+\begin{threeparttable}
+\caption{Verification commands and evidence files for manuscript reproducibility.}\label{tab:repro}
+\begin{tabular}{ll}
+\toprule
+\textbf{Command / Script} & \textbf{Primary Artifact} \\
+\midrule
+\texttt{npm run test} & \texttt{capstone/evidence/test.txt} (20/20 pass) \\
+\texttt{npm run test:db} & \texttt{capstone/evidence/test-db.txt} (6/6 pass) \\
+\texttt{npm run typecheck} & \texttt{capstone/evidence/typecheck.txt} (0 errors) \\
+\texttt{npm run evaluate} & \texttt{capstone/evidence/evaluate.txt} \\
+\texttt{sensitivity.ts} & \texttt{capstone/evidence/sensitivity.csv} (30 seeds) \\
+\texttt{npm run research} & \texttt{research/results/metrics.csv} \\
+\texttt{audit\_and\_figures.py} & \texttt{research/rmiq/policy\_audit.csv}, PDFs \\
+\bottomrule
+\end{tabular}
+\notatabla{Executed on Node.js~24 and Python~3.14; all random seeds fixed and logged in \texttt{protocol.json} files.}
+\end{threeparttable}
+\end{table}
+
+\end{document}

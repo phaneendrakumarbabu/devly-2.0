@@ -1,0 +1,23 @@
+{
+  "seed": 137,
+  "synthetic": true,
+  "events_sha256": "0e1afb36a1fb4c58904ce928f3ff25b5cb759ce4287ca0e8dbd620964a08f20a",
+  "bkt_parameters": [
+    0.2,
+    0.2,
+    0.5,
+    0.12
+  ],
+  "learners": [
+    600,
+    200,
+    200
+  ],
+  "forecasts": [
+    10031,
+    3403,
+    3361
+  ],
+  "test_mistakes": 569,
+  "capped_runs": 0
+}

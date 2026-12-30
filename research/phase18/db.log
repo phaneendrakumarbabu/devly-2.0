@@ -1,0 +1,18 @@
+
+> code-crafters@0.1.0 test:db
+> tsx --test tests/history.integration.ts tests/classroom.integration.ts
+
+✔ only server configuration grants live admin access (14.8604ms)
+✔ classroom enrollment, scopes, progress, transfer and CSV safety (623.751ms)
+✔ PostgreSQL stores ordered results, isolates learners and archives runs (689.6322ms)
+✔ account history rejects missing and invalid credentials before database access (12.3441ms)
+✔ mentor history is idempotent and scoped to the current learner (40.0499ms)
+✔ placement plans resume per learner and reject extra content (36.4735ms)
+ℹ tests 6
+ℹ suites 0
+ℹ pass 6
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 2592.5526

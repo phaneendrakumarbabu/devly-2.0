@@ -1,0 +1,8 @@
+For x = 3, evaluate this Python expression: x * 2. Now change x to 5 and evaluate again. -> llama3.2:latest · Devly checked RESULT=10
+For x = 5, evaluate x * 2.
+5 * 2 = 10
+What happens if you increase x by one?
+If x = 4, what is x + 2 now? -> llama3.2:latest · Devly checked RESULT=6
+For x = 4, evaluate x + 2.
+4 + 2 = 6
+What happens if you increase x by one?

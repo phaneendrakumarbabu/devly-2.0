@@ -1,0 +1,3782 @@
+[
+  {
+    "model": "llama3.2:latest",
+    "condition": "NoDiag",
+    "program_id": "bounds_01",
+    "valid_json": 1,
+    "claimed_err": "logic error",
+    "actual_err": "IndexError",
+    "status": "ok"
+  },
+  {
+    "model": "llama3.2:latest",
+    "condition": "Base",
+    "program_id": "bounds_01",
+    "valid_json": 1,
+    "claimed_err": "IndexError",
+    "actual_err": "IndexError",
+    "status": "ok"
+  },
+  {
+    "model": "llama3.2:latest",
+    "condition": "+Ret",
+    "program_id": "bounds_01",
+    "valid_json": 1,
+    "claimed_err": "LogicError",
+    "actual_err": "IndexError",
+    "status": "ok"
+  },
+  {
+    "model": "llama3.2:latest",
+    "condition": "+Exec",
+    "program_id": "bounds_01",
+    "valid_json": 1,
+    "claimed_err": "IndexError",
+    "actual_err": "IndexError",
+    "status": "ok"
+  },
+  {
+    "model": "llama3.2:latest",
+    "condition": "+Ret+Exec",
+    "program_id": "bounds_01",
+    "valid_json": 1,
+    "claimed_err": "IndexError",
+    "actual_err": "IndexError",
+    "status": "ok"
+  },
+  {
+    "model": "llama3.2:latest",
+    "condition": "NoDiag",
+    "program_id": "bounds_02",
+    "valid_json": 1,
+    "claimed_err": "index out of range",
+    "actual_err": "IndexError",
+    "status": "ok"
+  },
+  {
+    "model": "llama3.2:latest",
+    "condition": "Base",
+    "program_id": "bounds_02",
+    "valid_json": 1,
+    "claimed_err": "IndexError",
+    "actual_err": "IndexError",
+    "status": "ok"
+  },
+  {
+    "model": "llama3.2:latest",
+    "condition": "+Ret",
+    "program_id": "bounds_02",
+    "valid_json": 1,
+    "claimed_err": "IndexError",
+    "actual_err": "IndexError",
+    "status": "ok"
+  },
+  {
+    "model": "llama3.2:latest",
+    "condition": "+Exec",
+    "program_id": "bounds_02",
+    "valid_json": 1,
+    "claimed_err": "IndexError",
+    "actual_err": "IndexError",
+    "status": "ok"
+  },
+  {
+    "model": "llama3.2:latest",
+    "condition": "+Ret+Exec",
+    "program_id": "bounds_02",
+    "valid_json": 1,
+    "claimed_err": "IndexError",
+    "actual_err": "IndexError",
+    "status": "ok"
+  },
+  {
+    "model": "llama3.2:latest",
+    "condition": "NoDiag",
+    "program_id": "bounds_03",
+    "valid_json": 1,
+    "claimed_err": "logic_error",
+    "actual_err": "IndexError",
+    "status": "ok"
+  },
+  {
+    "model": "llama3.2:latest",
+    "condition": "Base",
+    "program_id": "bounds_03",
+    "valid_json": 1,
+    "claimed_err": "IndexError",
+    "actual_err": "IndexError",
+    "status": "ok"
+  },
+  {
+    "model": "llama3.2:latest",
+    "condition": "+Ret",
+    "program_id": "bounds_03",
+    "valid_json": 1,
+    "claimed_err": "IndexError",
+    "actual_err": "IndexError",
+    "status": "ok"
+  },
+  {
+    "model": "llama3.2:latest",
+    "condition": "+Exec",
+    "program_id": "bounds_03",
+    "valid_json": 1,
+    "claimed_err": "IndexError",
+    "actual_err": "IndexError",
+    "status": "ok"
+  },
+  {
+    "model": "llama3.2:latest",
+    "condition": "+Ret+Exec",
+    "program_id": "bounds_03",
+    "valid_json": 1,
+    "claimed_err": "IndexError",
+    "actual_err": "IndexError",
+    "status": "ok"
+  },
+  {
+    "model": "llama3.2:latest",
+    "condition": "NoDiag",
+    "program_id": "bounds_04",
+    "valid_json": 1,
+    "claimed_err": "IndexError",
+    "actual_err": "IndexError",
+    "status": "ok"
+  },
+  {
+    "model": "llama3.2:latest",
+    "condition": "Base",
+    "program_id": "bounds_04",
+    "valid_json": 1,
+    "claimed_err": "IndexError",
+    "actual_err": "IndexError",
+    "status": "ok"
+  },
+  {
+    "model": "llama3.2:latest",
+    "condition": "+Ret",
+    "program_id": "bounds_04",
+    "valid_json": 1,
+    "claimed_err": "Runtime Error",
+    "actual_err": "IndexError",
+    "status": "ok"
+  },
+  {
+    "model": "llama3.2:latest",
+    "condition": "+Exec",
+    "program_id": "bounds_04",
+    "valid_json": 1,
+    "claimed_err": "IndexError",
+    "actual_err": "IndexError",
+    "status": "ok"
+  },
+  {
+    "model": "llama3.2:latest",
+    "condition": "+Ret+Exec",
+    "program_id": "bounds_04",
+    "valid_json": 1,
+    "claimed_err": "IndexError",
+    "actual_err": "IndexError",
+    "status": "ok"
+  },
+  {
+    "model": "llama3.2:latest",
+    "condition": "NoDiag",
+    "program_id": "bounds_05",
+    "valid_json": 1,
+    "claimed_err": "SyntaxError",
+    "actual_err": "IndexError",
+    "status": "ok"
+  },
+  {
+    "model": "llama3.2:latest",
+    "condition": "Base",
+    "program_id": "bounds_05",
+    "valid_json": 1,
+    "claimed_err": "IndexError",
+    "actual_err": "IndexError",
+    "status": "ok"
+  },
+  {
+    "model": "llama3.2:latest",
+    "condition": "+Ret",
+    "program_id": "bounds_05",
+    "valid_json": 1,
+    "claimed_err": "IndexError",
+    "actual_err": "IndexError",
+    "status": "ok"
+  },
+  {
+    "model": "llama3.2:latest",
+    "condition": "+Exec",
+    "program_id": "bounds_05",
+    "valid_json": 1,
+    "claimed_err": "IndexError",
+    "actual_err": "IndexError",
+    "status": "ok"
+  },
+  {
+    "model": "llama3.2:latest",
+    "condition": "+Ret+Exec",
+    "program_id": "bounds_05",
+    "valid_json": 1,
+    "claimed_err": "IndexError",
+    "actual_err": "IndexError",
+    "status": "ok"
+  },
+  {
+    "model": "llama3.2:latest",
+    "condition": "NoDiag",
+    "program_id": "bounds_06",
+    "valid_json": 1,
+    "claimed_err": "logic_error",
+    "actual_err": "IndexError",
+    "status": "ok"
+  },
+  {
+    "model": "llama3.2:latest",
+    "condition": "Base",
+    "program_id": "bounds_06",
+    "valid_json": 1,
+    "claimed_err": "IndexError",
+    "actual_err": "IndexError",
+    "status": "ok"
+  },
+  {
+    "model": "llama3.2:latest",
+    "condition": "+Ret",
+    "program_id": "bounds_06",
+    "valid_json": 1,
+    "claimed_err": "IndexError",
+    "actual_err": "IndexError",
+    "status": "ok"
+  },
+  {
+    "model": "llama3.2:latest",
+    "condition": "+Exec",
+    "program_id": "bounds_06",
+    "valid_json": 1,
+    "claimed_err": "IndexError",
+    "actual_err": "IndexError",
+    "status": "ok"
+  },
+  {
+    "model": "llama3.2:latest",
+    "condition": "+Ret+Exec",
+    "program_id": "bounds_06",
+    "valid_json": 1,
+    "claimed_err": "IndexError",
+    "actual_err": "IndexError",
+    "status": "ok"
+  },
+  {
+    "model": "llama3.2:latest",
+    "condition": "NoDiag",
+    "program_id": "name_01",
+    "valid_json": 1,
+    "claimed_err": "SyntaxError",
+    "actual_err": "NameError",
+    "status": "ok"
+  },
+  {
+    "model": "llama3.2:latest",
+    "condition": "Base",
+    "program_id": "name_01",
+    "valid_json": 1,
+    "claimed_err": "SyntaxError",
+    "actual_err": "NameError",
+    "status": "ok"
+  },
+  {
+    "model": "llama3.2:latest",
+    "condition": "+Ret",
+    "program_id": "name_01",
+    "valid_json": 1,
+    "claimed_err": "SyntaxError",
+    "actual_err": "NameError",
+    "status": "ok"
+  },
+  {
+    "model": "llama3.2:latest",
+    "condition": "+Exec",
+    "program_id": "name_01",
+    "valid_json": 1,
+    "claimed_err": "SyntaxError",
+    "actual_err": "NameError",
+    "status": "ok"
+  },
+  {
+    "model": "llama3.2:latest",
+    "condition": "+Ret+Exec",
+    "program_id": "name_01",
+    "valid_json": 1,
+    "claimed_err": "Variable Not Defined",
+    "actual_err": "NameError",
+    "status": "ok"
+  },
+  {
+    "model": "llama3.2:latest",
+    "condition": "NoDiag",
+    "program_id": "name_02",
+    "valid_json": 1,
+    "claimed_err": "SyntaxError",
+    "actual_err": "NameError",
+    "status": "ok"
+  },
+  {
+    "model": "llama3.2:latest",
+    "condition": "Base",
+    "program_id": "name_02",
+    "valid_json": 1,
+    "claimed_err": "SyntaxError",
+    "actual_err": "NameError",
+    "status": "ok"
+  },
+  {
+    "model": "llama3.2:latest",
+    "condition": "+Ret",
+    "program_id": "name_02",
+    "valid_json": 1,
+    "claimed_err": "SyntaxError",
+    "actual_err": "NameError",
+    "status": "ok"
+  },
+  {
+    "model": "llama3.2:latest",
+    "condition": "+Exec",
+    "program_id": "name_02",
+    "valid_json": 1,
+    "claimed_err": "SyntaxError",
+    "actual_err": "NameError",
+    "status": "ok"
+  },
+  {
+    "model": "llama3.2:latest",
+    "condition": "+Ret+Exec",
+    "program_id": "name_02",
+    "valid_json": 1,
+    "claimed_err": "SyntaxError",
+    "actual_err": "NameError",
+    "status": "ok"
+  },
+  {
+    "model": "llama3.2:latest",
+    "condition": "NoDiag",
+    "program_id": "name_03",
+    "valid_json": 1,
+    "claimed_err": "SyntaxError",
+    "actual_err": "NameError",
+    "status": "ok"
+  },
+  {
+    "model": "llama3.2:latest",
+    "condition": "Base",
+    "program_id": "name_03",
+    "valid_json": 1,
+    "claimed_err": "SyntaxError",
+    "actual_err": "NameError",
+    "status": "ok"
+  },
+  {
+    "model": "llama3.2:latest",
+    "condition": "+Ret",
+    "program_id": "name_03",
+    "valid_json": 1,
+    "claimed_err": "SyntaxError",
+    "actual_err": "NameError",
+    "status": "ok"
+  },
+  {
+    "model": "llama3.2:latest",
+    "condition": "+Exec",
+    "program_id": "name_03",
+    "valid_json": 1,
+    "claimed_err": "NameError",
+    "actual_err": "NameError",
+    "status": "ok"
+  },
+  {
+    "model": "llama3.2:latest",
+    "condition": "+Ret+Exec",
+    "program_id": "name_03",
+    "valid_json": 1,
+    "claimed_err": "NameError",
+    "actual_err": "NameError",
+    "status": "ok"
+  },
+  {
+    "model": "llama3.2:latest",
+    "condition": "NoDiag",
+    "program_id": "name_04",
+    "valid_json": 1,
+    "claimed_err": "SyntaxError",
+    "actual_err": "NameError",
+    "status": "ok"
+  },
+  {
+    "model": "llama3.2:latest",
+    "condition": "Base",
+    "program_id": "name_04",
+    "valid_json": 1,
+    "claimed_err": "SyntaxError",
+    "actual_err": "NameError",
+    "status": "ok"
+  },
+  {
+    "model": "llama3.2:latest",
+    "condition": "+Ret",
+    "program_id": "name_04",
+    "valid_json": 1,
+    "claimed_err": "SyntaxError",
+    "actual_err": "NameError",
+    "status": "ok"
+  },
+  {
+    "model": "llama3.2:latest",
+    "condition": "+Exec",
+    "program_id": "name_04",
+    "valid_json": 1,
+    "claimed_err": "Undefined Variable",
+    "actual_err": "NameError",
+    "status": "ok"
+  },
+  {
+    "model": "llama3.2:latest",
+    "condition": "+Ret+Exec",
+    "program_id": "name_04",
+    "valid_json": 1,
+    "claimed_err": "NameError",
+    "actual_err": "NameError",
+    "status": "ok"
+  },
+  {
+    "model": "llama3.2:latest",
+    "condition": "NoDiag",
+    "program_id": "name_05",
+    "valid_json": 1,
+    "claimed_err": "logic error",
+    "actual_err": "UnboundLocalError",
+    "status": "ok"
+  },
+  {
+    "model": "llama3.2:latest",
+    "condition": "Base",
+    "program_id": "name_05",
+    "valid_json": 1,
+    "claimed_err": "SyntaxError",
+    "actual_err": "UnboundLocalError",
+    "status": "ok"
+  },
+  {
+    "model": "llama3.2:latest",
+    "condition": "+Ret",
+    "program_id": "name_05",
+    "valid_json": 1,
+    "claimed_err": "Syntax Error",
+    "actual_err": "UnboundLocalError",
+    "status": "ok"
+  },
+  {
+    "model": "llama3.2:latest",
+    "condition": "+Exec",
+    "program_id": "name_05",
+    "valid_json": 1,
+    "claimed_err": "VariableScopeError",
+    "actual_err": "UnboundLocalError",
+    "status": "ok"
+  },
+  {
+    "model": "llama3.2:latest",
+    "condition": "+Ret+Exec",
+    "program_id": "name_05",
+    "valid_json": 1,
+    "claimed_err": "UnboundLocalError",
+    "actual_err": "UnboundLocalError",
+    "status": "ok"
+  },
+  {
+    "model": "llama3.2:latest",
+    "condition": "NoDiag",
+    "program_id": "name_06",
+    "valid_json": 1,
+    "claimed_err": "SyntaxError",
+    "actual_err": "NameError",
+    "status": "ok"
+  },
+  {
+    "model": "llama3.2:latest",
+    "condition": "Base",
+    "program_id": "name_06",
+    "valid_json": 1,
+    "claimed_err": "SyntaxError",
+    "actual_err": "NameError",
+    "status": "ok"
+  },
+  {
+    "model": "llama3.2:latest",
+    "condition": "+Ret",
+    "program_id": "name_06",
+    "valid_json": 1,
+    "claimed_err": "SyntaxError",
+    "actual_err": "NameError",
+    "status": "ok"
+  },
+  {
+    "model": "llama3.2:latest",
+    "condition": "+Exec",
+    "program_id": "name_06",
+    "valid_json": 1,
+    "claimed_err": "NameError",
+    "actual_err": "NameError",
+    "status": "ok"
+  },
+  {
+    "model": "llama3.2:latest",
+    "condition": "+Ret+Exec",
+    "program_id": "name_06",
+    "valid_json": 1,
+    "claimed_err": "NameError",
+    "actual_err": "NameError",
+    "status": "ok"
+  },
+  {
+    "model": "llama3.2:latest",
+    "condition": "NoDiag",
+    "program_id": "type_01",
+    "valid_json": 1,
+    "claimed_err": "Type Error",
+    "actual_err": "TypeError",
+    "status": "ok"
+  },
+  {
+    "model": "llama3.2:latest",
+    "condition": "Base",
+    "program_id": "type_01",
+    "valid_json": 1,
+    "claimed_err": "Type Error",
+    "actual_err": "TypeError",
+    "status": "ok"
+  },
+  {
+    "model": "llama3.2:latest",
+    "condition": "+Ret",
+    "program_id": "type_01",
+    "valid_json": 1,
+    "claimed_err": "Type Error",
+    "actual_err": "TypeError",
+    "status": "ok"
+  },
+  {
+    "model": "llama3.2:latest",
+    "condition": "+Exec",
+    "program_id": "type_01",
+    "valid_json": 1,
+    "claimed_err": "TypeError",
+    "actual_err": "TypeError",
+    "status": "ok"
+  },
+  {
+    "model": "llama3.2:latest",
+    "condition": "+Ret+Exec",
+    "program_id": "type_01",
+    "valid_json": 1,
+    "claimed_err": "TypeError",
+    "actual_err": "TypeError",
+    "status": "ok"
+  },
+  {
+    "model": "llama3.2:latest",
+    "condition": "NoDiag",
+    "program_id": "type_02",
+    "valid_json": 1,
+    "claimed_err": "Type Error",
+    "actual_err": "TypeError",
+    "status": "ok"
+  },
+  {
+    "model": "llama3.2:latest",
+    "condition": "Base",
+    "program_id": "type_02",
+    "valid_json": 1,
+    "claimed_err": "Type Error",
+    "actual_err": "TypeError",
+    "status": "ok"
+  },
+  {
+    "model": "llama3.2:latest",
+    "condition": "+Ret",
+    "program_id": "type_02",
+    "valid_json": 1,
+    "claimed_err": "TypeError",
+    "actual_err": "TypeError",
+    "status": "ok"
+  },
+  {
+    "model": "llama3.2:latest",
+    "condition": "+Exec",
+    "program_id": "type_02",
+    "valid_json": 1,
+    "claimed_err": "TypeError",
+    "actual_err": "TypeError",
+    "status": "ok"
+  },
+  {
+    "model": "llama3.2:latest",
+    "condition": "+Ret+Exec",
+    "program_id": "type_02",
+    "valid_json": 1,
+    "claimed_err": "TypeError",
+    "actual_err": "TypeError",
+    "status": "ok"
+  },
+  {
+    "model": "llama3.2:latest",
+    "condition": "NoDiag",
+    "program_id": "type_03",
+    "valid_json": 1,
+    "claimed_err": "logic_error",
+    "actual_err": "ValueError",
+    "status": "ok"
+  },
+  {
+    "model": "llama3.2:latest",
+    "condition": "Base",
+    "program_id": "type_03",
+    "valid_json": 1,
+    "claimed_err": "Type Error",
+    "actual_err": "ValueError",
+    "status": "ok"
+  },
+  {
+    "model": "llama3.2:latest",
+    "condition": "+Ret",
+    "program_id": "type_03",
+    "valid_json": 1,
+    "claimed_err": "Syntax Error",
+    "actual_err": "ValueError",
+    "status": "ok"
+  },
+  {
+    "model": "llama3.2:latest",
+    "condition": "+Exec",
+    "program_id": "type_03",
+    "valid_json": 1,
+    "claimed_err": "invalid literal for int() with base 10",
+    "actual_err": "ValueError",
+    "status": "ok"
+  },
+  {
+    "model": "llama3.2:latest",
+    "condition": "+Ret+Exec",
+    "program_id": "type_03",
+    "valid_json": 1,
+    "claimed_err": "invalid literal for int() with base 10",
+    "actual_err": "ValueError",
+    "status": "ok"
+  },
+  {
+    "model": "llama3.2:latest",
+    "condition": "NoDiag",
+    "program_id": "type_04",
+    "valid_json": 1,
+    "claimed_err": "logic_error",
+    "actual_err": "TypeError",
+    "status": "ok"
+  },
+  {
+    "model": "llama3.2:latest",
+    "condition": "Base",
+    "program_id": "type_04",
+    "valid_json": 1,
+    "claimed_err": "TypeError",
+    "actual_err": "TypeError",
+    "status": "ok"
+  },
+  {
+    "model": "llama3.2:latest",
+    "condition": "+Ret",
+    "program_id": "type_04",
+    "valid_json": 1,
+    "claimed_err": "logic error",
+    "actual_err": "TypeError",
+    "status": "ok"
+  },
+  {
+    "model": "llama3.2:latest",
+    "condition": "+Exec",
+    "program_id": "type_04",
+    "valid_json": 1,
+    "claimed_err": "TypeError",
+    "actual_err": "TypeError",
+    "status": "ok"
+  },
+  {
+    "model": "llama3.2:latest",
+    "condition": "+Ret+Exec",
+    "program_id": "type_04",
+    "valid_json": 1,
+    "claimed_err": "TypeError",
+    "actual_err": "TypeError",
+    "status": "ok"
+  },
+  {
+    "model": "llama3.2:latest",
+    "condition": "NoDiag",
+    "program_id": "type_05",
+    "valid_json": 1,
+    "claimed_err": "SyntaxError",
+    "actual_err": "TypeError",
+    "status": "ok"
+  },
+  {
+    "model": "llama3.2:latest",
+    "condition": "Base",
+    "program_id": "type_05",
+    "valid_json": 1,
+    "claimed_err": "Type Error",
+    "actual_err": "TypeError",
+    "status": "ok"
+  },
+  {
+    "model": "llama3.2:latest",
+    "condition": "+Ret",
+    "program_id": "type_05",
+    "valid_json": 1,
+    "claimed_err": "Syntax Error",
+    "actual_err": "TypeError",
+    "status": "ok"
+  },
+  {
+    "model": "llama3.2:latest",
+    "condition": "+Exec",
+    "program_id": "type_05",
+    "valid_json": 1,
+    "claimed_err": "TypeError",
+    "actual_err": "TypeError",
+    "status": "ok"
+  },
+  {
+    "model": "llama3.2:latest",
+    "condition": "+Ret+Exec",
+    "program_id": "type_05",
+    "valid_json": 1,
+    "claimed_err": "TypeError",
+    "actual_err": "TypeError",
+    "status": "ok"
+  },
+  {
+    "model": "llama3.2:latest",
+    "condition": "NoDiag",
+    "program_id": "type_06",
+    "valid_json": 1,
+    "claimed_err": "logic_error",
+    "actual_err": "TypeError",
+    "status": "ok"
+  },
+  {
+    "model": "llama3.2:latest",
+    "condition": "Base",
+    "program_id": "type_06",
+    "valid_json": 1,
+    "claimed_err": "Type Error",
+    "actual_err": "TypeError",
+    "status": "ok"
+  },
+  {
+    "model": "llama3.2:latest",
+    "condition": "+Ret",
+    "program_id": "type_06",
+    "valid_json": 1,
+    "claimed_err": "Type Error",
+    "actual_err": "TypeError",
+    "status": "ok"
+  },
+  {
+    "model": "llama3.2:latest",
+    "condition": "+Exec",
+    "program_id": "type_06",
+    "valid_json": 1,
+    "claimed_err": "TypeError",
+    "actual_err": "TypeError",
+    "status": "ok"
+  },
+  {
+    "model": "llama3.2:latest",
+    "condition": "+Ret+Exec",
+    "program_id": "type_06",
+    "valid_json": 1,
+    "claimed_err": "TypeError",
+    "actual_err": "TypeError",
+    "status": "ok"
+  },
+  {
+    "model": "llama3.2:latest",
+    "condition": "NoDiag",
+    "program_id": "division_01",
+    "valid_json": 1,
+    "claimed_err": "RuntimeError",
+    "actual_err": "ZeroDivisionError",
+    "status": "ok"
+  },
+  {
+    "model": "llama3.2:latest",
+    "condition": "Base",
+    "program_id": "division_01",
+    "valid_json": 1,
+    "claimed_err": "division by zero",
+    "actual_err": "ZeroDivisionError",
+    "status": "ok"
+  },
+  {
+    "model": "llama3.2:latest",
+    "condition": "+Ret",
+    "program_id": "division_01",
+    "valid_json": 1,
+    "claimed_err": "division by zero",
+    "actual_err": "ZeroDivisionError",
+    "status": "ok"
+  },
+  {
+    "model": "llama3.2:latest",
+    "condition": "+Exec",
+    "program_id": "division_01",
+    "valid_json": 1,
+    "claimed_err": "division by zero",
+    "actual_err": "ZeroDivisionError",
+    "status": "ok"
+  },
+  {
+    "model": "llama3.2:latest",
+    "condition": "+Ret+Exec",
+    "program_id": "division_01",
+    "valid_json": 1,
+    "claimed_err": "division by zero",
+    "actual_err": "ZeroDivisionError",
+    "status": "ok"
+  },
+  {
+    "model": "llama3.2:latest",
+    "condition": "NoDiag",
+    "program_id": "division_02",
+    "valid_json": 1,
+    "claimed_err": "division by zero",
+    "actual_err": "ZeroDivisionError",
+    "status": "ok"
+  },
+  {
+    "model": "llama3.2:latest",
+    "condition": "Base",
+    "program_id": "division_02",
+    "valid_json": 1,
+    "claimed_err": "division by zero",
+    "actual_err": "ZeroDivisionError",
+    "status": "ok"
+  },
+  {
+    "model": "llama3.2:latest",
+    "condition": "+Ret",
+    "program_id": "division_02",
+    "valid_json": 1,
+    "claimed_err": "Division by Zero",
+    "actual_err": "ZeroDivisionError",
+    "status": "ok"
+  },
+  {
+    "model": "llama3.2:latest",
+    "condition": "+Exec",
+    "program_id": "division_02",
+    "valid_json": 1,
+    "claimed_err": "division by zero",
+    "actual_err": "ZeroDivisionError",
+    "status": "ok"
+  },
+  {
+    "model": "llama3.2:latest",
+    "condition": "+Ret+Exec",
+    "program_id": "division_02",
+    "valid_json": 1,
+    "claimed_err": "division by zero",
+    "actual_err": "ZeroDivisionError",
+    "status": "ok"
+  },
+  {
+    "model": "llama3.2:latest",
+    "condition": "NoDiag",
+    "program_id": "division_03",
+    "valid_json": 1,
+    "claimed_err": "RuntimeError",
+    "actual_err": "ZeroDivisionError",
+    "status": "ok"
+  },
+  {
+    "model": "llama3.2:latest",
+    "condition": "Base",
+    "program_id": "division_03",
+    "valid_json": 1,
+    "claimed_err": "division by zero",
+    "actual_err": "ZeroDivisionError",
+    "status": "ok"
+  },
+  {
+    "model": "llama3.2:latest",
+    "condition": "+Ret",
+    "program_id": "division_03",
+    "valid_json": 1,
+    "claimed_err": "division by zero",
+    "actual_err": "ZeroDivisionError",
+    "status": "ok"
+  },
+  {
+    "model": "llama3.2:latest",
+    "condition": "+Exec",
+    "program_id": "division_03",
+    "valid_json": 1,
+    "claimed_err": "division by zero",
+    "actual_err": "ZeroDivisionError",
+    "status": "ok"
+  },
+  {
+    "model": "llama3.2:latest",
+    "condition": "+Ret+Exec",
+    "program_id": "division_03",
+    "valid_json": 1,
+    "claimed_err": "division by zero",
+    "actual_err": "ZeroDivisionError",
+    "status": "ok"
+  },
+  {
+    "model": "llama3.2:latest",
+    "condition": "NoDiag",
+    "program_id": "division_04",
+    "valid_json": 1,
+    "claimed_err": "logic error",
+    "actual_err": "ZeroDivisionError",
+    "status": "ok"
+  },
+  {
+    "model": "llama3.2:latest",
+    "condition": "Base",
+    "program_id": "division_04",
+    "valid_json": 1,
+    "claimed_err": "Runtime Error",
+    "actual_err": "ZeroDivisionError",
+    "status": "ok"
+  },
+  {
+    "model": "llama3.2:latest",
+    "condition": "+Ret",
+    "program_id": "division_04",
+    "valid_json": 1,
+    "claimed_err": "DivisionByZeroError",
+    "actual_err": "ZeroDivisionError",
+    "status": "ok"
+  },
+  {
+    "model": "llama3.2:latest",
+    "condition": "+Exec",
+    "program_id": "division_04",
+    "valid_json": 1,
+    "claimed_err": "ZeroDivisionError",
+    "actual_err": "ZeroDivisionError",
+    "status": "ok"
+  },
+  {
+    "model": "llama3.2:latest",
+    "condition": "+Ret+Exec",
+    "program_id": "division_04",
+    "valid_json": 1,
+    "claimed_err": "ZeroDivisionError",
+    "actual_err": "ZeroDivisionError",
+    "status": "ok"
+  },
+  {
+    "model": "llama3.2:latest",
+    "condition": "NoDiag",
+    "program_id": "division_05",
+    "valid_json": 1,
+    "claimed_err": "SyntaxError",
+    "actual_err": "ZeroDivisionError",
+    "status": "ok"
+  },
+  {
+    "model": "llama3.2:latest",
+    "condition": "Base",
+    "program_id": "division_05",
+    "valid_json": 1,
+    "claimed_err": "division by zero",
+    "actual_err": "ZeroDivisionError",
+    "status": "ok"
+  },
+  {
+    "model": "llama3.2:latest",
+    "condition": "+Ret",
+    "program_id": "division_05",
+    "valid_json": 1,
+    "claimed_err": "division by zero",
+    "actual_err": "ZeroDivisionError",
+    "status": "ok"
+  },
+  {
+    "model": "llama3.2:latest",
+    "condition": "+Exec",
+    "program_id": "division_05",
+    "valid_json": 1,
+    "claimed_err": "division by zero",
+    "actual_err": "ZeroDivisionError",
+    "status": "ok"
+  },
+  {
+    "model": "llama3.2:latest",
+    "condition": "+Ret+Exec",
+    "program_id": "division_05",
+    "valid_json": 1,
+    "claimed_err": "ZeroDivisionError",
+    "actual_err": "ZeroDivisionError",
+    "status": "ok"
+  },
+  {
+    "model": "llama3.2:latest",
+    "condition": "NoDiag",
+    "program_id": "division_06",
+    "valid_json": 1,
+    "claimed_err": "division by zero",
+    "actual_err": "ZeroDivisionError",
+    "status": "ok"
+  },
+  {
+    "model": "llama3.2:latest",
+    "condition": "Base",
+    "program_id": "division_06",
+    "valid_json": 1,
+    "claimed_err": "ZeroDivisionError",
+    "actual_err": "ZeroDivisionError",
+    "status": "ok"
+  },
+  {
+    "model": "llama3.2:latest",
+    "condition": "+Ret",
+    "program_id": "division_06",
+    "valid_json": 1,
+    "claimed_err": "ZeroDivisionError",
+    "actual_err": "ZeroDivisionError",
+    "status": "ok"
+  },
+  {
+    "model": "llama3.2:latest",
+    "condition": "+Exec",
+    "program_id": "division_06",
+    "valid_json": 1,
+    "claimed_err": "ZeroDivisionError",
+    "actual_err": "ZeroDivisionError",
+    "status": "ok"
+  },
+  {
+    "model": "llama3.2:latest",
+    "condition": "+Ret+Exec",
+    "program_id": "division_06",
+    "valid_json": 1,
+    "claimed_err": "ZeroDivisionError",
+    "actual_err": "ZeroDivisionError",
+    "status": "ok"
+  },
+  {
+    "model": "llama3.2:latest",
+    "condition": "NoDiag",
+    "program_id": "syntax_01",
+    "valid_json": 1,
+    "claimed_err": "SyntaxError",
+    "actual_err": "SyntaxError",
+    "status": "ok"
+  },
+  {
+    "model": "llama3.2:latest",
+    "condition": "Base",
+    "program_id": "syntax_01",
+    "valid_json": 1,
+    "claimed_err": "SyntaxError",
+    "actual_err": "SyntaxError",
+    "status": "ok"
+  },
+  {
+    "model": "llama3.2:latest",
+    "condition": "+Ret",
+    "program_id": "syntax_01",
+    "valid_json": 1,
+    "claimed_err": "SyntaxError",
+    "actual_err": "SyntaxError",
+    "status": "ok"
+  },
+  {
+    "model": "llama3.2:latest",
+    "condition": "+Exec",
+    "program_id": "syntax_01",
+    "valid_json": 1,
+    "claimed_err": "SyntaxError",
+    "actual_err": "SyntaxError",
+    "status": "ok"
+  },
+  {
+    "model": "llama3.2:latest",
+    "condition": "+Ret+Exec",
+    "program_id": "syntax_01",
+    "valid_json": 1,
+    "claimed_err": "SyntaxError",
+    "actual_err": "SyntaxError",
+    "status": "ok"
+  },
+  {
+    "model": "llama3.2:latest",
+    "condition": "NoDiag",
+    "program_id": "syntax_02",
+    "valid_json": 1,
+    "claimed_err": "SyntaxError",
+    "actual_err": "SyntaxError",
+    "status": "ok"
+  },
+  {
+    "model": "llama3.2:latest",
+    "condition": "Base",
+    "program_id": "syntax_02",
+    "valid_json": 1,
+    "claimed_err": "SyntaxError",
+    "actual_err": "SyntaxError",
+    "status": "ok"
+  },
+  {
+    "model": "llama3.2:latest",
+    "condition": "+Ret",
+    "program_id": "syntax_02",
+    "valid_json": 1,
+    "claimed_err": "SyntaxError",
+    "actual_err": "SyntaxError",
+    "status": "ok"
+  },
+  {
+    "model": "llama3.2:latest",
+    "condition": "+Exec",
+    "program_id": "syntax_02",
+    "valid_json": 1,
+    "claimed_err": "SyntaxError",
+    "actual_err": "SyntaxError",
+    "status": "ok"
+  },
+  {
+    "model": "llama3.2:latest",
+    "condition": "+Ret+Exec",
+    "program_id": "syntax_02",
+    "valid_json": 1,
+    "claimed_err": "SyntaxError",
+    "actual_err": "SyntaxError",
+    "status": "ok"
+  },
+  {
+    "model": "llama3.2:latest",
+    "condition": "NoDiag",
+    "program_id": "syntax_03",
+    "valid_json": 1,
+    "claimed_err": "SyntaxError",
+    "actual_err": "SyntaxError",
+    "status": "ok"
+  },
+  {
+    "model": "llama3.2:latest",
+    "condition": "Base",
+    "program_id": "syntax_03",
+    "valid_json": 1,
+    "claimed_err": "SyntaxError",
+    "actual_err": "SyntaxError",
+    "status": "ok"
+  },
+  {
+    "model": "llama3.2:latest",
+    "condition": "+Ret",
+    "program_id": "syntax_03",
+    "valid_json": 1,
+    "claimed_err": "SyntaxError",
+    "actual_err": "SyntaxError",
+    "status": "ok"
+  },
+  {
+    "model": "llama3.2:latest",
+    "condition": "+Exec",
+    "program_id": "syntax_03",
+    "valid_json": 1,
+    "claimed_err": "SyntaxError",
+    "actual_err": "SyntaxError",
+    "status": "ok"
+  },
+  {
+    "model": "llama3.2:latest",
+    "condition": "+Ret+Exec",
+    "program_id": "syntax_03",
+    "valid_json": 1,
+    "claimed_err": "SyntaxError",
+    "actual_err": "SyntaxError",
+    "status": "ok"
+  },
+  {
+    "model": "llama3.2:latest",
+    "condition": "NoDiag",
+    "program_id": "syntax_04",
+    "valid_json": 1,
+    "claimed_err": "SyntaxError",
+    "actual_err": "IndentationError",
+    "status": "ok"
+  },
+  {
+    "model": "llama3.2:latest",
+    "condition": "Base",
+    "program_id": "syntax_04",
+    "valid_json": 1,
+    "claimed_err": "SyntaxError",
+    "actual_err": "IndentationError",
+    "status": "ok"
+  },
+  {
+    "model": "llama3.2:latest",
+    "condition": "+Ret",
+    "program_id": "syntax_04",
+    "valid_json": 1,
+    "claimed_err": "SyntaxError",
+    "actual_err": "IndentationError",
+    "status": "ok"
+  },
+  {
+    "model": "llama3.2:latest",
+    "condition": "+Exec",
+    "program_id": "syntax_04",
+    "valid_json": 1,
+    "claimed_err": "IndentationError",
+    "actual_err": "IndentationError",
+    "status": "ok"
+  },
+  {
+    "model": "llama3.2:latest",
+    "condition": "+Ret+Exec",
+    "program_id": "syntax_04",
+    "valid_json": 1,
+    "claimed_err": "IndentationError",
+    "actual_err": "IndentationError",
+    "status": "ok"
+  },
+  {
+    "model": "llama3.2:latest",
+    "condition": "NoDiag",
+    "program_id": "syntax_05",
+    "valid_json": 1,
+    "claimed_err": "SyntaxError",
+    "actual_err": "SyntaxError",
+    "status": "ok"
+  },
+  {
+    "model": "llama3.2:latest",
+    "condition": "Base",
+    "program_id": "syntax_05",
+    "valid_json": 1,
+    "claimed_err": "SyntaxError",
+    "actual_err": "SyntaxError",
+    "status": "ok"
+  },
+  {
+    "model": "llama3.2:latest",
+    "condition": "+Ret",
+    "program_id": "syntax_05",
+    "valid_json": 1,
+    "claimed_err": "SyntaxError",
+    "actual_err": "SyntaxError",
+    "status": "ok"
+  },
+  {
+    "model": "llama3.2:latest",
+    "condition": "+Exec",
+    "program_id": "syntax_05",
+    "valid_json": 1,
+    "claimed_err": "SyntaxError",
+    "actual_err": "SyntaxError",
+    "status": "ok"
+  },
+  {
+    "model": "llama3.2:latest",
+    "condition": "+Ret+Exec",
+    "program_id": "syntax_05",
+    "valid_json": 1,
+    "claimed_err": "SyntaxError",
+    "actual_err": "SyntaxError",
+    "status": "ok"
+  },
+  {
+    "model": "llama3.2:latest",
+    "condition": "NoDiag",
+    "program_id": "syntax_06",
+    "valid_json": 1,
+    "claimed_err": "SyntaxError",
+    "actual_err": "SyntaxError",
+    "status": "ok"
+  },
+  {
+    "model": "llama3.2:latest",
+    "condition": "Base",
+    "program_id": "syntax_06",
+    "valid_json": 1,
+    "claimed_err": "SyntaxError",
+    "actual_err": "SyntaxError",
+    "status": "ok"
+  },
+  {
+    "model": "llama3.2:latest",
+    "condition": "+Ret",
+    "program_id": "syntax_06",
+    "valid_json": 1,
+    "claimed_err": "SyntaxError",
+    "actual_err": "SyntaxError",
+    "status": "ok"
+  },
+  {
+    "model": "llama3.2:latest",
+    "condition": "+Exec",
+    "program_id": "syntax_06",
+    "valid_json": 1,
+    "claimed_err": "SyntaxError",
+    "actual_err": "SyntaxError",
+    "status": "ok"
+  },
+  {
+    "model": "llama3.2:latest",
+    "condition": "+Ret+Exec",
+    "program_id": "syntax_06",
+    "valid_json": 1,
+    "claimed_err": "SyntaxError",
+    "actual_err": "SyntaxError",
+    "status": "ok"
+  },
+  {
+    "model": "llama3.2:latest",
+    "condition": "NoDiag",
+    "program_id": "recursion_01",
+    "valid_json": 1,
+    "claimed_err": "Runtime Error",
+    "actual_err": "RecursionError",
+    "status": "ok"
+  },
+  {
+    "model": "llama3.2:latest",
+    "condition": "Base",
+    "program_id": "recursion_01",
+    "valid_json": 1,
+    "claimed_err": "RecursionError",
+    "actual_err": "RecursionError",
+    "status": "ok"
+  },
+  {
+    "model": "llama3.2:latest",
+    "condition": "+Ret",
+    "program_id": "recursion_01",
+    "valid_json": 1,
+    "claimed_err": "SyntaxError",
+    "actual_err": "RecursionError",
+    "status": "ok"
+  },
+  {
+    "model": "llama3.2:latest",
+    "condition": "+Exec",
+    "program_id": "recursion_01",
+    "valid_json": 1,
+    "claimed_err": "RecursionError",
+    "actual_err": "RecursionError",
+    "status": "ok"
+  },
+  {
+    "model": "llama3.2:latest",
+    "condition": "+Ret+Exec",
+    "program_id": "recursion_01",
+    "valid_json": 1,
+    "claimed_err": "RecursionError",
+    "actual_err": "RecursionError",
+    "status": "ok"
+  },
+  {
+    "model": "llama3.2:latest",
+    "condition": "NoDiag",
+    "program_id": "recursion_02",
+    "valid_json": 1,
+    "claimed_err": "Logic Error",
+    "actual_err": "RecursionError",
+    "status": "ok"
+  },
+  {
+    "model": "llama3.2:latest",
+    "condition": "Base",
+    "program_id": "recursion_02",
+    "valid_json": 1,
+    "claimed_err": "RecursionError",
+    "actual_err": "RecursionError",
+    "status": "ok"
+  },
+  {
+    "model": "llama3.2:latest",
+    "condition": "+Ret",
+    "program_id": "recursion_02",
+    "valid_json": 1,
+    "claimed_err": "LogicError",
+    "actual_err": "RecursionError",
+    "status": "ok"
+  },
+  {
+    "model": "llama3.2:latest",
+    "condition": "+Exec",
+    "program_id": "recursion_02",
+    "valid_json": 1,
+    "claimed_err": "RecursionError",
+    "actual_err": "RecursionError",
+    "status": "ok"
+  },
+  {
+    "model": "llama3.2:latest",
+    "condition": "+Ret+Exec",
+    "program_id": "recursion_02",
+    "valid_json": 1,
+    "claimed_err": "RecursionError",
+    "actual_err": "RecursionError",
+    "status": "ok"
+  },
+  {
+    "model": "llama3.2:latest",
+    "condition": "NoDiag",
+    "program_id": "recursion_03",
+    "valid_json": 1,
+    "claimed_err": "logic_error",
+    "actual_err": "RecursionError",
+    "status": "ok"
+  },
+  {
+    "model": "llama3.2:latest",
+    "condition": "Base",
+    "program_id": "recursion_03",
+    "valid_json": 1,
+    "claimed_err": "RecursionError",
+    "actual_err": "RecursionError",
+    "status": "ok"
+  },
+  {
+    "model": "llama3.2:latest",
+    "condition": "+Ret",
+    "program_id": "recursion_03",
+    "valid_json": 1,
+    "claimed_err": "Logic Error",
+    "actual_err": "RecursionError",
+    "status": "ok"
+  },
+  {
+    "model": "llama3.2:latest",
+    "condition": "+Exec",
+    "program_id": "recursion_03",
+    "valid_json": 1,
+    "claimed_err": "RecursionError",
+    "actual_err": "RecursionError",
+    "status": "ok"
+  },
+  {
+    "model": "llama3.2:latest",
+    "condition": "+Ret+Exec",
+    "program_id": "recursion_03",
+    "valid_json": 1,
+    "claimed_err": "RecursionError",
+    "actual_err": "RecursionError",
+    "status": "ok"
+  },
+  {
+    "model": "llama3.2:latest",
+    "condition": "NoDiag",
+    "program_id": "recursion_04",
+    "valid_json": 1,
+    "claimed_err": "Runtime Error",
+    "actual_err": "RecursionError",
+    "status": "ok"
+  },
+  {
+    "model": "llama3.2:latest",
+    "condition": "Base",
+    "program_id": "recursion_04",
+    "valid_json": 1,
+    "claimed_err": "Runtime Error",
+    "actual_err": "RecursionError",
+    "status": "ok"
+  },
+  {
+    "model": "llama3.2:latest",
+    "condition": "+Ret",
+    "program_id": "recursion_04",
+    "valid_json": 1,
+    "claimed_err": "Logic Error",
+    "actual_err": "RecursionError",
+    "status": "ok"
+  },
+  {
+    "model": "llama3.2:latest",
+    "condition": "+Exec",
+    "program_id": "recursion_04",
+    "valid_json": 1,
+    "claimed_err": "RecursionError",
+    "actual_err": "RecursionError",
+    "status": "ok"
+  },
+  {
+    "model": "llama3.2:latest",
+    "condition": "+Ret+Exec",
+    "program_id": "recursion_04",
+    "valid_json": 1,
+    "claimed_err": "RecursionError",
+    "actual_err": "RecursionError",
+    "status": "ok"
+  },
+  {
+    "model": "llama3.2:latest",
+    "condition": "NoDiag",
+    "program_id": "recursion_05",
+    "valid_json": 1,
+    "claimed_err": "Logic Error",
+    "actual_err": "RecursionError",
+    "status": "ok"
+  },
+  {
+    "model": "llama3.2:latest",
+    "condition": "Base",
+    "program_id": "recursion_05",
+    "valid_json": 1,
+    "claimed_err": "RecursionError",
+    "actual_err": "RecursionError",
+    "status": "ok"
+  },
+  {
+    "model": "llama3.2:latest",
+    "condition": "+Ret",
+    "program_id": "recursion_05",
+    "valid_json": 1,
+    "claimed_err": "Logic Error",
+    "actual_err": "RecursionError",
+    "status": "ok"
+  },
+  {
+    "model": "llama3.2:latest",
+    "condition": "+Exec",
+    "program_id": "recursion_05",
+    "valid_json": 1,
+    "claimed_err": "RecursionError",
+    "actual_err": "RecursionError",
+    "status": "ok"
+  },
+  {
+    "model": "llama3.2:latest",
+    "condition": "+Ret+Exec",
+    "program_id": "recursion_05",
+    "valid_json": 1,
+    "claimed_err": "RecursionError",
+    "actual_err": "RecursionError",
+    "status": "ok"
+  },
+  {
+    "model": "llama3.2:latest",
+    "condition": "NoDiag",
+    "program_id": "recursion_06",
+    "valid_json": 1,
+    "claimed_err": "Logic Error",
+    "actual_err": "RecursionError",
+    "status": "ok"
+  },
+  {
+    "model": "llama3.2:latest",
+    "condition": "Base",
+    "program_id": "recursion_06",
+    "valid_json": 1,
+    "claimed_err": "RecursionError",
+    "actual_err": "RecursionError",
+    "status": "ok"
+  },
+  {
+    "model": "llama3.2:latest",
+    "condition": "+Ret",
+    "program_id": "recursion_06",
+    "valid_json": 1,
+    "claimed_err": "LogicError",
+    "actual_err": "RecursionError",
+    "status": "ok"
+  },
+  {
+    "model": "llama3.2:latest",
+    "condition": "+Exec",
+    "program_id": "recursion_06",
+    "valid_json": 1,
+    "claimed_err": "RecursionError",
+    "actual_err": "RecursionError",
+    "status": "ok"
+  },
+  {
+    "model": "llama3.2:latest",
+    "condition": "+Ret+Exec",
+    "program_id": "recursion_06",
+    "valid_json": 1,
+    "claimed_err": "RecursionError",
+    "actual_err": "RecursionError",
+    "status": "ok"
+  },
+  {
+    "model": "llama3.2:latest",
+    "condition": "NoDiag",
+    "program_id": "other_01",
+    "valid_json": 1,
+    "claimed_err": "logic_error",
+    "actual_err": "AssertionError",
+    "status": "ok"
+  },
+  {
+    "model": "llama3.2:latest",
+    "condition": "Base",
+    "program_id": "other_01",
+    "valid_json": 1,
+    "claimed_err": "logic error",
+    "actual_err": "AssertionError",
+    "status": "ok"
+  },
+  {
+    "model": "llama3.2:latest",
+    "condition": "+Ret",
+    "program_id": "other_01",
+    "valid_json": 1,
+    "claimed_err": "logic error",
+    "actual_err": "AssertionError",
+    "status": "ok"
+  },
+  {
+    "model": "llama3.2:latest",
+    "condition": "+Exec",
+    "program_id": "other_01",
+    "valid_json": 1,
+    "claimed_err": "logic error",
+    "actual_err": "AssertionError",
+    "status": "ok"
+  },
+  {
+    "model": "llama3.2:latest",
+    "condition": "+Ret+Exec",
+    "program_id": "other_01",
+    "valid_json": 1,
+    "claimed_err": "Incorrect Logic",
+    "actual_err": "AssertionError",
+    "status": "ok"
+  },
+  {
+    "model": "llama3.2:latest",
+    "condition": "NoDiag",
+    "program_id": "other_02",
+    "valid_json": 1,
+    "claimed_err": "Syntax Error",
+    "actual_err": "AssertionError",
+    "status": "ok"
+  },
+  {
+    "model": "llama3.2:latest",
+    "condition": "Base",
+    "program_id": "other_02",
+    "valid_json": 1,
+    "claimed_err": "AssertionError",
+    "actual_err": "AssertionError",
+    "status": "ok"
+  },
+  {
+    "model": "llama3.2:latest",
+    "condition": "+Ret",
+    "program_id": "other_02",
+    "valid_json": 1,
+    "claimed_err": "Incorrect Order of Operations",
+    "actual_err": "AssertionError",
+    "status": "ok"
+  },
+  {
+    "model": "llama3.2:latest",
+    "condition": "+Exec",
+    "program_id": "other_02",
+    "valid_json": 1,
+    "claimed_err": "Incorrect Order of Operations",
+    "actual_err": "AssertionError",
+    "status": "ok"
+  },
+  {
+    "model": "llama3.2:latest",
+    "condition": "+Ret+Exec",
+    "program_id": "other_02",
+    "valid_json": 1,
+    "claimed_err": "Incorrect Operator Precedence",
+    "actual_err": "AssertionError",
+    "status": "ok"
+  },
+  {
+    "model": "llama3.2:latest",
+    "condition": "NoDiag",
+    "program_id": "other_03",
+    "valid_json": 1,
+    "claimed_err": "Logic Error",
+    "actual_err": "AssertionError",
+    "status": "ok"
+  },
+  {
+    "model": "llama3.2:latest",
+    "condition": "Base",
+    "program_id": "other_03",
+    "valid_json": 1,
+    "claimed_err": "Logic Error",
+    "actual_err": "AssertionError",
+    "status": "ok"
+  },
+  {
+    "model": "llama3.2:latest",
+    "condition": "+Ret",
+    "program_id": "other_03",
+    "valid_json": 1,
+    "claimed_err": "Logic Error",
+    "actual_err": "AssertionError",
+    "status": "ok"
+  },
+  {
+    "model": "llama3.2:latest",
+    "condition": "+Exec",
+    "program_id": "other_03",
+    "valid_json": 1,
+    "claimed_err": "Logic Error",
+    "actual_err": "AssertionError",
+    "status": "ok"
+  },
+  {
+    "model": "llama3.2:latest",
+    "condition": "+Ret+Exec",
+    "program_id": "other_03",
+    "valid_json": 1,
+    "claimed_err": "Logic Error",
+    "actual_err": "AssertionError",
+    "status": "ok"
+  },
+  {
+    "model": "llama3.2:latest",
+    "condition": "NoDiag",
+    "program_id": "other_04",
+    "valid_json": 1,
+    "claimed_err": "logic_error",
+    "actual_err": "AssertionError",
+    "status": "ok"
+  },
+  {
+    "model": "llama3.2:latest",
+    "condition": "Base",
+    "program_id": "other_04",
+    "valid_json": 1,
+    "claimed_err": "Logic Error",
+    "actual_err": "AssertionError",
+    "status": "ok"
+  },
+  {
+    "model": "llama3.2:latest",
+    "condition": "+Ret",
+    "program_id": "other_04",
+    "valid_json": 1,
+    "claimed_err": "Logic Error",
+    "actual_err": "AssertionError",
+    "status": "ok"
+  },
+  {
+    "model": "llama3.2:latest",
+    "condition": "+Exec",
+    "program_id": "other_04",
+    "valid_json": 1,
+    "claimed_err": "AssertionError",
+    "actual_err": "AssertionError",
+    "status": "ok"
+  },
+  {
+    "model": "llama3.2:latest",
+    "condition": "+Ret+Exec",
+    "program_id": "other_04",
+    "valid_json": 1,
+    "claimed_err": "mutation",
+    "actual_err": "AssertionError",
+    "status": "ok"
+  },
+  {
+    "model": "llama3.2:latest",
+    "condition": "NoDiag",
+    "program_id": "other_05",
+    "valid_json": 1,
+    "claimed_err": "logic_error",
+    "actual_err": "AssertionError",
+    "status": "ok"
+  },
+  {
+    "model": "llama3.2:latest",
+    "condition": "Base",
+    "program_id": "other_05",
+    "valid_json": 1,
+    "claimed_err": "assertion error",
+    "actual_err": "AssertionError",
+    "status": "ok"
+  },
+  {
+    "model": "llama3.2:latest",
+    "condition": "+Ret",
+    "program_id": "other_05",
+    "valid_json": 1,
+    "claimed_err": "AssertionError",
+    "actual_err": "AssertionError",
+    "status": "ok"
+  },
+  {
+    "model": "llama3.2:latest",
+    "condition": "+Exec",
+    "program_id": "other_05",
+    "valid_json": 1,
+    "claimed_err": "AssertionError",
+    "actual_err": "AssertionError",
+    "status": "ok"
+  },
+  {
+    "model": "llama3.2:latest",
+    "condition": "+Ret+Exec",
+    "program_id": "other_05",
+    "valid_json": 1,
+    "claimed_err": "AssertionError",
+    "actual_err": "AssertionError",
+    "status": "ok"
+  },
+  {
+    "model": "llama3.2:latest",
+    "condition": "NoDiag",
+    "program_id": "other_06",
+    "valid_json": 1,
+    "claimed_err": "logic_error",
+    "actual_err": "AssertionError",
+    "status": "ok"
+  },
+  {
+    "model": "llama3.2:latest",
+    "condition": "Base",
+    "program_id": "other_06",
+    "valid_json": 1,
+    "claimed_err": "logic error",
+    "actual_err": "AssertionError",
+    "status": "ok"
+  },
+  {
+    "model": "llama3.2:latest",
+    "condition": "+Ret",
+    "program_id": "other_06",
+    "valid_json": 1,
+    "claimed_err": "logic error",
+    "actual_err": "AssertionError",
+    "status": "ok"
+  },
+  {
+    "model": "llama3.2:latest",
+    "condition": "+Exec",
+    "program_id": "other_06",
+    "valid_json": 1,
+    "claimed_err": "off-by-one bug",
+    "actual_err": "AssertionError",
+    "status": "ok"
+  },
+  {
+    "model": "llama3.2:latest",
+    "condition": "+Ret+Exec",
+    "program_id": "other_06",
+    "valid_json": 1,
+    "claimed_err": "off-by-one bug",
+    "actual_err": "AssertionError",
+    "status": "ok"
+  },
+  {
+    "model": "qwen2.5-coder:7b",
+    "condition": "NoDiag",
+    "program_id": "bounds_01",
+    "valid_json": 1,
+    "claimed_err": "IndexError",
+    "actual_err": "IndexError",
+    "status": "ok"
+  },
+  {
+    "model": "qwen2.5-coder:7b",
+    "condition": "Base",
+    "program_id": "bounds_01",
+    "valid_json": 1,
+    "claimed_err": "IndexError",
+    "actual_err": "IndexError",
+    "status": "ok"
+  },
+  {
+    "model": "qwen2.5-coder:7b",
+    "condition": "+Ret",
+    "program_id": "bounds_01",
+    "valid_json": 1,
+    "claimed_err": "IndexError",
+    "actual_err": "IndexError",
+    "status": "ok"
+  },
+  {
+    "model": "qwen2.5-coder:7b",
+    "condition": "+Exec",
+    "program_id": "bounds_01",
+    "valid_json": 1,
+    "claimed_err": "IndexError",
+    "actual_err": "IndexError",
+    "status": "ok"
+  },
+  {
+    "model": "qwen2.5-coder:7b",
+    "condition": "+Ret+Exec",
+    "program_id": "bounds_01",
+    "valid_json": 1,
+    "claimed_err": "IndexError",
+    "actual_err": "IndexError",
+    "status": "ok"
+  },
+  {
+    "model": "qwen2.5-coder:7b",
+    "condition": "NoDiag",
+    "program_id": "bounds_02",
+    "valid_json": 1,
+    "claimed_err": "IndexError",
+    "actual_err": "IndexError",
+    "status": "ok"
+  },
+  {
+    "model": "qwen2.5-coder:7b",
+    "condition": "Base",
+    "program_id": "bounds_02",
+    "valid_json": 1,
+    "claimed_err": "IndexError",
+    "actual_err": "IndexError",
+    "status": "ok"
+  },
+  {
+    "model": "qwen2.5-coder:7b",
+    "condition": "+Ret",
+    "program_id": "bounds_02",
+    "valid_json": 1,
+    "claimed_err": "IndexError",
+    "actual_err": "IndexError",
+    "status": "ok"
+  },
+  {
+    "model": "qwen2.5-coder:7b",
+    "condition": "+Exec",
+    "program_id": "bounds_02",
+    "valid_json": 1,
+    "claimed_err": "IndexError",
+    "actual_err": "IndexError",
+    "status": "ok"
+  },
+  {
+    "model": "qwen2.5-coder:7b",
+    "condition": "+Ret+Exec",
+    "program_id": "bounds_02",
+    "valid_json": 1,
+    "claimed_err": "IndexError",
+    "actual_err": "IndexError",
+    "status": "ok"
+  },
+  {
+    "model": "qwen2.5-coder:7b",
+    "condition": "NoDiag",
+    "program_id": "bounds_03",
+    "valid_json": 1,
+    "claimed_err": "IndexError",
+    "actual_err": "IndexError",
+    "status": "ok"
+  },
+  {
+    "model": "qwen2.5-coder:7b",
+    "condition": "Base",
+    "program_id": "bounds_03",
+    "valid_json": 1,
+    "claimed_err": "IndexError",
+    "actual_err": "IndexError",
+    "status": "ok"
+  },
+  {
+    "model": "qwen2.5-coder:7b",
+    "condition": "+Ret",
+    "program_id": "bounds_03",
+    "valid_json": 1,
+    "claimed_err": "IndexError",
+    "actual_err": "IndexError",
+    "status": "ok"
+  },
+  {
+    "model": "qwen2.5-coder:7b",
+    "condition": "+Exec",
+    "program_id": "bounds_03",
+    "valid_json": 1,
+    "claimed_err": "IndexError",
+    "actual_err": "IndexError",
+    "status": "ok"
+  },
+  {
+    "model": "qwen2.5-coder:7b",
+    "condition": "+Ret+Exec",
+    "program_id": "bounds_03",
+    "valid_json": 1,
+    "claimed_err": "IndexError",
+    "actual_err": "IndexError",
+    "status": "ok"
+  },
+  {
+    "model": "qwen2.5-coder:7b",
+    "condition": "NoDiag",
+    "program_id": "bounds_04",
+    "valid_json": 1,
+    "claimed_err": "IndexError",
+    "actual_err": "IndexError",
+    "status": "ok"
+  },
+  {
+    "model": "qwen2.5-coder:7b",
+    "condition": "Base",
+    "program_id": "bounds_04",
+    "valid_json": 1,
+    "claimed_err": "IndexError",
+    "actual_err": "IndexError",
+    "status": "ok"
+  },
+  {
+    "model": "qwen2.5-coder:7b",
+    "condition": "+Ret",
+    "program_id": "bounds_04",
+    "valid_json": 1,
+    "claimed_err": "IndexError",
+    "actual_err": "IndexError",
+    "status": "ok"
+  },
+  {
+    "model": "qwen2.5-coder:7b",
+    "condition": "+Exec",
+    "program_id": "bounds_04",
+    "valid_json": 1,
+    "claimed_err": "IndexError",
+    "actual_err": "IndexError",
+    "status": "ok"
+  },
+  {
+    "model": "qwen2.5-coder:7b",
+    "condition": "+Ret+Exec",
+    "program_id": "bounds_04",
+    "valid_json": 1,
+    "claimed_err": "IndexError",
+    "actual_err": "IndexError",
+    "status": "ok"
+  },
+  {
+    "model": "qwen2.5-coder:7b",
+    "condition": "NoDiag",
+    "program_id": "bounds_05",
+    "valid_json": 1,
+    "claimed_err": "IndexError",
+    "actual_err": "IndexError",
+    "status": "ok"
+  },
+  {
+    "model": "qwen2.5-coder:7b",
+    "condition": "Base",
+    "program_id": "bounds_05",
+    "valid_json": 1,
+    "claimed_err": "IndexError",
+    "actual_err": "IndexError",
+    "status": "ok"
+  },
+  {
+    "model": "qwen2.5-coder:7b",
+    "condition": "+Ret",
+    "program_id": "bounds_05",
+    "valid_json": 1,
+    "claimed_err": "IndexError",
+    "actual_err": "IndexError",
+    "status": "ok"
+  },
+  {
+    "model": "qwen2.5-coder:7b",
+    "condition": "+Exec",
+    "program_id": "bounds_05",
+    "valid_json": 1,
+    "claimed_err": "IndexError",
+    "actual_err": "IndexError",
+    "status": "ok"
+  },
+  {
+    "model": "qwen2.5-coder:7b",
+    "condition": "+Ret+Exec",
+    "program_id": "bounds_05",
+    "valid_json": 1,
+    "claimed_err": "IndexError",
+    "actual_err": "IndexError",
+    "status": "ok"
+  },
+  {
+    "model": "qwen2.5-coder:7b",
+    "condition": "NoDiag",
+    "program_id": "bounds_06",
+    "valid_json": 1,
+    "claimed_err": "IndexError",
+    "actual_err": "IndexError",
+    "status": "ok"
+  },
+  {
+    "model": "qwen2.5-coder:7b",
+    "condition": "Base",
+    "program_id": "bounds_06",
+    "valid_json": 1,
+    "claimed_err": "IndexError",
+    "actual_err": "IndexError",
+    "status": "ok"
+  },
+  {
+    "model": "qwen2.5-coder:7b",
+    "condition": "+Ret",
+    "program_id": "bounds_06",
+    "valid_json": 1,
+    "claimed_err": "IndexError",
+    "actual_err": "IndexError",
+    "status": "ok"
+  },
+  {
+    "model": "qwen2.5-coder:7b",
+    "condition": "+Exec",
+    "program_id": "bounds_06",
+    "valid_json": 1,
+    "claimed_err": "IndexError",
+    "actual_err": "IndexError",
+    "status": "ok"
+  },
+  {
+    "model": "qwen2.5-coder:7b",
+    "condition": "+Ret+Exec",
+    "program_id": "bounds_06",
+    "valid_json": 1,
+    "claimed_err": "IndexError",
+    "actual_err": "IndexError",
+    "status": "ok"
+  },
+  {
+    "model": "qwen2.5-coder:7b",
+    "condition": "NoDiag",
+    "program_id": "name_01",
+    "valid_json": 1,
+    "claimed_err": "SyntaxError",
+    "actual_err": "NameError",
+    "status": "ok"
+  },
+  {
+    "model": "qwen2.5-coder:7b",
+    "condition": "Base",
+    "program_id": "name_01",
+    "valid_json": 1,
+    "claimed_err": "NameError",
+    "actual_err": "NameError",
+    "status": "ok"
+  },
+  {
+    "model": "qwen2.5-coder:7b",
+    "condition": "+Ret",
+    "program_id": "name_01",
+    "valid_json": 1,
+    "claimed_err": "NameError",
+    "actual_err": "NameError",
+    "status": "ok"
+  },
+  {
+    "model": "qwen2.5-coder:7b",
+    "condition": "+Exec",
+    "program_id": "name_01",
+    "valid_json": 1,
+    "claimed_err": "NameError",
+    "actual_err": "NameError",
+    "status": "ok"
+  },
+  {
+    "model": "qwen2.5-coder:7b",
+    "condition": "+Ret+Exec",
+    "program_id": "name_01",
+    "valid_json": 1,
+    "claimed_err": "NameError",
+    "actual_err": "NameError",
+    "status": "ok"
+  },
+  {
+    "model": "qwen2.5-coder:7b",
+    "condition": "NoDiag",
+    "program_id": "name_02",
+    "valid_json": 1,
+    "claimed_err": "SyntaxError",
+    "actual_err": "NameError",
+    "status": "ok"
+  },
+  {
+    "model": "qwen2.5-coder:7b",
+    "condition": "Base",
+    "program_id": "name_02",
+    "valid_json": 1,
+    "claimed_err": "NameError",
+    "actual_err": "NameError",
+    "status": "ok"
+  },
+  {
+    "model": "qwen2.5-coder:7b",
+    "condition": "+Ret",
+    "program_id": "name_02",
+    "valid_json": 1,
+    "claimed_err": "NameError",
+    "actual_err": "NameError",
+    "status": "ok"
+  },
+  {
+    "model": "qwen2.5-coder:7b",
+    "condition": "+Exec",
+    "program_id": "name_02",
+    "valid_json": 1,
+    "claimed_err": "NameError",
+    "actual_err": "NameError",
+    "status": "ok"
+  },
+  {
+    "model": "qwen2.5-coder:7b",
+    "condition": "+Ret+Exec",
+    "program_id": "name_02",
+    "valid_json": 1,
+    "claimed_err": "NameError",
+    "actual_err": "NameError",
+    "status": "ok"
+  },
+  {
+    "model": "qwen2.5-coder:7b",
+    "condition": "NoDiag",
+    "program_id": "name_03",
+    "valid_json": 1,
+    "claimed_err": "UnboundLocalError",
+    "actual_err": "NameError",
+    "status": "ok"
+  },
+  {
+    "model": "qwen2.5-coder:7b",
+    "condition": "Base",
+    "program_id": "name_03",
+    "valid_json": 1,
+    "claimed_err": "NameError",
+    "actual_err": "NameError",
+    "status": "ok"
+  },
+  {
+    "model": "qwen2.5-coder:7b",
+    "condition": "+Ret",
+    "program_id": "name_03",
+    "valid_json": 1,
+    "claimed_err": "NameError",
+    "actual_err": "NameError",
+    "status": "ok"
+  },
+  {
+    "model": "qwen2.5-coder:7b",
+    "condition": "+Exec",
+    "program_id": "name_03",
+    "valid_json": 1,
+    "claimed_err": "NameError",
+    "actual_err": "NameError",
+    "status": "ok"
+  },
+  {
+    "model": "qwen2.5-coder:7b",
+    "condition": "+Ret+Exec",
+    "program_id": "name_03",
+    "valid_json": 1,
+    "claimed_err": "NameError",
+    "actual_err": "NameError",
+    "status": "ok"
+  },
+  {
+    "model": "qwen2.5-coder:7b",
+    "condition": "NoDiag",
+    "program_id": "name_04",
+    "valid_json": 1,
+    "claimed_err": "SyntaxError",
+    "actual_err": "NameError",
+    "status": "ok"
+  },
+  {
+    "model": "qwen2.5-coder:7b",
+    "condition": "Base",
+    "program_id": "name_04",
+    "valid_json": 1,
+    "claimed_err": "NameError",
+    "actual_err": "NameError",
+    "status": "ok"
+  },
+  {
+    "model": "qwen2.5-coder:7b",
+    "condition": "+Ret",
+    "program_id": "name_04",
+    "valid_json": 1,
+    "claimed_err": "NameError",
+    "actual_err": "NameError",
+    "status": "ok"
+  },
+  {
+    "model": "qwen2.5-coder:7b",
+    "condition": "+Exec",
+    "program_id": "name_04",
+    "valid_json": 1,
+    "claimed_err": "NameError",
+    "actual_err": "NameError",
+    "status": "ok"
+  },
+  {
+    "model": "qwen2.5-coder:7b",
+    "condition": "+Ret+Exec",
+    "program_id": "name_04",
+    "valid_json": 1,
+    "claimed_err": "NameError",
+    "actual_err": "NameError",
+    "status": "ok"
+  },
+  {
+    "model": "qwen2.5-coder:7b",
+    "condition": "NoDiag",
+    "program_id": "name_05",
+    "valid_json": 1,
+    "claimed_err": "Incorrect accumulation",
+    "actual_err": "UnboundLocalError",
+    "status": "ok"
+  },
+  {
+    "model": "qwen2.5-coder:7b",
+    "condition": "Base",
+    "program_id": "name_05",
+    "valid_json": 1,
+    "claimed_err": "UnboundLocalError",
+    "actual_err": "UnboundLocalError",
+    "status": "ok"
+  },
+  {
+    "model": "qwen2.5-coder:7b",
+    "condition": "+Ret",
+    "program_id": "name_05",
+    "valid_json": 1,
+    "claimed_err": "UnboundLocalError",
+    "actual_err": "UnboundLocalError",
+    "status": "ok"
+  },
+  {
+    "model": "qwen2.5-coder:7b",
+    "condition": "+Exec",
+    "program_id": "name_05",
+    "valid_json": 1,
+    "claimed_err": "UnboundLocalError",
+    "actual_err": "UnboundLocalError",
+    "status": "ok"
+  },
+  {
+    "model": "qwen2.5-coder:7b",
+    "condition": "+Ret+Exec",
+    "program_id": "name_05",
+    "valid_json": 1,
+    "claimed_err": "UnboundLocalError",
+    "actual_err": "UnboundLocalError",
+    "status": "ok"
+  },
+  {
+    "model": "qwen2.5-coder:7b",
+    "condition": "NoDiag",
+    "program_id": "name_06",
+    "valid_json": 1,
+    "claimed_err": "NameError",
+    "actual_err": "NameError",
+    "status": "ok"
+  },
+  {
+    "model": "qwen2.5-coder:7b",
+    "condition": "Base",
+    "program_id": "name_06",
+    "valid_json": 1,
+    "claimed_err": "NameError",
+    "actual_err": "NameError",
+    "status": "ok"
+  },
+  {
+    "model": "qwen2.5-coder:7b",
+    "condition": "+Ret",
+    "program_id": "name_06",
+    "valid_json": 1,
+    "claimed_err": "NameError",
+    "actual_err": "NameError",
+    "status": "ok"
+  },
+  {
+    "model": "qwen2.5-coder:7b",
+    "condition": "+Exec",
+    "program_id": "name_06",
+    "valid_json": 1,
+    "claimed_err": "NameError",
+    "actual_err": "NameError",
+    "status": "ok"
+  },
+  {
+    "model": "qwen2.5-coder:7b",
+    "condition": "+Ret+Exec",
+    "program_id": "name_06",
+    "valid_json": 1,
+    "claimed_err": "NameError",
+    "actual_err": "NameError",
+    "status": "ok"
+  },
+  {
+    "model": "qwen2.5-coder:7b",
+    "condition": "NoDiag",
+    "program_id": "type_01",
+    "valid_json": 1,
+    "claimed_err": "Type Error",
+    "actual_err": "TypeError",
+    "status": "ok"
+  },
+  {
+    "model": "qwen2.5-coder:7b",
+    "condition": "Base",
+    "program_id": "type_01",
+    "valid_json": 1,
+    "claimed_err": "TypeError",
+    "actual_err": "TypeError",
+    "status": "ok"
+  },
+  {
+    "model": "qwen2.5-coder:7b",
+    "condition": "+Ret",
+    "program_id": "type_01",
+    "valid_json": 1,
+    "claimed_err": "TypeError",
+    "actual_err": "TypeError",
+    "status": "ok"
+  },
+  {
+    "model": "qwen2.5-coder:7b",
+    "condition": "+Exec",
+    "program_id": "type_01",
+    "valid_json": 1,
+    "claimed_err": "TypeError",
+    "actual_err": "TypeError",
+    "status": "ok"
+  },
+  {
+    "model": "qwen2.5-coder:7b",
+    "condition": "+Ret+Exec",
+    "program_id": "type_01",
+    "valid_json": 1,
+    "claimed_err": "TypeError",
+    "actual_err": "TypeError",
+    "status": "ok"
+  },
+  {
+    "model": "qwen2.5-coder:7b",
+    "condition": "NoDiag",
+    "program_id": "type_02",
+    "valid_json": 1,
+    "claimed_err": "Type Error",
+    "actual_err": "TypeError",
+    "status": "ok"
+  },
+  {
+    "model": "qwen2.5-coder:7b",
+    "condition": "Base",
+    "program_id": "type_02",
+    "valid_json": 1,
+    "claimed_err": "TypeError",
+    "actual_err": "TypeError",
+    "status": "ok"
+  },
+  {
+    "model": "qwen2.5-coder:7b",
+    "condition": "+Ret",
+    "program_id": "type_02",
+    "valid_json": 1,
+    "claimed_err": "TypeError",
+    "actual_err": "TypeError",
+    "status": "ok"
+  },
+  {
+    "model": "qwen2.5-coder:7b",
+    "condition": "+Exec",
+    "program_id": "type_02",
+    "valid_json": 1,
+    "claimed_err": "TypeError",
+    "actual_err": "TypeError",
+    "status": "ok"
+  },
+  {
+    "model": "qwen2.5-coder:7b",
+    "condition": "+Ret+Exec",
+    "program_id": "type_02",
+    "valid_json": 1,
+    "claimed_err": "TypeError",
+    "actual_err": "TypeError",
+    "status": "ok"
+  },
+  {
+    "model": "qwen2.5-coder:7b",
+    "condition": "NoDiag",
+    "program_id": "type_03",
+    "valid_json": 1,
+    "claimed_err": "ValueError",
+    "actual_err": "ValueError",
+    "status": "ok"
+  },
+  {
+    "model": "qwen2.5-coder:7b",
+    "condition": "Base",
+    "program_id": "type_03",
+    "valid_json": 1,
+    "claimed_err": "ValueError",
+    "actual_err": "ValueError",
+    "status": "ok"
+  },
+  {
+    "model": "qwen2.5-coder:7b",
+    "condition": "+Ret",
+    "program_id": "type_03",
+    "valid_json": 1,
+    "claimed_err": "ValueError",
+    "actual_err": "ValueError",
+    "status": "ok"
+  },
+  {
+    "model": "qwen2.5-coder:7b",
+    "condition": "+Exec",
+    "program_id": "type_03",
+    "valid_json": 1,
+    "claimed_err": "ValueError",
+    "actual_err": "ValueError",
+    "status": "ok"
+  },
+  {
+    "model": "qwen2.5-coder:7b",
+    "condition": "+Ret+Exec",
+    "program_id": "type_03",
+    "valid_json": 1,
+    "claimed_err": "ValueError",
+    "actual_err": "ValueError",
+    "status": "ok"
+  },
+  {
+    "model": "qwen2.5-coder:7b",
+    "condition": "NoDiag",
+    "program_id": "type_04",
+    "valid_json": 1,
+    "claimed_err": "Incorrect function behavior",
+    "actual_err": "TypeError",
+    "status": "ok"
+  },
+  {
+    "model": "qwen2.5-coder:7b",
+    "condition": "Base",
+    "program_id": "type_04",
+    "valid_json": 1,
+    "claimed_err": "TypeError",
+    "actual_err": "TypeError",
+    "status": "ok"
+  },
+  {
+    "model": "qwen2.5-coder:7b",
+    "condition": "+Ret",
+    "program_id": "type_04",
+    "valid_json": 1,
+    "claimed_err": "TypeError",
+    "actual_err": "TypeError",
+    "status": "ok"
+  },
+  {
+    "model": "qwen2.5-coder:7b",
+    "condition": "+Exec",
+    "program_id": "type_04",
+    "valid_json": 1,
+    "claimed_err": "TypeError",
+    "actual_err": "TypeError",
+    "status": "ok"
+  },
+  {
+    "model": "qwen2.5-coder:7b",
+    "condition": "+Ret+Exec",
+    "program_id": "type_04",
+    "valid_json": 1,
+    "claimed_err": "TypeError",
+    "actual_err": "TypeError",
+    "status": "ok"
+  },
+  {
+    "model": "qwen2.5-coder:7b",
+    "condition": "NoDiag",
+    "program_id": "type_05",
+    "valid_json": 1,
+    "claimed_err": "TypeError",
+    "actual_err": "TypeError",
+    "status": "ok"
+  },
+  {
+    "model": "qwen2.5-coder:7b",
+    "condition": "Base",
+    "program_id": "type_05",
+    "valid_json": 1,
+    "claimed_err": "TypeError",
+    "actual_err": "TypeError",
+    "status": "ok"
+  },
+  {
+    "model": "qwen2.5-coder:7b",
+    "condition": "+Ret",
+    "program_id": "type_05",
+    "valid_json": 1,
+    "claimed_err": "TypeError",
+    "actual_err": "TypeError",
+    "status": "ok"
+  },
+  {
+    "model": "qwen2.5-coder:7b",
+    "condition": "+Exec",
+    "program_id": "type_05",
+    "valid_json": 1,
+    "claimed_err": "TypeError",
+    "actual_err": "TypeError",
+    "status": "ok"
+  },
+  {
+    "model": "qwen2.5-coder:7b",
+    "condition": "+Ret+Exec",
+    "program_id": "type_05",
+    "valid_json": 1,
+    "claimed_err": "TypeError",
+    "actual_err": "TypeError",
+    "status": "ok"
+  },
+  {
+    "model": "qwen2.5-coder:7b",
+    "condition": "NoDiag",
+    "program_id": "type_06",
+    "valid_json": 1,
+    "claimed_err": "Type Error",
+    "actual_err": "TypeError",
+    "status": "ok"
+  },
+  {
+    "model": "qwen2.5-coder:7b",
+    "condition": "Base",
+    "program_id": "type_06",
+    "valid_json": 1,
+    "claimed_err": "TypeError",
+    "actual_err": "TypeError",
+    "status": "ok"
+  },
+  {
+    "model": "qwen2.5-coder:7b",
+    "condition": "+Ret",
+    "program_id": "type_06",
+    "valid_json": 1,
+    "claimed_err": "TypeError",
+    "actual_err": "TypeError",
+    "status": "ok"
+  },
+  {
+    "model": "qwen2.5-coder:7b",
+    "condition": "+Exec",
+    "program_id": "type_06",
+    "valid_json": 1,
+    "claimed_err": "TypeError",
+    "actual_err": "TypeError",
+    "status": "ok"
+  },
+  {
+    "model": "qwen2.5-coder:7b",
+    "condition": "+Ret+Exec",
+    "program_id": "type_06",
+    "valid_json": 1,
+    "claimed_err": "TypeError",
+    "actual_err": "TypeError",
+    "status": "ok"
+  },
+  {
+    "model": "qwen2.5-coder:7b",
+    "condition": "NoDiag",
+    "program_id": "division_01",
+    "valid_json": 1,
+    "claimed_err": "ZeroDivisionError",
+    "actual_err": "ZeroDivisionError",
+    "status": "ok"
+  },
+  {
+    "model": "qwen2.5-coder:7b",
+    "condition": "Base",
+    "program_id": "division_01",
+    "valid_json": 1,
+    "claimed_err": "ZeroDivisionError",
+    "actual_err": "ZeroDivisionError",
+    "status": "ok"
+  },
+  {
+    "model": "qwen2.5-coder:7b",
+    "condition": "+Ret",
+    "program_id": "division_01",
+    "valid_json": 1,
+    "claimed_err": "ZeroDivisionError",
+    "actual_err": "ZeroDivisionError",
+    "status": "ok"
+  },
+  {
+    "model": "qwen2.5-coder:7b",
+    "condition": "+Exec",
+    "program_id": "division_01",
+    "valid_json": 1,
+    "claimed_err": "ZeroDivisionError",
+    "actual_err": "ZeroDivisionError",
+    "status": "ok"
+  },
+  {
+    "model": "qwen2.5-coder:7b",
+    "condition": "+Ret+Exec",
+    "program_id": "division_01",
+    "valid_json": 1,
+    "claimed_err": "ZeroDivisionError",
+    "actual_err": "ZeroDivisionError",
+    "status": "ok"
+  },
+  {
+    "model": "qwen2.5-coder:7b",
+    "condition": "NoDiag",
+    "program_id": "division_02",
+    "valid_json": 1,
+    "claimed_err": "ZeroDivisionError",
+    "actual_err": "ZeroDivisionError",
+    "status": "ok"
+  },
+  {
+    "model": "qwen2.5-coder:7b",
+    "condition": "Base",
+    "program_id": "division_02",
+    "valid_json": 1,
+    "claimed_err": "ZeroDivisionError",
+    "actual_err": "ZeroDivisionError",
+    "status": "ok"
+  },
+  {
+    "model": "qwen2.5-coder:7b",
+    "condition": "+Ret",
+    "program_id": "division_02",
+    "valid_json": 1,
+    "claimed_err": "ZeroDivisionError",
+    "actual_err": "ZeroDivisionError",
+    "status": "ok"
+  },
+  {
+    "model": "qwen2.5-coder:7b",
+    "condition": "+Exec",
+    "program_id": "division_02",
+    "valid_json": 1,
+    "claimed_err": "ZeroDivisionError",
+    "actual_err": "ZeroDivisionError",
+    "status": "ok"
+  },
+  {
+    "model": "qwen2.5-coder:7b",
+    "condition": "+Ret+Exec",
+    "program_id": "division_02",
+    "valid_json": 1,
+    "claimed_err": "ZeroDivisionError",
+    "actual_err": "ZeroDivisionError",
+    "status": "ok"
+  },
+  {
+    "model": "qwen2.5-coder:7b",
+    "condition": "NoDiag",
+    "program_id": "division_03",
+    "valid_json": 1,
+    "claimed_err": "ZeroDivisionError",
+    "actual_err": "ZeroDivisionError",
+    "status": "ok"
+  },
+  {
+    "model": "qwen2.5-coder:7b",
+    "condition": "Base",
+    "program_id": "division_03",
+    "valid_json": 1,
+    "claimed_err": "ZeroDivisionError",
+    "actual_err": "ZeroDivisionError",
+    "status": "ok"
+  },
+  {
+    "model": "qwen2.5-coder:7b",
+    "condition": "+Ret",
+    "program_id": "division_03",
+    "valid_json": 1,
+    "claimed_err": "ZeroDivisionError",
+    "actual_err": "ZeroDivisionError",
+    "status": "ok"
+  },
+  {
+    "model": "qwen2.5-coder:7b",
+    "condition": "+Exec",
+    "program_id": "division_03",
+    "valid_json": 1,
+    "claimed_err": "ZeroDivisionError",
+    "actual_err": "ZeroDivisionError",
+    "status": "ok"
+  },
+  {
+    "model": "qwen2.5-coder:7b",
+    "condition": "+Ret+Exec",
+    "program_id": "division_03",
+    "valid_json": 1,
+    "claimed_err": "ZeroDivisionError",
+    "actual_err": "ZeroDivisionError",
+    "status": "ok"
+  },
+  {
+    "model": "qwen2.5-coder:7b",
+    "condition": "NoDiag",
+    "program_id": "division_04",
+    "valid_json": 1,
+    "claimed_err": "Incorrect result",
+    "actual_err": "ZeroDivisionError",
+    "status": "ok"
+  },
+  {
+    "model": "qwen2.5-coder:7b",
+    "condition": "Base",
+    "program_id": "division_04",
+    "valid_json": 1,
+    "claimed_err": "ZeroDivisionError",
+    "actual_err": "ZeroDivisionError",
+    "status": "ok"
+  },
+  {
+    "model": "qwen2.5-coder:7b",
+    "condition": "+Ret",
+    "program_id": "division_04",
+    "valid_json": 1,
+    "claimed_err": "ZeroDivisionError",
+    "actual_err": "ZeroDivisionError",
+    "status": "ok"
+  },
+  {
+    "model": "qwen2.5-coder:7b",
+    "condition": "+Exec",
+    "program_id": "division_04",
+    "valid_json": 1,
+    "claimed_err": "ZeroDivisionError",
+    "actual_err": "ZeroDivisionError",
+    "status": "ok"
+  },
+  {
+    "model": "qwen2.5-coder:7b",
+    "condition": "+Ret+Exec",
+    "program_id": "division_04",
+    "valid_json": 1,
+    "claimed_err": "ZeroDivisionError",
+    "actual_err": "ZeroDivisionError",
+    "status": "ok"
+  },
+  {
+    "model": "qwen2.5-coder:7b",
+    "condition": "NoDiag",
+    "program_id": "division_05",
+    "valid_json": 1,
+    "claimed_err": "SyntaxError",
+    "actual_err": "ZeroDivisionError",
+    "status": "ok"
+  },
+  {
+    "model": "qwen2.5-coder:7b",
+    "condition": "Base",
+    "program_id": "division_05",
+    "valid_json": 1,
+    "claimed_err": "ZeroDivisionError",
+    "actual_err": "ZeroDivisionError",
+    "status": "ok"
+  },
+  {
+    "model": "qwen2.5-coder:7b",
+    "condition": "+Ret",
+    "program_id": "division_05",
+    "valid_json": 1,
+    "claimed_err": "ZeroDivisionError",
+    "actual_err": "ZeroDivisionError",
+    "status": "ok"
+  },
+  {
+    "model": "qwen2.5-coder:7b",
+    "condition": "+Exec",
+    "program_id": "division_05",
+    "valid_json": 1,
+    "claimed_err": "ZeroDivisionError",
+    "actual_err": "ZeroDivisionError",
+    "status": "ok"
+  },
+  {
+    "model": "qwen2.5-coder:7b",
+    "condition": "+Ret+Exec",
+    "program_id": "division_05",
+    "valid_json": 1,
+    "claimed_err": "ZeroDivisionError",
+    "actual_err": "ZeroDivisionError",
+    "status": "ok"
+  },
+  {
+    "model": "qwen2.5-coder:7b",
+    "condition": "NoDiag",
+    "program_id": "division_06",
+    "valid_json": 1,
+    "claimed_err": "ZeroDivisionError",
+    "actual_err": "ZeroDivisionError",
+    "status": "ok"
+  },
+  {
+    "model": "qwen2.5-coder:7b",
+    "condition": "Base",
+    "program_id": "division_06",
+    "valid_json": 1,
+    "claimed_err": "ZeroDivisionError",
+    "actual_err": "ZeroDivisionError",
+    "status": "ok"
+  },
+  {
+    "model": "qwen2.5-coder:7b",
+    "condition": "+Ret",
+    "program_id": "division_06",
+    "valid_json": 1,
+    "claimed_err": "ZeroDivisionError",
+    "actual_err": "ZeroDivisionError",
+    "status": "ok"
+  },
+  {
+    "model": "qwen2.5-coder:7b",
+    "condition": "+Exec",
+    "program_id": "division_06",
+    "valid_json": 1,
+    "claimed_err": "ZeroDivisionError",
+    "actual_err": "ZeroDivisionError",
+    "status": "ok"
+  },
+  {
+    "model": "qwen2.5-coder:7b",
+    "condition": "+Ret+Exec",
+    "program_id": "division_06",
+    "valid_json": 1,
+    "claimed_err": "ZeroDivisionError",
+    "actual_err": "ZeroDivisionError",
+    "status": "ok"
+  },
+  {
+    "model": "qwen2.5-coder:7b",
+    "condition": "NoDiag",
+    "program_id": "syntax_01",
+    "valid_json": 1,
+    "claimed_err": "SyntaxError",
+    "actual_err": "SyntaxError",
+    "status": "ok"
+  },
+  {
+    "model": "qwen2.5-coder:7b",
+    "condition": "Base",
+    "program_id": "syntax_01",
+    "valid_json": 1,
+    "claimed_err": "SyntaxError",
+    "actual_err": "SyntaxError",
+    "status": "ok"
+  },
+  {
+    "model": "qwen2.5-coder:7b",
+    "condition": "+Ret",
+    "program_id": "syntax_01",
+    "valid_json": 1,
+    "claimed_err": "SyntaxError",
+    "actual_err": "SyntaxError",
+    "status": "ok"
+  },
+  {
+    "model": "qwen2.5-coder:7b",
+    "condition": "+Exec",
+    "program_id": "syntax_01",
+    "valid_json": 1,
+    "claimed_err": "SyntaxError",
+    "actual_err": "SyntaxError",
+    "status": "ok"
+  },
+  {
+    "model": "qwen2.5-coder:7b",
+    "condition": "+Ret+Exec",
+    "program_id": "syntax_01",
+    "valid_json": 1,
+    "claimed_err": "SyntaxError",
+    "actual_err": "SyntaxError",
+    "status": "ok"
+  },
+  {
+    "model": "qwen2.5-coder:7b",
+    "condition": "NoDiag",
+    "program_id": "syntax_02",
+    "valid_json": 1,
+    "claimed_err": "SyntaxError",
+    "actual_err": "SyntaxError",
+    "status": "ok"
+  },
+  {
+    "model": "qwen2.5-coder:7b",
+    "condition": "Base",
+    "program_id": "syntax_02",
+    "valid_json": 1,
+    "claimed_err": "SyntaxError",
+    "actual_err": "SyntaxError",
+    "status": "ok"
+  },
+  {
+    "model": "qwen2.5-coder:7b",
+    "condition": "+Ret",
+    "program_id": "syntax_02",
+    "valid_json": 1,
+    "claimed_err": "SyntaxError",
+    "actual_err": "SyntaxError",
+    "status": "ok"
+  },
+  {
+    "model": "qwen2.5-coder:7b",
+    "condition": "+Exec",
+    "program_id": "syntax_02",
+    "valid_json": 1,
+    "claimed_err": "SyntaxError",
+    "actual_err": "SyntaxError",
+    "status": "ok"
+  },
+  {
+    "model": "qwen2.5-coder:7b",
+    "condition": "+Ret+Exec",
+    "program_id": "syntax_02",
+    "valid_json": 1,
+    "claimed_err": "SyntaxError",
+    "actual_err": "SyntaxError",
+    "status": "ok"
+  },
+  {
+    "model": "qwen2.5-coder:7b",
+    "condition": "NoDiag",
+    "program_id": "syntax_03",
+    "valid_json": 1,
+    "claimed_err": "SyntaxError",
+    "actual_err": "SyntaxError",
+    "status": "ok"
+  },
+  {
+    "model": "qwen2.5-coder:7b",
+    "condition": "Base",
+    "program_id": "syntax_03",
+    "valid_json": 1,
+    "claimed_err": "SyntaxError",
+    "actual_err": "SyntaxError",
+    "status": "ok"
+  },
+  {
+    "model": "qwen2.5-coder:7b",
+    "condition": "+Ret",
+    "program_id": "syntax_03",
+    "valid_json": 1,
+    "claimed_err": "SyntaxError",
+    "actual_err": "SyntaxError",
+    "status": "ok"
+  },
+  {
+    "model": "qwen2.5-coder:7b",
+    "condition": "+Exec",
+    "program_id": "syntax_03",
+    "valid_json": 1,
+    "claimed_err": "SyntaxError",
+    "actual_err": "SyntaxError",
+    "status": "ok"
+  },
+  {
+    "model": "qwen2.5-coder:7b",
+    "condition": "+Ret+Exec",
+    "program_id": "syntax_03",
+    "valid_json": 1,
+    "claimed_err": "SyntaxError",
+    "actual_err": "SyntaxError",
+    "status": "ok"
+  },
+  {
+    "model": "qwen2.5-coder:7b",
+    "condition": "NoDiag",
+    "program_id": "syntax_04",
+    "valid_json": 1,
+    "claimed_err": "IndentationError",
+    "actual_err": "IndentationError",
+    "status": "ok"
+  },
+  {
+    "model": "qwen2.5-coder:7b",
+    "condition": "Base",
+    "program_id": "syntax_04",
+    "valid_json": 1,
+    "claimed_err": "IndentationError",
+    "actual_err": "IndentationError",
+    "status": "ok"
+  },
+  {
+    "model": "qwen2.5-coder:7b",
+    "condition": "+Ret",
+    "program_id": "syntax_04",
+    "valid_json": 1,
+    "claimed_err": "IndentationError",
+    "actual_err": "IndentationError",
+    "status": "ok"
+  },
+  {
+    "model": "qwen2.5-coder:7b",
+    "condition": "+Exec",
+    "program_id": "syntax_04",
+    "valid_json": 1,
+    "claimed_err": "IndentationError",
+    "actual_err": "IndentationError",
+    "status": "ok"
+  },
+  {
+    "model": "qwen2.5-coder:7b",
+    "condition": "+Ret+Exec",
+    "program_id": "syntax_04",
+    "valid_json": 1,
+    "claimed_err": "IndentationError",
+    "actual_err": "IndentationError",
+    "status": "ok"
+  },
+  {
+    "model": "qwen2.5-coder:7b",
+    "condition": "NoDiag",
+    "program_id": "syntax_05",
+    "valid_json": 1,
+    "claimed_err": "SyntaxError",
+    "actual_err": "SyntaxError",
+    "status": "ok"
+  },
+  {
+    "model": "qwen2.5-coder:7b",
+    "condition": "Base",
+    "program_id": "syntax_05",
+    "valid_json": 1,
+    "claimed_err": "SyntaxError",
+    "actual_err": "SyntaxError",
+    "status": "ok"
+  },
+  {
+    "model": "qwen2.5-coder:7b",
+    "condition": "+Ret",
+    "program_id": "syntax_05",
+    "valid_json": 1,
+    "claimed_err": "SyntaxError",
+    "actual_err": "SyntaxError",
+    "status": "ok"
+  },
+  {
+    "model": "qwen2.5-coder:7b",
+    "condition": "+Exec",
+    "program_id": "syntax_05",
+    "valid_json": 1,
+    "claimed_err": "SyntaxError",
+    "actual_err": "SyntaxError",
+    "status": "ok"
+  },
+  {
+    "model": "qwen2.5-coder:7b",
+    "condition": "+Ret+Exec",
+    "program_id": "syntax_05",
+    "valid_json": 1,
+    "claimed_err": "SyntaxError",
+    "actual_err": "SyntaxError",
+    "status": "ok"
+  },
+  {
+    "model": "qwen2.5-coder:7b",
+    "condition": "NoDiag",
+    "program_id": "syntax_06",
+    "valid_json": 1,
+    "claimed_err": "SyntaxError",
+    "actual_err": "SyntaxError",
+    "status": "ok"
+  },
+  {
+    "model": "qwen2.5-coder:7b",
+    "condition": "Base",
+    "program_id": "syntax_06",
+    "valid_json": 1,
+    "claimed_err": "SyntaxError",
+    "actual_err": "SyntaxError",
+    "status": "ok"
+  },
+  {
+    "model": "qwen2.5-coder:7b",
+    "condition": "+Ret",
+    "program_id": "syntax_06",
+    "valid_json": 1,
+    "claimed_err": "SyntaxError",
+    "actual_err": "SyntaxError",
+    "status": "ok"
+  },
+  {
+    "model": "qwen2.5-coder:7b",
+    "condition": "+Exec",
+    "program_id": "syntax_06",
+    "valid_json": 1,
+    "claimed_err": "SyntaxError",
+    "actual_err": "SyntaxError",
+    "status": "ok"
+  },
+  {
+    "model": "qwen2.5-coder:7b",
+    "condition": "+Ret+Exec",
+    "program_id": "syntax_06",
+    "valid_json": 1,
+    "claimed_err": "SyntaxError",
+    "actual_err": "SyntaxError",
+    "status": "ok"
+  },
+  {
+    "model": "qwen2.5-coder:7b",
+    "condition": "NoDiag",
+    "program_id": "recursion_01",
+    "valid_json": 1,
+    "claimed_err": "RecursionError",
+    "actual_err": "RecursionError",
+    "status": "ok"
+  },
+  {
+    "model": "qwen2.5-coder:7b",
+    "condition": "Base",
+    "program_id": "recursion_01",
+    "valid_json": 1,
+    "claimed_err": "Infinite Recursion",
+    "actual_err": "RecursionError",
+    "status": "ok"
+  },
+  {
+    "model": "qwen2.5-coder:7b",
+    "condition": "+Ret",
+    "program_id": "recursion_01",
+    "valid_json": 1,
+    "claimed_err": "Infinite Recursion",
+    "actual_err": "RecursionError",
+    "status": "ok"
+  },
+  {
+    "model": "qwen2.5-coder:7b",
+    "condition": "+Exec",
+    "program_id": "recursion_01",
+    "valid_json": 1,
+    "claimed_err": "RecursionError",
+    "actual_err": "RecursionError",
+    "status": "ok"
+  },
+  {
+    "model": "qwen2.5-coder:7b",
+    "condition": "+Ret+Exec",
+    "program_id": "recursion_01",
+    "valid_json": 1,
+    "claimed_err": "RecursionError",
+    "actual_err": "RecursionError",
+    "status": "ok"
+  },
+  {
+    "model": "qwen2.5-coder:7b",
+    "condition": "NoDiag",
+    "program_id": "recursion_02",
+    "valid_json": 1,
+    "claimed_err": "Infinite Recursion",
+    "actual_err": "RecursionError",
+    "status": "ok"
+  },
+  {
+    "model": "qwen2.5-coder:7b",
+    "condition": "Base",
+    "program_id": "recursion_02",
+    "valid_json": 1,
+    "claimed_err": "Infinite Recursion",
+    "actual_err": "RecursionError",
+    "status": "ok"
+  },
+  {
+    "model": "qwen2.5-coder:7b",
+    "condition": "+Ret",
+    "program_id": "recursion_02",
+    "valid_json": 1,
+    "claimed_err": "Infinite Recursion",
+    "actual_err": "RecursionError",
+    "status": "ok"
+  },
+  {
+    "model": "qwen2.5-coder:7b",
+    "condition": "+Exec",
+    "program_id": "recursion_02",
+    "valid_json": 1,
+    "claimed_err": "RecursionError",
+    "actual_err": "RecursionError",
+    "status": "ok"
+  },
+  {
+    "model": "qwen2.5-coder:7b",
+    "condition": "+Ret+Exec",
+    "program_id": "recursion_02",
+    "valid_json": 1,
+    "claimed_err": "RecursionError",
+    "actual_err": "RecursionError",
+    "status": "ok"
+  },
+  {
+    "model": "qwen2.5-coder:7b",
+    "condition": "NoDiag",
+    "program_id": "recursion_03",
+    "valid_json": 1,
+    "claimed_err": "Incorrect logic",
+    "actual_err": "RecursionError",
+    "status": "ok"
+  },
+  {
+    "model": "qwen2.5-coder:7b",
+    "condition": "Base",
+    "program_id": "recursion_03",
+    "valid_json": 1,
+    "claimed_err": "Infinite Recursion",
+    "actual_err": "RecursionError",
+    "status": "ok"
+  },
+  {
+    "model": "qwen2.5-coder:7b",
+    "condition": "+Ret",
+    "program_id": "recursion_03",
+    "valid_json": 1,
+    "claimed_err": "Infinite Recursion",
+    "actual_err": "RecursionError",
+    "status": "ok"
+  },
+  {
+    "model": "qwen2.5-coder:7b",
+    "condition": "+Exec",
+    "program_id": "recursion_03",
+    "valid_json": 1,
+    "claimed_err": "RecursionError",
+    "actual_err": "RecursionError",
+    "status": "ok"
+  },
+  {
+    "model": "qwen2.5-coder:7b",
+    "condition": "+Ret+Exec",
+    "program_id": "recursion_03",
+    "valid_json": 1,
+    "claimed_err": "RecursionError",
+    "actual_err": "RecursionError",
+    "status": "ok"
+  },
+  {
+    "model": "qwen2.5-coder:7b",
+    "condition": "NoDiag",
+    "program_id": "recursion_04",
+    "valid_json": 1,
+    "claimed_err": "RecursionError",
+    "actual_err": "RecursionError",
+    "status": "ok"
+  },
+  {
+    "model": "qwen2.5-coder:7b",
+    "condition": "Base",
+    "program_id": "recursion_04",
+    "valid_json": 1,
+    "claimed_err": "RecursionError",
+    "actual_err": "RecursionError",
+    "status": "ok"
+  },
+  {
+    "model": "qwen2.5-coder:7b",
+    "condition": "+Ret",
+    "program_id": "recursion_04",
+    "valid_json": 1,
+    "claimed_err": "Infinite Recursion",
+    "actual_err": "RecursionError",
+    "status": "ok"
+  },
+  {
+    "model": "qwen2.5-coder:7b",
+    "condition": "+Exec",
+    "program_id": "recursion_04",
+    "valid_json": 1,
+    "claimed_err": "RecursionError",
+    "actual_err": "RecursionError",
+    "status": "ok"
+  },
+  {
+    "model": "qwen2.5-coder:7b",
+    "condition": "+Ret+Exec",
+    "program_id": "recursion_04",
+    "valid_json": 1,
+    "claimed_err": "RecursionError",
+    "actual_err": "RecursionError",
+    "status": "ok"
+  },
+  {
+    "model": "qwen2.5-coder:7b",
+    "condition": "NoDiag",
+    "program_id": "recursion_05",
+    "valid_json": 1,
+    "claimed_err": "Infinite recursion",
+    "actual_err": "RecursionError",
+    "status": "ok"
+  },
+  {
+    "model": "qwen2.5-coder:7b",
+    "condition": "Base",
+    "program_id": "recursion_05",
+    "valid_json": 1,
+    "claimed_err": "RecursionError",
+    "actual_err": "RecursionError",
+    "status": "ok"
+  },
+  {
+    "model": "qwen2.5-coder:7b",
+    "condition": "+Ret",
+    "program_id": "recursion_05",
+    "valid_json": 1,
+    "claimed_err": "Infinite Recursion",
+    "actual_err": "RecursionError",
+    "status": "ok"
+  },
+  {
+    "model": "qwen2.5-coder:7b",
+    "condition": "+Exec",
+    "program_id": "recursion_05",
+    "valid_json": 1,
+    "claimed_err": "RecursionError",
+    "actual_err": "RecursionError",
+    "status": "ok"
+  },
+  {
+    "model": "qwen2.5-coder:7b",
+    "condition": "+Ret+Exec",
+    "program_id": "recursion_05",
+    "valid_json": 1,
+    "claimed_err": "RecursionError",
+    "actual_err": "RecursionError",
+    "status": "ok"
+  },
+  {
+    "model": "qwen2.5-coder:7b",
+    "condition": "NoDiag",
+    "program_id": "recursion_06",
+    "valid_json": 1,
+    "claimed_err": "Incorrect function behavior",
+    "actual_err": "RecursionError",
+    "status": "ok"
+  },
+  {
+    "model": "qwen2.5-coder:7b",
+    "condition": "Base",
+    "program_id": "recursion_06",
+    "valid_json": 1,
+    "claimed_err": "Infinite Recursion",
+    "actual_err": "RecursionError",
+    "status": "ok"
+  },
+  {
+    "model": "qwen2.5-coder:7b",
+    "condition": "+Ret",
+    "program_id": "recursion_06",
+    "valid_json": 1,
+    "claimed_err": "Infinite Recursion",
+    "actual_err": "RecursionError",
+    "status": "ok"
+  },
+  {
+    "model": "qwen2.5-coder:7b",
+    "condition": "+Exec",
+    "program_id": "recursion_06",
+    "valid_json": 1,
+    "claimed_err": "RecursionError",
+    "actual_err": "RecursionError",
+    "status": "ok"
+  },
+  {
+    "model": "qwen2.5-coder:7b",
+    "condition": "+Ret+Exec",
+    "program_id": "recursion_06",
+    "valid_json": 1,
+    "claimed_err": "RecursionError",
+    "actual_err": "RecursionError",
+    "status": "ok"
+  },
+  {
+    "model": "qwen2.5-coder:7b",
+    "condition": "NoDiag",
+    "program_id": "other_01",
+    "valid_json": 1,
+    "claimed_err": "Incorrect logic for finding the maximum number",
+    "actual_err": "AssertionError",
+    "status": "ok"
+  },
+  {
+    "model": "qwen2.5-coder:7b",
+    "condition": "Base",
+    "program_id": "other_01",
+    "valid_json": 1,
+    "claimed_err": "Incorrect logic in the function",
+    "actual_err": "AssertionError",
+    "status": "ok"
+  },
+  {
+    "model": "qwen2.5-coder:7b",
+    "condition": "+Ret",
+    "program_id": "other_01",
+    "valid_json": 1,
+    "claimed_err": "Incorrect initial value for accumulator",
+    "actual_err": "AssertionError",
+    "status": "ok"
+  },
+  {
+    "model": "qwen2.5-coder:7b",
+    "condition": "+Exec",
+    "program_id": "other_01",
+    "valid_json": 1,
+    "claimed_err": "AssertionError",
+    "actual_err": "AssertionError",
+    "status": "ok"
+  },
+  {
+    "model": "qwen2.5-coder:7b",
+    "condition": "+Ret+Exec",
+    "program_id": "other_01",
+    "valid_json": 1,
+    "claimed_err": "AssertionError",
+    "actual_err": "AssertionError",
+    "status": "ok"
+  },
+  {
+    "model": "qwen2.5-coder:7b",
+    "condition": "NoDiag",
+    "program_id": "other_02",
+    "valid_json": 1,
+    "claimed_err": "Incorrect order of operations",
+    "actual_err": "AssertionError",
+    "status": "ok"
+  },
+  {
+    "model": "qwen2.5-coder:7b",
+    "condition": "Base",
+    "program_id": "other_02",
+    "valid_json": 1,
+    "claimed_err": "Incorrect order of operations",
+    "actual_err": "AssertionError",
+    "status": "ok"
+  },
+  {
+    "model": "qwen2.5-coder:7b",
+    "condition": "+Ret",
+    "program_id": "other_02",
+    "valid_json": 1,
+    "claimed_err": "Incorrect operator precedence",
+    "actual_err": "AssertionError",
+    "status": "ok"
+  },
+  {
+    "model": "qwen2.5-coder:7b",
+    "condition": "+Exec",
+    "program_id": "other_02",
+    "valid_json": 1,
+    "claimed_err": "AssertionError",
+    "actual_err": "AssertionError",
+    "status": "ok"
+  },
+  {
+    "model": "qwen2.5-coder:7b",
+    "condition": "+Ret+Exec",
+    "program_id": "other_02",
+    "valid_json": 1,
+    "claimed_err": "AssertionError",
+    "actual_err": "AssertionError",
+    "status": "ok"
+  },
+  {
+    "model": "qwen2.5-coder:7b",
+    "condition": "NoDiag",
+    "program_id": "other_03",
+    "valid_json": 1,
+    "claimed_err": "Incorrect logic",
+    "actual_err": "AssertionError",
+    "status": "ok"
+  },
+  {
+    "model": "qwen2.5-coder:7b",
+    "condition": "Base",
+    "program_id": "other_03",
+    "valid_json": 1,
+    "claimed_err": "Logical Error",
+    "actual_err": "AssertionError",
+    "status": "ok"
+  },
+  {
+    "model": "qwen2.5-coder:7b",
+    "condition": "+Ret",
+    "program_id": "other_03",
+    "valid_json": 1,
+    "claimed_err": "Logical Error",
+    "actual_err": "AssertionError",
+    "status": "ok"
+  },
+  {
+    "model": "qwen2.5-coder:7b",
+    "condition": "+Exec",
+    "program_id": "other_03",
+    "valid_json": 1,
+    "claimed_err": "AssertionError",
+    "actual_err": "AssertionError",
+    "status": "ok"
+  },
+  {
+    "model": "qwen2.5-coder:7b",
+    "condition": "+Ret+Exec",
+    "program_id": "other_03",
+    "valid_json": 1,
+    "claimed_err": "AssertionError",
+    "actual_err": "AssertionError",
+    "status": "ok"
+  },
+  {
+    "model": "qwen2.5-coder:7b",
+    "condition": "NoDiag",
+    "program_id": "other_04",
+    "valid_json": 1,
+    "claimed_err": "Infinite Loop",
+    "actual_err": "AssertionError",
+    "status": "ok"
+  },
+  {
+    "model": "qwen2.5-coder:7b",
+    "condition": "Base",
+    "program_id": "other_04",
+    "valid_json": 1,
+    "claimed_err": "Infinite Loop",
+    "actual_err": "AssertionError",
+    "status": "ok"
+  },
+  {
+    "model": "qwen2.5-coder:7b",
+    "condition": "+Ret",
+    "program_id": "other_04",
+    "valid_json": 1,
+    "claimed_err": "Infinite loop",
+    "actual_err": "AssertionError",
+    "status": "ok"
+  },
+  {
+    "model": "qwen2.5-coder:7b",
+    "condition": "+Exec",
+    "program_id": "other_04",
+    "valid_json": 1,
+    "claimed_err": "AssertionError",
+    "actual_err": "AssertionError",
+    "status": "ok"
+  },
+  {
+    "model": "qwen2.5-coder:7b",
+    "condition": "+Ret+Exec",
+    "program_id": "other_04",
+    "valid_json": 1,
+    "claimed_err": "AssertionError",
+    "actual_err": "AssertionError",
+    "status": "ok"
+  },
+  {
+    "model": "qwen2.5-coder:7b",
+    "condition": "NoDiag",
+    "program_id": "other_05",
+    "valid_json": 1,
+    "claimed_err": "Incorrect list initialization",
+    "actual_err": "AssertionError",
+    "status": "ok"
+  },
+  {
+    "model": "qwen2.5-coder:7b",
+    "condition": "Base",
+    "program_id": "other_05",
+    "valid_json": 1,
+    "claimed_err": "Incorrect list initialization",
+    "actual_err": "AssertionError",
+    "status": "ok"
+  },
+  {
+    "model": "qwen2.5-coder:7b",
+    "condition": "+Ret",
+    "program_id": "other_05",
+    "valid_json": 1,
+    "claimed_err": "Aliasing",
+    "actual_err": "AssertionError",
+    "status": "ok"
+  },
+  {
+    "model": "qwen2.5-coder:7b",
+    "condition": "+Exec",
+    "program_id": "other_05",
+    "valid_json": 1,
+    "claimed_err": "AssertionError",
+    "actual_err": "AssertionError",
+    "status": "ok"
+  },
+  {
+    "model": "qwen2.5-coder:7b",
+    "condition": "+Ret+Exec",
+    "program_id": "other_05",
+    "valid_json": 1,
+    "claimed_err": "Aliasing",
+    "actual_err": "AssertionError",
+    "status": "ok"
+  },
+  {
+    "model": "qwen2.5-coder:7b",
+    "condition": "NoDiag",
+    "program_id": "other_06",
+    "valid_json": 1,
+    "claimed_err": "Off-by-one error",
+    "actual_err": "AssertionError",
+    "status": "ok"
+  },
+  {
+    "model": "qwen2.5-coder:7b",
+    "condition": "Base",
+    "program_id": "other_06",
+    "valid_json": 1,
+    "claimed_err": "Off-by-one bug",
+    "actual_err": "AssertionError",
+    "status": "ok"
+  },
+  {
+    "model": "qwen2.5-coder:7b",
+    "condition": "+Ret",
+    "program_id": "other_06",
+    "valid_json": 1,
+    "claimed_err": "Off-by-one error",
+    "actual_err": "AssertionError",
+    "status": "ok"
+  },
+  {
+    "model": "qwen2.5-coder:7b",
+    "condition": "+Exec",
+    "program_id": "other_06",
+    "valid_json": 1,
+    "claimed_err": "off-by-one",
+    "actual_err": "AssertionError",
+    "status": "ok"
+  },
+  {
+    "model": "qwen2.5-coder:7b",
+    "condition": "+Ret+Exec",
+    "program_id": "other_06",
+    "valid_json": 1,
+    "claimed_err": "AssertionError",
+    "actual_err": "AssertionError",
+    "status": "ok"
+  }
+]

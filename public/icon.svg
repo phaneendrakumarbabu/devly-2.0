@@ -1,0 +1,15 @@
+<svg width="64" height="64" viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <!-- Background rounded square with border -->
+  <rect x="6" y="6" width="50" height="50" rx="14" fill="#FFFFFF" stroke="#D1D5DB" stroke-width="1.2"/>
+  
+  <!-- Lowercase 'd' using SVG text for native crisp rendering -->
+  <text x="28" y="43" 
+        font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" 
+        font-size="38" 
+        font-weight="800" 
+        fill="#0F172A" 
+        text-anchor="middle">d</text>
+        
+  <!-- Purple/indigo dot overlapping bottom-right corner -->
+  <circle cx="50" cy="50" r="7" fill="#5842F4"/>
+</svg>

@@ -1,0 +1,19 @@
+name: devly-learning
+services:
+  postgres:
+    image: postgres:17.6-bookworm
+    environment:
+      POSTGRES_USER: devly
+      POSTGRES_DB: devly_demo
+      POSTGRES_PASSWORD: ${DEVLY_DEMO_PASSWORD:?Run npm run demo:db}
+    ports:
+      - "127.0.0.1:15439:5432"
+    volumes:
+      - data:/var/lib/postgresql/data
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U devly -d devly_demo"]
+      interval: 2s
+      timeout: 3s
+      retries: 20
+volumes:
+  data:

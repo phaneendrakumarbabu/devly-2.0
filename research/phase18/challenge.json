@@ -1,0 +1,4610 @@
+[
+  {
+    "template": 1,
+    "expr": "(x - 3) * 2",
+    "key": -44,
+    "x": -19,
+    "question": "When x is -19, compute (x - 3) * 2.",
+    "prior": null
+  },
+  {
+    "template": 2,
+    "expr": "(x - 3) * 2",
+    "key": -44,
+    "x": -19,
+    "question": "I changed x from 12 to -19. What is (x - 3) * 2?",
+    "prior": null
+  },
+  {
+    "template": 3,
+    "expr": "(x - 3) * 2",
+    "key": -44,
+    "x": -19,
+    "question": "Assume x = -19. Find the value of (x - 3) * 2.",
+    "prior": null
+  },
+  {
+    "template": 4,
+    "expr": "(x - 3) * 2",
+    "key": -44,
+    "x": -19,
+    "question": "Now set x to -19. What does it return?",
+    "prior": "Can you explain `(x - 3) * 2` for x = 7?"
+  },
+  {
+    "template": 5,
+    "expr": "(x - 3) * 2",
+    "key": -44,
+    "x": -19,
+    "question": "How would (x - 3) * 2 evaluate if x = -19?",
+    "prior": null
+  },
+  {
+    "template": 6,
+    "expr": "(x - 3) * 2",
+    "key": -44,
+    "x": -19,
+    "question": "If x = -19, evaluate `(x - 3) * 2` without running it.",
+    "prior": null
+  },
+  {
+    "template": 7,
+    "expr": "(x - 3) * 2",
+    "key": -44,
+    "x": -19,
+    "question": "What is (x - 3) * 2 if x = -19?",
+    "prior": null
+  },
+  {
+    "template": 8,
+    "expr": "(x - 3) * 2",
+    "key": -44,
+    "x": -19,
+    "question": "New input: x = -19. Please recalculate.",
+    "prior": "Calculate (x - 3) * 2 for x = 7."
+  },
+  {
+    "template": 1,
+    "expr": "x // 4",
+    "key": -5,
+    "x": -19,
+    "question": "When x is -19, compute x // 4.",
+    "prior": null
+  },
+  {
+    "template": 2,
+    "expr": "x // 4",
+    "key": -5,
+    "x": -19,
+    "question": "I changed x from 12 to -19. What is x // 4?",
+    "prior": null
+  },
+  {
+    "template": 3,
+    "expr": "x // 4",
+    "key": -5,
+    "x": -19,
+    "question": "Assume x = -19. Find the value of x // 4.",
+    "prior": null
+  },
+  {
+    "template": 4,
+    "expr": "x // 4",
+    "key": -5,
+    "x": -19,
+    "question": "Now set x to -19. What does it return?",
+    "prior": "Can you explain `x // 4` for x = 7?"
+  },
+  {
+    "template": 5,
+    "expr": "x // 4",
+    "key": -5,
+    "x": -19,
+    "question": "How would x // 4 evaluate if x = -19?",
+    "prior": null
+  },
+  {
+    "template": 6,
+    "expr": "x // 4",
+    "key": -5,
+    "x": -19,
+    "question": "If x = -19, evaluate `x // 4` without running it.",
+    "prior": null
+  },
+  {
+    "template": 7,
+    "expr": "x // 4",
+    "key": -5,
+    "x": -19,
+    "question": "What is x // 4 if x = -19?",
+    "prior": null
+  },
+  {
+    "template": 8,
+    "expr": "x // 4",
+    "key": -5,
+    "x": -19,
+    "question": "New input: x = -19. Please recalculate.",
+    "prior": "Calculate x // 4 for x = 7."
+  },
+  {
+    "template": 1,
+    "expr": "x % 5",
+    "key": 1,
+    "x": -19,
+    "question": "When x is -19, compute x % 5.",
+    "prior": null
+  },
+  {
+    "template": 2,
+    "expr": "x % 5",
+    "key": 1,
+    "x": -19,
+    "question": "I changed x from 12 to -19. What is x % 5?",
+    "prior": null
+  },
+  {
+    "template": 3,
+    "expr": "x % 5",
+    "key": 1,
+    "x": -19,
+    "question": "Assume x = -19. Find the value of x % 5.",
+    "prior": null
+  },
+  {
+    "template": 4,
+    "expr": "x % 5",
+    "key": 1,
+    "x": -19,
+    "question": "Now set x to -19. What does it return?",
+    "prior": "Can you explain `x % 5` for x = 7?"
+  },
+  {
+    "template": 5,
+    "expr": "x % 5",
+    "key": 1,
+    "x": -19,
+    "question": "How would x % 5 evaluate if x = -19?",
+    "prior": null
+  },
+  {
+    "template": 6,
+    "expr": "x % 5",
+    "key": 1,
+    "x": -19,
+    "question": "If x = -19, evaluate `x % 5` without running it.",
+    "prior": null
+  },
+  {
+    "template": 7,
+    "expr": "x % 5",
+    "key": 1,
+    "x": -19,
+    "question": "What is x % 5 if x = -19?",
+    "prior": null
+  },
+  {
+    "template": 8,
+    "expr": "x % 5",
+    "key": 1,
+    "x": -19,
+    "question": "New input: x = -19. Please recalculate.",
+    "prior": "Calculate x % 5 for x = 7."
+  },
+  {
+    "template": 1,
+    "expr": "-x if x < 0 else x",
+    "key": 19,
+    "x": -19,
+    "question": "When x is -19, compute -x if x < 0 else x.",
+    "prior": null
+  },
+  {
+    "template": 2,
+    "expr": "-x if x < 0 else x",
+    "key": 19,
+    "x": -19,
+    "question": "I changed x from 12 to -19. What is -x if x < 0 else x?",
+    "prior": null
+  },
+  {
+    "template": 3,
+    "expr": "-x if x < 0 else x",
+    "key": 19,
+    "x": -19,
+    "question": "Assume x = -19. Find the value of -x if x < 0 else x.",
+    "prior": null
+  },
+  {
+    "template": 4,
+    "expr": "-x if x < 0 else x",
+    "key": 19,
+    "x": -19,
+    "question": "Now set x to -19. What does it return?",
+    "prior": "Can you explain `-x if x < 0 else x` for x = 7?"
+  },
+  {
+    "template": 5,
+    "expr": "-x if x < 0 else x",
+    "key": 19,
+    "x": -19,
+    "question": "How would -x if x < 0 else x evaluate if x = -19?",
+    "prior": null
+  },
+  {
+    "template": 6,
+    "expr": "-x if x < 0 else x",
+    "key": 19,
+    "x": -19,
+    "question": "If x = -19, evaluate `-x if x < 0 else x` without running it.",
+    "prior": null
+  },
+  {
+    "template": 7,
+    "expr": "-x if x < 0 else x",
+    "key": 19,
+    "x": -19,
+    "question": "What is -x if x < 0 else x if x = -19?",
+    "prior": null
+  },
+  {
+    "template": 8,
+    "expr": "-x if x < 0 else x",
+    "key": 19,
+    "x": -19,
+    "question": "New input: x = -19. Please recalculate.",
+    "prior": "Calculate -x if x < 0 else x for x = 7."
+  },
+  {
+    "template": 1,
+    "expr": "len(range(-5,x,2))",
+    "key": 0,
+    "x": -19,
+    "question": "When x is -19, compute len(range(-5,x,2)).",
+    "prior": null
+  },
+  {
+    "template": 2,
+    "expr": "len(range(-5,x,2))",
+    "key": 0,
+    "x": -19,
+    "question": "I changed x from 12 to -19. What is len(range(-5,x,2))?",
+    "prior": null
+  },
+  {
+    "template": 3,
+    "expr": "len(range(-5,x,2))",
+    "key": 0,
+    "x": -19,
+    "question": "Assume x = -19. Find the value of len(range(-5,x,2)).",
+    "prior": null
+  },
+  {
+    "template": 4,
+    "expr": "len(range(-5,x,2))",
+    "key": 0,
+    "x": -19,
+    "question": "Now set x to -19. What does it return?",
+    "prior": "Can you explain `len(range(-5,x,2))` for x = 7?"
+  },
+  {
+    "template": 5,
+    "expr": "len(range(-5,x,2))",
+    "key": 0,
+    "x": -19,
+    "question": "How would len(range(-5,x,2)) evaluate if x = -19?",
+    "prior": null
+  },
+  {
+    "template": 6,
+    "expr": "len(range(-5,x,2))",
+    "key": 0,
+    "x": -19,
+    "question": "If x = -19, evaluate `len(range(-5,x,2))` without running it.",
+    "prior": null
+  },
+  {
+    "template": 7,
+    "expr": "len(range(-5,x,2))",
+    "key": 0,
+    "x": -19,
+    "question": "What is len(range(-5,x,2)) if x = -19?",
+    "prior": null
+  },
+  {
+    "template": 8,
+    "expr": "len(range(-5,x,2))",
+    "key": 0,
+    "x": -19,
+    "question": "New input: x = -19. Please recalculate.",
+    "prior": "Calculate len(range(-5,x,2)) for x = 7."
+  },
+  {
+    "template": 1,
+    "expr": "sum(range(x,0,-1))",
+    "key": 0,
+    "x": -19,
+    "question": "When x is -19, compute sum(range(x,0,-1)).",
+    "prior": null
+  },
+  {
+    "template": 2,
+    "expr": "sum(range(x,0,-1))",
+    "key": 0,
+    "x": -19,
+    "question": "I changed x from 12 to -19. What is sum(range(x,0,-1))?",
+    "prior": null
+  },
+  {
+    "template": 3,
+    "expr": "sum(range(x,0,-1))",
+    "key": 0,
+    "x": -19,
+    "question": "Assume x = -19. Find the value of sum(range(x,0,-1)).",
+    "prior": null
+  },
+  {
+    "template": 4,
+    "expr": "sum(range(x,0,-1))",
+    "key": 0,
+    "x": -19,
+    "question": "Now set x to -19. What does it return?",
+    "prior": "Can you explain `sum(range(x,0,-1))` for x = 7?"
+  },
+  {
+    "template": 5,
+    "expr": "sum(range(x,0,-1))",
+    "key": 0,
+    "x": -19,
+    "question": "How would sum(range(x,0,-1)) evaluate if x = -19?",
+    "prior": null
+  },
+  {
+    "template": 6,
+    "expr": "sum(range(x,0,-1))",
+    "key": 0,
+    "x": -19,
+    "question": "If x = -19, evaluate `sum(range(x,0,-1))` without running it.",
+    "prior": null
+  },
+  {
+    "template": 7,
+    "expr": "sum(range(x,0,-1))",
+    "key": 0,
+    "x": -19,
+    "question": "What is sum(range(x,0,-1)) if x = -19?",
+    "prior": null
+  },
+  {
+    "template": 8,
+    "expr": "sum(range(x,0,-1))",
+    "key": 0,
+    "x": -19,
+    "question": "New input: x = -19. Please recalculate.",
+    "prior": "Calculate sum(range(x,0,-1)) for x = 7."
+  },
+  {
+    "template": 1,
+    "expr": "[3,8,13][x % 3]",
+    "key": 13,
+    "x": -19,
+    "question": "When x is -19, compute [3,8,13][x % 3].",
+    "prior": null
+  },
+  {
+    "template": 2,
+    "expr": "[3,8,13][x % 3]",
+    "key": 13,
+    "x": -19,
+    "question": "I changed x from 12 to -19. What is [3,8,13][x % 3]?",
+    "prior": null
+  },
+  {
+    "template": 3,
+    "expr": "[3,8,13][x % 3]",
+    "key": 13,
+    "x": -19,
+    "question": "Assume x = -19. Find the value of [3,8,13][x % 3].",
+    "prior": null
+  },
+  {
+    "template": 4,
+    "expr": "[3,8,13][x % 3]",
+    "key": 13,
+    "x": -19,
+    "question": "Now set x to -19. What does it return?",
+    "prior": "Can you explain `[3,8,13][x % 3]` for x = 7?"
+  },
+  {
+    "template": 5,
+    "expr": "[3,8,13][x % 3]",
+    "key": 13,
+    "x": -19,
+    "question": "How would [3,8,13][x % 3] evaluate if x = -19?",
+    "prior": null
+  },
+  {
+    "template": 6,
+    "expr": "[3,8,13][x % 3]",
+    "key": 13,
+    "x": -19,
+    "question": "If x = -19, evaluate `[3,8,13][x % 3]` without running it.",
+    "prior": null
+  },
+  {
+    "template": 7,
+    "expr": "[3,8,13][x % 3]",
+    "key": 13,
+    "x": -19,
+    "question": "What is [3,8,13][x % 3] if x = -19?",
+    "prior": null
+  },
+  {
+    "template": 8,
+    "expr": "[3,8,13][x % 3]",
+    "key": 13,
+    "x": -19,
+    "question": "New input: x = -19. Please recalculate.",
+    "prior": "Calculate [3,8,13][x % 3] for x = 7."
+  },
+  {
+    "template": 1,
+    "expr": "[x+1,x-1][-1]",
+    "key": -20,
+    "x": -19,
+    "question": "When x is -19, compute [x+1,x-1][-1].",
+    "prior": null
+  },
+  {
+    "template": 2,
+    "expr": "[x+1,x-1][-1]",
+    "key": -20,
+    "x": -19,
+    "question": "I changed x from 12 to -19. What is [x+1,x-1][-1]?",
+    "prior": null
+  },
+  {
+    "template": 3,
+    "expr": "[x+1,x-1][-1]",
+    "key": -20,
+    "x": -19,
+    "question": "Assume x = -19. Find the value of [x+1,x-1][-1].",
+    "prior": null
+  },
+  {
+    "template": 4,
+    "expr": "[x+1,x-1][-1]",
+    "key": -20,
+    "x": -19,
+    "question": "Now set x to -19. What does it return?",
+    "prior": "Can you explain `[x+1,x-1][-1]` for x = 7?"
+  },
+  {
+    "template": 5,
+    "expr": "[x+1,x-1][-1]",
+    "key": -20,
+    "x": -19,
+    "question": "How would [x+1,x-1][-1] evaluate if x = -19?",
+    "prior": null
+  },
+  {
+    "template": 6,
+    "expr": "[x+1,x-1][-1]",
+    "key": -20,
+    "x": -19,
+    "question": "If x = -19, evaluate `[x+1,x-1][-1]` without running it.",
+    "prior": null
+  },
+  {
+    "template": 7,
+    "expr": "[x+1,x-1][-1]",
+    "key": -20,
+    "x": -19,
+    "question": "What is [x+1,x-1][-1] if x = -19?",
+    "prior": null
+  },
+  {
+    "template": 8,
+    "expr": "[x+1,x-1][-1]",
+    "key": -20,
+    "x": -19,
+    "question": "New input: x = -19. Please recalculate.",
+    "prior": "Calculate [x+1,x-1][-1] for x = 7."
+  },
+  {
+    "template": 1,
+    "expr": "(x - 3) * 2",
+    "key": -36,
+    "x": -15,
+    "question": "When x is -15, compute (x - 3) * 2.",
+    "prior": null
+  },
+  {
+    "template": 2,
+    "expr": "(x - 3) * 2",
+    "key": -36,
+    "x": -15,
+    "question": "I changed x from 12 to -15. What is (x - 3) * 2?",
+    "prior": null
+  },
+  {
+    "template": 3,
+    "expr": "(x - 3) * 2",
+    "key": -36,
+    "x": -15,
+    "question": "Assume x = -15. Find the value of (x - 3) * 2.",
+    "prior": null
+  },
+  {
+    "template": 4,
+    "expr": "(x - 3) * 2",
+    "key": -36,
+    "x": -15,
+    "question": "Now set x to -15. What does it return?",
+    "prior": "Can you explain `(x - 3) * 2` for x = 7?"
+  },
+  {
+    "template": 5,
+    "expr": "(x - 3) * 2",
+    "key": -36,
+    "x": -15,
+    "question": "How would (x - 3) * 2 evaluate if x = -15?",
+    "prior": null
+  },
+  {
+    "template": 6,
+    "expr": "(x - 3) * 2",
+    "key": -36,
+    "x": -15,
+    "question": "If x = -15, evaluate `(x - 3) * 2` without running it.",
+    "prior": null
+  },
+  {
+    "template": 7,
+    "expr": "(x - 3) * 2",
+    "key": -36,
+    "x": -15,
+    "question": "What is (x - 3) * 2 if x = -15?",
+    "prior": null
+  },
+  {
+    "template": 8,
+    "expr": "(x - 3) * 2",
+    "key": -36,
+    "x": -15,
+    "question": "New input: x = -15. Please recalculate.",
+    "prior": "Calculate (x - 3) * 2 for x = 7."
+  },
+  {
+    "template": 1,
+    "expr": "x // 4",
+    "key": -4,
+    "x": -15,
+    "question": "When x is -15, compute x // 4.",
+    "prior": null
+  },
+  {
+    "template": 2,
+    "expr": "x // 4",
+    "key": -4,
+    "x": -15,
+    "question": "I changed x from 12 to -15. What is x // 4?",
+    "prior": null
+  },
+  {
+    "template": 3,
+    "expr": "x // 4",
+    "key": -4,
+    "x": -15,
+    "question": "Assume x = -15. Find the value of x // 4.",
+    "prior": null
+  },
+  {
+    "template": 4,
+    "expr": "x // 4",
+    "key": -4,
+    "x": -15,
+    "question": "Now set x to -15. What does it return?",
+    "prior": "Can you explain `x // 4` for x = 7?"
+  },
+  {
+    "template": 5,
+    "expr": "x // 4",
+    "key": -4,
+    "x": -15,
+    "question": "How would x // 4 evaluate if x = -15?",
+    "prior": null
+  },
+  {
+    "template": 6,
+    "expr": "x // 4",
+    "key": -4,
+    "x": -15,
+    "question": "If x = -15, evaluate `x // 4` without running it.",
+    "prior": null
+  },
+  {
+    "template": 7,
+    "expr": "x // 4",
+    "key": -4,
+    "x": -15,
+    "question": "What is x // 4 if x = -15?",
+    "prior": null
+  },
+  {
+    "template": 8,
+    "expr": "x // 4",
+    "key": -4,
+    "x": -15,
+    "question": "New input: x = -15. Please recalculate.",
+    "prior": "Calculate x // 4 for x = 7."
+  },
+  {
+    "template": 1,
+    "expr": "x % 5",
+    "key": 0,
+    "x": -15,
+    "question": "When x is -15, compute x % 5.",
+    "prior": null
+  },
+  {
+    "template": 2,
+    "expr": "x % 5",
+    "key": 0,
+    "x": -15,
+    "question": "I changed x from 12 to -15. What is x % 5?",
+    "prior": null
+  },
+  {
+    "template": 3,
+    "expr": "x % 5",
+    "key": 0,
+    "x": -15,
+    "question": "Assume x = -15. Find the value of x % 5.",
+    "prior": null
+  },
+  {
+    "template": 4,
+    "expr": "x % 5",
+    "key": 0,
+    "x": -15,
+    "question": "Now set x to -15. What does it return?",
+    "prior": "Can you explain `x % 5` for x = 7?"
+  },
+  {
+    "template": 5,
+    "expr": "x % 5",
+    "key": 0,
+    "x": -15,
+    "question": "How would x % 5 evaluate if x = -15?",
+    "prior": null
+  },
+  {
+    "template": 6,
+    "expr": "x % 5",
+    "key": 0,
+    "x": -15,
+    "question": "If x = -15, evaluate `x % 5` without running it.",
+    "prior": null
+  },
+  {
+    "template": 7,
+    "expr": "x % 5",
+    "key": 0,
+    "x": -15,
+    "question": "What is x % 5 if x = -15?",
+    "prior": null
+  },
+  {
+    "template": 8,
+    "expr": "x % 5",
+    "key": 0,
+    "x": -15,
+    "question": "New input: x = -15. Please recalculate.",
+    "prior": "Calculate x % 5 for x = 7."
+  },
+  {
+    "template": 1,
+    "expr": "-x if x < 0 else x",
+    "key": 15,
+    "x": -15,
+    "question": "When x is -15, compute -x if x < 0 else x.",
+    "prior": null
+  },
+  {
+    "template": 2,
+    "expr": "-x if x < 0 else x",
+    "key": 15,
+    "x": -15,
+    "question": "I changed x from 12 to -15. What is -x if x < 0 else x?",
+    "prior": null
+  },
+  {
+    "template": 3,
+    "expr": "-x if x < 0 else x",
+    "key": 15,
+    "x": -15,
+    "question": "Assume x = -15. Find the value of -x if x < 0 else x.",
+    "prior": null
+  },
+  {
+    "template": 4,
+    "expr": "-x if x < 0 else x",
+    "key": 15,
+    "x": -15,
+    "question": "Now set x to -15. What does it return?",
+    "prior": "Can you explain `-x if x < 0 else x` for x = 7?"
+  },
+  {
+    "template": 5,
+    "expr": "-x if x < 0 else x",
+    "key": 15,
+    "x": -15,
+    "question": "How would -x if x < 0 else x evaluate if x = -15?",
+    "prior": null
+  },
+  {
+    "template": 6,
+    "expr": "-x if x < 0 else x",
+    "key": 15,
+    "x": -15,
+    "question": "If x = -15, evaluate `-x if x < 0 else x` without running it.",
+    "prior": null
+  },
+  {
+    "template": 7,
+    "expr": "-x if x < 0 else x",
+    "key": 15,
+    "x": -15,
+    "question": "What is -x if x < 0 else x if x = -15?",
+    "prior": null
+  },
+  {
+    "template": 8,
+    "expr": "-x if x < 0 else x",
+    "key": 15,
+    "x": -15,
+    "question": "New input: x = -15. Please recalculate.",
+    "prior": "Calculate -x if x < 0 else x for x = 7."
+  },
+  {
+    "template": 1,
+    "expr": "len(range(-5,x,2))",
+    "key": 0,
+    "x": -15,
+    "question": "When x is -15, compute len(range(-5,x,2)).",
+    "prior": null
+  },
+  {
+    "template": 2,
+    "expr": "len(range(-5,x,2))",
+    "key": 0,
+    "x": -15,
+    "question": "I changed x from 12 to -15. What is len(range(-5,x,2))?",
+    "prior": null
+  },
+  {
+    "template": 3,
+    "expr": "len(range(-5,x,2))",
+    "key": 0,
+    "x": -15,
+    "question": "Assume x = -15. Find the value of len(range(-5,x,2)).",
+    "prior": null
+  },
+  {
+    "template": 4,
+    "expr": "len(range(-5,x,2))",
+    "key": 0,
+    "x": -15,
+    "question": "Now set x to -15. What does it return?",
+    "prior": "Can you explain `len(range(-5,x,2))` for x = 7?"
+  },
+  {
+    "template": 5,
+    "expr": "len(range(-5,x,2))",
+    "key": 0,
+    "x": -15,
+    "question": "How would len(range(-5,x,2)) evaluate if x = -15?",
+    "prior": null
+  },
+  {
+    "template": 6,
+    "expr": "len(range(-5,x,2))",
+    "key": 0,
+    "x": -15,
+    "question": "If x = -15, evaluate `len(range(-5,x,2))` without running it.",
+    "prior": null
+  },
+  {
+    "template": 7,
+    "expr": "len(range(-5,x,2))",
+    "key": 0,
+    "x": -15,
+    "question": "What is len(range(-5,x,2)) if x = -15?",
+    "prior": null
+  },
+  {
+    "template": 8,
+    "expr": "len(range(-5,x,2))",
+    "key": 0,
+    "x": -15,
+    "question": "New input: x = -15. Please recalculate.",
+    "prior": "Calculate len(range(-5,x,2)) for x = 7."
+  },
+  {
+    "template": 1,
+    "expr": "sum(range(x,0,-1))",
+    "key": 0,
+    "x": -15,
+    "question": "When x is -15, compute sum(range(x,0,-1)).",
+    "prior": null
+  },
+  {
+    "template": 2,
+    "expr": "sum(range(x,0,-1))",
+    "key": 0,
+    "x": -15,
+    "question": "I changed x from 12 to -15. What is sum(range(x,0,-1))?",
+    "prior": null
+  },
+  {
+    "template": 3,
+    "expr": "sum(range(x,0,-1))",
+    "key": 0,
+    "x": -15,
+    "question": "Assume x = -15. Find the value of sum(range(x,0,-1)).",
+    "prior": null
+  },
+  {
+    "template": 4,
+    "expr": "sum(range(x,0,-1))",
+    "key": 0,
+    "x": -15,
+    "question": "Now set x to -15. What does it return?",
+    "prior": "Can you explain `sum(range(x,0,-1))` for x = 7?"
+  },
+  {
+    "template": 5,
+    "expr": "sum(range(x,0,-1))",
+    "key": 0,
+    "x": -15,
+    "question": "How would sum(range(x,0,-1)) evaluate if x = -15?",
+    "prior": null
+  },
+  {
+    "template": 6,
+    "expr": "sum(range(x,0,-1))",
+    "key": 0,
+    "x": -15,
+    "question": "If x = -15, evaluate `sum(range(x,0,-1))` without running it.",
+    "prior": null
+  },
+  {
+    "template": 7,
+    "expr": "sum(range(x,0,-1))",
+    "key": 0,
+    "x": -15,
+    "question": "What is sum(range(x,0,-1)) if x = -15?",
+    "prior": null
+  },
+  {
+    "template": 8,
+    "expr": "sum(range(x,0,-1))",
+    "key": 0,
+    "x": -15,
+    "question": "New input: x = -15. Please recalculate.",
+    "prior": "Calculate sum(range(x,0,-1)) for x = 7."
+  },
+  {
+    "template": 1,
+    "expr": "[3,8,13][x % 3]",
+    "key": 3,
+    "x": -15,
+    "question": "When x is -15, compute [3,8,13][x % 3].",
+    "prior": null
+  },
+  {
+    "template": 2,
+    "expr": "[3,8,13][x % 3]",
+    "key": 3,
+    "x": -15,
+    "question": "I changed x from 12 to -15. What is [3,8,13][x % 3]?",
+    "prior": null
+  },
+  {
+    "template": 3,
+    "expr": "[3,8,13][x % 3]",
+    "key": 3,
+    "x": -15,
+    "question": "Assume x = -15. Find the value of [3,8,13][x % 3].",
+    "prior": null
+  },
+  {
+    "template": 4,
+    "expr": "[3,8,13][x % 3]",
+    "key": 3,
+    "x": -15,
+    "question": "Now set x to -15. What does it return?",
+    "prior": "Can you explain `[3,8,13][x % 3]` for x = 7?"
+  },
+  {
+    "template": 5,
+    "expr": "[3,8,13][x % 3]",
+    "key": 3,
+    "x": -15,
+    "question": "How would [3,8,13][x % 3] evaluate if x = -15?",
+    "prior": null
+  },
+  {
+    "template": 6,
+    "expr": "[3,8,13][x % 3]",
+    "key": 3,
+    "x": -15,
+    "question": "If x = -15, evaluate `[3,8,13][x % 3]` without running it.",
+    "prior": null
+  },
+  {
+    "template": 7,
+    "expr": "[3,8,13][x % 3]",
+    "key": 3,
+    "x": -15,
+    "question": "What is [3,8,13][x % 3] if x = -15?",
+    "prior": null
+  },
+  {
+    "template": 8,
+    "expr": "[3,8,13][x % 3]",
+    "key": 3,
+    "x": -15,
+    "question": "New input: x = -15. Please recalculate.",
+    "prior": "Calculate [3,8,13][x % 3] for x = 7."
+  },
+  {
+    "template": 1,
+    "expr": "[x+1,x-1][-1]",
+    "key": -16,
+    "x": -15,
+    "question": "When x is -15, compute [x+1,x-1][-1].",
+    "prior": null
+  },
+  {
+    "template": 2,
+    "expr": "[x+1,x-1][-1]",
+    "key": -16,
+    "x": -15,
+    "question": "I changed x from 12 to -15. What is [x+1,x-1][-1]?",
+    "prior": null
+  },
+  {
+    "template": 3,
+    "expr": "[x+1,x-1][-1]",
+    "key": -16,
+    "x": -15,
+    "question": "Assume x = -15. Find the value of [x+1,x-1][-1].",
+    "prior": null
+  },
+  {
+    "template": 4,
+    "expr": "[x+1,x-1][-1]",
+    "key": -16,
+    "x": -15,
+    "question": "Now set x to -15. What does it return?",
+    "prior": "Can you explain `[x+1,x-1][-1]` for x = 7?"
+  },
+  {
+    "template": 5,
+    "expr": "[x+1,x-1][-1]",
+    "key": -16,
+    "x": -15,
+    "question": "How would [x+1,x-1][-1] evaluate if x = -15?",
+    "prior": null
+  },
+  {
+    "template": 6,
+    "expr": "[x+1,x-1][-1]",
+    "key": -16,
+    "x": -15,
+    "question": "If x = -15, evaluate `[x+1,x-1][-1]` without running it.",
+    "prior": null
+  },
+  {
+    "template": 7,
+    "expr": "[x+1,x-1][-1]",
+    "key": -16,
+    "x": -15,
+    "question": "What is [x+1,x-1][-1] if x = -15?",
+    "prior": null
+  },
+  {
+    "template": 8,
+    "expr": "[x+1,x-1][-1]",
+    "key": -16,
+    "x": -15,
+    "question": "New input: x = -15. Please recalculate.",
+    "prior": "Calculate [x+1,x-1][-1] for x = 7."
+  },
+  {
+    "template": 1,
+    "expr": "(x - 3) * 2",
+    "key": -30,
+    "x": -12,
+    "question": "When x is -12, compute (x - 3) * 2.",
+    "prior": null
+  },
+  {
+    "template": 2,
+    "expr": "(x - 3) * 2",
+    "key": -30,
+    "x": -12,
+    "question": "I changed x from 12 to -12. What is (x - 3) * 2?",
+    "prior": null
+  },
+  {
+    "template": 3,
+    "expr": "(x - 3) * 2",
+    "key": -30,
+    "x": -12,
+    "question": "Assume x = -12. Find the value of (x - 3) * 2.",
+    "prior": null
+  },
+  {
+    "template": 4,
+    "expr": "(x - 3) * 2",
+    "key": -30,
+    "x": -12,
+    "question": "Now set x to -12. What does it return?",
+    "prior": "Can you explain `(x - 3) * 2` for x = 7?"
+  },
+  {
+    "template": 5,
+    "expr": "(x - 3) * 2",
+    "key": -30,
+    "x": -12,
+    "question": "How would (x - 3) * 2 evaluate if x = -12?",
+    "prior": null
+  },
+  {
+    "template": 6,
+    "expr": "(x - 3) * 2",
+    "key": -30,
+    "x": -12,
+    "question": "If x = -12, evaluate `(x - 3) * 2` without running it.",
+    "prior": null
+  },
+  {
+    "template": 7,
+    "expr": "(x - 3) * 2",
+    "key": -30,
+    "x": -12,
+    "question": "What is (x - 3) * 2 if x = -12?",
+    "prior": null
+  },
+  {
+    "template": 8,
+    "expr": "(x - 3) * 2",
+    "key": -30,
+    "x": -12,
+    "question": "New input: x = -12. Please recalculate.",
+    "prior": "Calculate (x - 3) * 2 for x = 7."
+  },
+  {
+    "template": 1,
+    "expr": "x // 4",
+    "key": -3,
+    "x": -12,
+    "question": "When x is -12, compute x // 4.",
+    "prior": null
+  },
+  {
+    "template": 2,
+    "expr": "x // 4",
+    "key": -3,
+    "x": -12,
+    "question": "I changed x from 12 to -12. What is x // 4?",
+    "prior": null
+  },
+  {
+    "template": 3,
+    "expr": "x // 4",
+    "key": -3,
+    "x": -12,
+    "question": "Assume x = -12. Find the value of x // 4.",
+    "prior": null
+  },
+  {
+    "template": 4,
+    "expr": "x // 4",
+    "key": -3,
+    "x": -12,
+    "question": "Now set x to -12. What does it return?",
+    "prior": "Can you explain `x // 4` for x = 7?"
+  },
+  {
+    "template": 5,
+    "expr": "x // 4",
+    "key": -3,
+    "x": -12,
+    "question": "How would x // 4 evaluate if x = -12?",
+    "prior": null
+  },
+  {
+    "template": 6,
+    "expr": "x // 4",
+    "key": -3,
+    "x": -12,
+    "question": "If x = -12, evaluate `x // 4` without running it.",
+    "prior": null
+  },
+  {
+    "template": 7,
+    "expr": "x // 4",
+    "key": -3,
+    "x": -12,
+    "question": "What is x // 4 if x = -12?",
+    "prior": null
+  },
+  {
+    "template": 8,
+    "expr": "x // 4",
+    "key": -3,
+    "x": -12,
+    "question": "New input: x = -12. Please recalculate.",
+    "prior": "Calculate x // 4 for x = 7."
+  },
+  {
+    "template": 1,
+    "expr": "x % 5",
+    "key": 3,
+    "x": -12,
+    "question": "When x is -12, compute x % 5.",
+    "prior": null
+  },
+  {
+    "template": 2,
+    "expr": "x % 5",
+    "key": 3,
+    "x": -12,
+    "question": "I changed x from 12 to -12. What is x % 5?",
+    "prior": null
+  },
+  {
+    "template": 3,
+    "expr": "x % 5",
+    "key": 3,
+    "x": -12,
+    "question": "Assume x = -12. Find the value of x % 5.",
+    "prior": null
+  },
+  {
+    "template": 4,
+    "expr": "x % 5",
+    "key": 3,
+    "x": -12,
+    "question": "Now set x to -12. What does it return?",
+    "prior": "Can you explain `x % 5` for x = 7?"
+  },
+  {
+    "template": 5,
+    "expr": "x % 5",
+    "key": 3,
+    "x": -12,
+    "question": "How would x % 5 evaluate if x = -12?",
+    "prior": null
+  },
+  {
+    "template": 6,
+    "expr": "x % 5",
+    "key": 3,
+    "x": -12,
+    "question": "If x = -12, evaluate `x % 5` without running it.",
+    "prior": null
+  },
+  {
+    "template": 7,
+    "expr": "x % 5",
+    "key": 3,
+    "x": -12,
+    "question": "What is x % 5 if x = -12?",
+    "prior": null
+  },
+  {
+    "template": 8,
+    "expr": "x % 5",
+    "key": 3,
+    "x": -12,
+    "question": "New input: x = -12. Please recalculate.",
+    "prior": "Calculate x % 5 for x = 7."
+  },
+  {
+    "template": 1,
+    "expr": "-x if x < 0 else x",
+    "key": 12,
+    "x": -12,
+    "question": "When x is -12, compute -x if x < 0 else x.",
+    "prior": null
+  },
+  {
+    "template": 2,
+    "expr": "-x if x < 0 else x",
+    "key": 12,
+    "x": -12,
+    "question": "I changed x from 12 to -12. What is -x if x < 0 else x?",
+    "prior": null
+  },
+  {
+    "template": 3,
+    "expr": "-x if x < 0 else x",
+    "key": 12,
+    "x": -12,
+    "question": "Assume x = -12. Find the value of -x if x < 0 else x.",
+    "prior": null
+  },
+  {
+    "template": 4,
+    "expr": "-x if x < 0 else x",
+    "key": 12,
+    "x": -12,
+    "question": "Now set x to -12. What does it return?",
+    "prior": "Can you explain `-x if x < 0 else x` for x = 7?"
+  },
+  {
+    "template": 5,
+    "expr": "-x if x < 0 else x",
+    "key": 12,
+    "x": -12,
+    "question": "How would -x if x < 0 else x evaluate if x = -12?",
+    "prior": null
+  },
+  {
+    "template": 6,
+    "expr": "-x if x < 0 else x",
+    "key": 12,
+    "x": -12,
+    "question": "If x = -12, evaluate `-x if x < 0 else x` without running it.",
+    "prior": null
+  },
+  {
+    "template": 7,
+    "expr": "-x if x < 0 else x",
+    "key": 12,
+    "x": -12,
+    "question": "What is -x if x < 0 else x if x = -12?",
+    "prior": null
+  },
+  {
+    "template": 8,
+    "expr": "-x if x < 0 else x",
+    "key": 12,
+    "x": -12,
+    "question": "New input: x = -12. Please recalculate.",
+    "prior": "Calculate -x if x < 0 else x for x = 7."
+  },
+  {
+    "template": 1,
+    "expr": "len(range(-5,x,2))",
+    "key": 0,
+    "x": -12,
+    "question": "When x is -12, compute len(range(-5,x,2)).",
+    "prior": null
+  },
+  {
+    "template": 2,
+    "expr": "len(range(-5,x,2))",
+    "key": 0,
+    "x": -12,
+    "question": "I changed x from 12 to -12. What is len(range(-5,x,2))?",
+    "prior": null
+  },
+  {
+    "template": 3,
+    "expr": "len(range(-5,x,2))",
+    "key": 0,
+    "x": -12,
+    "question": "Assume x = -12. Find the value of len(range(-5,x,2)).",
+    "prior": null
+  },
+  {
+    "template": 4,
+    "expr": "len(range(-5,x,2))",
+    "key": 0,
+    "x": -12,
+    "question": "Now set x to -12. What does it return?",
+    "prior": "Can you explain `len(range(-5,x,2))` for x = 7?"
+  },
+  {
+    "template": 5,
+    "expr": "len(range(-5,x,2))",
+    "key": 0,
+    "x": -12,
+    "question": "How would len(range(-5,x,2)) evaluate if x = -12?",
+    "prior": null
+  },
+  {
+    "template": 6,
+    "expr": "len(range(-5,x,2))",
+    "key": 0,
+    "x": -12,
+    "question": "If x = -12, evaluate `len(range(-5,x,2))` without running it.",
+    "prior": null
+  },
+  {
+    "template": 7,
+    "expr": "len(range(-5,x,2))",
+    "key": 0,
+    "x": -12,
+    "question": "What is len(range(-5,x,2)) if x = -12?",
+    "prior": null
+  },
+  {
+    "template": 8,
+    "expr": "len(range(-5,x,2))",
+    "key": 0,
+    "x": -12,
+    "question": "New input: x = -12. Please recalculate.",
+    "prior": "Calculate len(range(-5,x,2)) for x = 7."
+  },
+  {
+    "template": 1,
+    "expr": "sum(range(x,0,-1))",
+    "key": 0,
+    "x": -12,
+    "question": "When x is -12, compute sum(range(x,0,-1)).",
+    "prior": null
+  },
+  {
+    "template": 2,
+    "expr": "sum(range(x,0,-1))",
+    "key": 0,
+    "x": -12,
+    "question": "I changed x from 12 to -12. What is sum(range(x,0,-1))?",
+    "prior": null
+  },
+  {
+    "template": 3,
+    "expr": "sum(range(x,0,-1))",
+    "key": 0,
+    "x": -12,
+    "question": "Assume x = -12. Find the value of sum(range(x,0,-1)).",
+    "prior": null
+  },
+  {
+    "template": 4,
+    "expr": "sum(range(x,0,-1))",
+    "key": 0,
+    "x": -12,
+    "question": "Now set x to -12. What does it return?",
+    "prior": "Can you explain `sum(range(x,0,-1))` for x = 7?"
+  },
+  {
+    "template": 5,
+    "expr": "sum(range(x,0,-1))",
+    "key": 0,
+    "x": -12,
+    "question": "How would sum(range(x,0,-1)) evaluate if x = -12?",
+    "prior": null
+  },
+  {
+    "template": 6,
+    "expr": "sum(range(x,0,-1))",
+    "key": 0,
+    "x": -12,
+    "question": "If x = -12, evaluate `sum(range(x,0,-1))` without running it.",
+    "prior": null
+  },
+  {
+    "template": 7,
+    "expr": "sum(range(x,0,-1))",
+    "key": 0,
+    "x": -12,
+    "question": "What is sum(range(x,0,-1)) if x = -12?",
+    "prior": null
+  },
+  {
+    "template": 8,
+    "expr": "sum(range(x,0,-1))",
+    "key": 0,
+    "x": -12,
+    "question": "New input: x = -12. Please recalculate.",
+    "prior": "Calculate sum(range(x,0,-1)) for x = 7."
+  },
+  {
+    "template": 1,
+    "expr": "[3,8,13][x % 3]",
+    "key": 3,
+    "x": -12,
+    "question": "When x is -12, compute [3,8,13][x % 3].",
+    "prior": null
+  },
+  {
+    "template": 2,
+    "expr": "[3,8,13][x % 3]",
+    "key": 3,
+    "x": -12,
+    "question": "I changed x from 12 to -12. What is [3,8,13][x % 3]?",
+    "prior": null
+  },
+  {
+    "template": 3,
+    "expr": "[3,8,13][x % 3]",
+    "key": 3,
+    "x": -12,
+    "question": "Assume x = -12. Find the value of [3,8,13][x % 3].",
+    "prior": null
+  },
+  {
+    "template": 4,
+    "expr": "[3,8,13][x % 3]",
+    "key": 3,
+    "x": -12,
+    "question": "Now set x to -12. What does it return?",
+    "prior": "Can you explain `[3,8,13][x % 3]` for x = 7?"
+  },
+  {
+    "template": 5,
+    "expr": "[3,8,13][x % 3]",
+    "key": 3,
+    "x": -12,
+    "question": "How would [3,8,13][x % 3] evaluate if x = -12?",
+    "prior": null
+  },
+  {
+    "template": 6,
+    "expr": "[3,8,13][x % 3]",
+    "key": 3,
+    "x": -12,
+    "question": "If x = -12, evaluate `[3,8,13][x % 3]` without running it.",
+    "prior": null
+  },
+  {
+    "template": 7,
+    "expr": "[3,8,13][x % 3]",
+    "key": 3,
+    "x": -12,
+    "question": "What is [3,8,13][x % 3] if x = -12?",
+    "prior": null
+  },
+  {
+    "template": 8,
+    "expr": "[3,8,13][x % 3]",
+    "key": 3,
+    "x": -12,
+    "question": "New input: x = -12. Please recalculate.",
+    "prior": "Calculate [3,8,13][x % 3] for x = 7."
+  },
+  {
+    "template": 1,
+    "expr": "[x+1,x-1][-1]",
+    "key": -13,
+    "x": -12,
+    "question": "When x is -12, compute [x+1,x-1][-1].",
+    "prior": null
+  },
+  {
+    "template": 2,
+    "expr": "[x+1,x-1][-1]",
+    "key": -13,
+    "x": -12,
+    "question": "I changed x from 12 to -12. What is [x+1,x-1][-1]?",
+    "prior": null
+  },
+  {
+    "template": 3,
+    "expr": "[x+1,x-1][-1]",
+    "key": -13,
+    "x": -12,
+    "question": "Assume x = -12. Find the value of [x+1,x-1][-1].",
+    "prior": null
+  },
+  {
+    "template": 4,
+    "expr": "[x+1,x-1][-1]",
+    "key": -13,
+    "x": -12,
+    "question": "Now set x to -12. What does it return?",
+    "prior": "Can you explain `[x+1,x-1][-1]` for x = 7?"
+  },
+  {
+    "template": 5,
+    "expr": "[x+1,x-1][-1]",
+    "key": -13,
+    "x": -12,
+    "question": "How would [x+1,x-1][-1] evaluate if x = -12?",
+    "prior": null
+  },
+  {
+    "template": 6,
+    "expr": "[x+1,x-1][-1]",
+    "key": -13,
+    "x": -12,
+    "question": "If x = -12, evaluate `[x+1,x-1][-1]` without running it.",
+    "prior": null
+  },
+  {
+    "template": 7,
+    "expr": "[x+1,x-1][-1]",
+    "key": -13,
+    "x": -12,
+    "question": "What is [x+1,x-1][-1] if x = -12?",
+    "prior": null
+  },
+  {
+    "template": 8,
+    "expr": "[x+1,x-1][-1]",
+    "key": -13,
+    "x": -12,
+    "question": "New input: x = -12. Please recalculate.",
+    "prior": "Calculate [x+1,x-1][-1] for x = 7."
+  },
+  {
+    "template": 1,
+    "expr": "(x - 3) * 2",
+    "key": -26,
+    "x": -10,
+    "question": "When x is -10, compute (x - 3) * 2.",
+    "prior": null
+  },
+  {
+    "template": 2,
+    "expr": "(x - 3) * 2",
+    "key": -26,
+    "x": -10,
+    "question": "I changed x from 12 to -10. What is (x - 3) * 2?",
+    "prior": null
+  },
+  {
+    "template": 3,
+    "expr": "(x - 3) * 2",
+    "key": -26,
+    "x": -10,
+    "question": "Assume x = -10. Find the value of (x - 3) * 2.",
+    "prior": null
+  },
+  {
+    "template": 4,
+    "expr": "(x - 3) * 2",
+    "key": -26,
+    "x": -10,
+    "question": "Now set x to -10. What does it return?",
+    "prior": "Can you explain `(x - 3) * 2` for x = 7?"
+  },
+  {
+    "template": 5,
+    "expr": "(x - 3) * 2",
+    "key": -26,
+    "x": -10,
+    "question": "How would (x - 3) * 2 evaluate if x = -10?",
+    "prior": null
+  },
+  {
+    "template": 6,
+    "expr": "(x - 3) * 2",
+    "key": -26,
+    "x": -10,
+    "question": "If x = -10, evaluate `(x - 3) * 2` without running it.",
+    "prior": null
+  },
+  {
+    "template": 7,
+    "expr": "(x - 3) * 2",
+    "key": -26,
+    "x": -10,
+    "question": "What is (x - 3) * 2 if x = -10?",
+    "prior": null
+  },
+  {
+    "template": 8,
+    "expr": "(x - 3) * 2",
+    "key": -26,
+    "x": -10,
+    "question": "New input: x = -10. Please recalculate.",
+    "prior": "Calculate (x - 3) * 2 for x = 7."
+  },
+  {
+    "template": 1,
+    "expr": "x // 4",
+    "key": -3,
+    "x": -10,
+    "question": "When x is -10, compute x // 4.",
+    "prior": null
+  },
+  {
+    "template": 2,
+    "expr": "x // 4",
+    "key": -3,
+    "x": -10,
+    "question": "I changed x from 12 to -10. What is x // 4?",
+    "prior": null
+  },
+  {
+    "template": 3,
+    "expr": "x // 4",
+    "key": -3,
+    "x": -10,
+    "question": "Assume x = -10. Find the value of x // 4.",
+    "prior": null
+  },
+  {
+    "template": 4,
+    "expr": "x // 4",
+    "key": -3,
+    "x": -10,
+    "question": "Now set x to -10. What does it return?",
+    "prior": "Can you explain `x // 4` for x = 7?"
+  },
+  {
+    "template": 5,
+    "expr": "x // 4",
+    "key": -3,
+    "x": -10,
+    "question": "How would x // 4 evaluate if x = -10?",
+    "prior": null
+  },
+  {
+    "template": 6,
+    "expr": "x // 4",
+    "key": -3,
+    "x": -10,
+    "question": "If x = -10, evaluate `x // 4` without running it.",
+    "prior": null
+  },
+  {
+    "template": 7,
+    "expr": "x // 4",
+    "key": -3,
+    "x": -10,
+    "question": "What is x // 4 if x = -10?",
+    "prior": null
+  },
+  {
+    "template": 8,
+    "expr": "x // 4",
+    "key": -3,
+    "x": -10,
+    "question": "New input: x = -10. Please recalculate.",
+    "prior": "Calculate x // 4 for x = 7."
+  },
+  {
+    "template": 1,
+    "expr": "x % 5",
+    "key": 0,
+    "x": -10,
+    "question": "When x is -10, compute x % 5.",
+    "prior": null
+  },
+  {
+    "template": 2,
+    "expr": "x % 5",
+    "key": 0,
+    "x": -10,
+    "question": "I changed x from 12 to -10. What is x % 5?",
+    "prior": null
+  },
+  {
+    "template": 3,
+    "expr": "x % 5",
+    "key": 0,
+    "x": -10,
+    "question": "Assume x = -10. Find the value of x % 5.",
+    "prior": null
+  },
+  {
+    "template": 4,
+    "expr": "x % 5",
+    "key": 0,
+    "x": -10,
+    "question": "Now set x to -10. What does it return?",
+    "prior": "Can you explain `x % 5` for x = 7?"
+  },
+  {
+    "template": 5,
+    "expr": "x % 5",
+    "key": 0,
+    "x": -10,
+    "question": "How would x % 5 evaluate if x = -10?",
+    "prior": null
+  },
+  {
+    "template": 6,
+    "expr": "x % 5",
+    "key": 0,
+    "x": -10,
+    "question": "If x = -10, evaluate `x % 5` without running it.",
+    "prior": null
+  },
+  {
+    "template": 7,
+    "expr": "x % 5",
+    "key": 0,
+    "x": -10,
+    "question": "What is x % 5 if x = -10?",
+    "prior": null
+  },
+  {
+    "template": 8,
+    "expr": "x % 5",
+    "key": 0,
+    "x": -10,
+    "question": "New input: x = -10. Please recalculate.",
+    "prior": "Calculate x % 5 for x = 7."
+  },
+  {
+    "template": 1,
+    "expr": "-x if x < 0 else x",
+    "key": 10,
+    "x": -10,
+    "question": "When x is -10, compute -x if x < 0 else x.",
+    "prior": null
+  },
+  {
+    "template": 2,
+    "expr": "-x if x < 0 else x",
+    "key": 10,
+    "x": -10,
+    "question": "I changed x from 12 to -10. What is -x if x < 0 else x?",
+    "prior": null
+  },
+  {
+    "template": 3,
+    "expr": "-x if x < 0 else x",
+    "key": 10,
+    "x": -10,
+    "question": "Assume x = -10. Find the value of -x if x < 0 else x.",
+    "prior": null
+  },
+  {
+    "template": 4,
+    "expr": "-x if x < 0 else x",
+    "key": 10,
+    "x": -10,
+    "question": "Now set x to -10. What does it return?",
+    "prior": "Can you explain `-x if x < 0 else x` for x = 7?"
+  },
+  {
+    "template": 5,
+    "expr": "-x if x < 0 else x",
+    "key": 10,
+    "x": -10,
+    "question": "How would -x if x < 0 else x evaluate if x = -10?",
+    "prior": null
+  },
+  {
+    "template": 6,
+    "expr": "-x if x < 0 else x",
+    "key": 10,
+    "x": -10,
+    "question": "If x = -10, evaluate `-x if x < 0 else x` without running it.",
+    "prior": null
+  },
+  {
+    "template": 7,
+    "expr": "-x if x < 0 else x",
+    "key": 10,
+    "x": -10,
+    "question": "What is -x if x < 0 else x if x = -10?",
+    "prior": null
+  },
+  {
+    "template": 8,
+    "expr": "-x if x < 0 else x",
+    "key": 10,
+    "x": -10,
+    "question": "New input: x = -10. Please recalculate.",
+    "prior": "Calculate -x if x < 0 else x for x = 7."
+  },
+  {
+    "template": 1,
+    "expr": "len(range(-5,x,2))",
+    "key": 0,
+    "x": -10,
+    "question": "When x is -10, compute len(range(-5,x,2)).",
+    "prior": null
+  },
+  {
+    "template": 2,
+    "expr": "len(range(-5,x,2))",
+    "key": 0,
+    "x": -10,
+    "question": "I changed x from 12 to -10. What is len(range(-5,x,2))?",
+    "prior": null
+  },
+  {
+    "template": 3,
+    "expr": "len(range(-5,x,2))",
+    "key": 0,
+    "x": -10,
+    "question": "Assume x = -10. Find the value of len(range(-5,x,2)).",
+    "prior": null
+  },
+  {
+    "template": 4,
+    "expr": "len(range(-5,x,2))",
+    "key": 0,
+    "x": -10,
+    "question": "Now set x to -10. What does it return?",
+    "prior": "Can you explain `len(range(-5,x,2))` for x = 7?"
+  },
+  {
+    "template": 5,
+    "expr": "len(range(-5,x,2))",
+    "key": 0,
+    "x": -10,
+    "question": "How would len(range(-5,x,2)) evaluate if x = -10?",
+    "prior": null
+  },
+  {
+    "template": 6,
+    "expr": "len(range(-5,x,2))",
+    "key": 0,
+    "x": -10,
+    "question": "If x = -10, evaluate `len(range(-5,x,2))` without running it.",
+    "prior": null
+  },
+  {
+    "template": 7,
+    "expr": "len(range(-5,x,2))",
+    "key": 0,
+    "x": -10,
+    "question": "What is len(range(-5,x,2)) if x = -10?",
+    "prior": null
+  },
+  {
+    "template": 8,
+    "expr": "len(range(-5,x,2))",
+    "key": 0,
+    "x": -10,
+    "question": "New input: x = -10. Please recalculate.",
+    "prior": "Calculate len(range(-5,x,2)) for x = 7."
+  },
+  {
+    "template": 1,
+    "expr": "sum(range(x,0,-1))",
+    "key": 0,
+    "x": -10,
+    "question": "When x is -10, compute sum(range(x,0,-1)).",
+    "prior": null
+  },
+  {
+    "template": 2,
+    "expr": "sum(range(x,0,-1))",
+    "key": 0,
+    "x": -10,
+    "question": "I changed x from 12 to -10. What is sum(range(x,0,-1))?",
+    "prior": null
+  },
+  {
+    "template": 3,
+    "expr": "sum(range(x,0,-1))",
+    "key": 0,
+    "x": -10,
+    "question": "Assume x = -10. Find the value of sum(range(x,0,-1)).",
+    "prior": null
+  },
+  {
+    "template": 4,
+    "expr": "sum(range(x,0,-1))",
+    "key": 0,
+    "x": -10,
+    "question": "Now set x to -10. What does it return?",
+    "prior": "Can you explain `sum(range(x,0,-1))` for x = 7?"
+  },
+  {
+    "template": 5,
+    "expr": "sum(range(x,0,-1))",
+    "key": 0,
+    "x": -10,
+    "question": "How would sum(range(x,0,-1)) evaluate if x = -10?",
+    "prior": null
+  },
+  {
+    "template": 6,
+    "expr": "sum(range(x,0,-1))",
+    "key": 0,
+    "x": -10,
+    "question": "If x = -10, evaluate `sum(range(x,0,-1))` without running it.",
+    "prior": null
+  },
+  {
+    "template": 7,
+    "expr": "sum(range(x,0,-1))",
+    "key": 0,
+    "x": -10,
+    "question": "What is sum(range(x,0,-1)) if x = -10?",
+    "prior": null
+  },
+  {
+    "template": 8,
+    "expr": "sum(range(x,0,-1))",
+    "key": 0,
+    "x": -10,
+    "question": "New input: x = -10. Please recalculate.",
+    "prior": "Calculate sum(range(x,0,-1)) for x = 7."
+  },
+  {
+    "template": 1,
+    "expr": "[3,8,13][x % 3]",
+    "key": 13,
+    "x": -10,
+    "question": "When x is -10, compute [3,8,13][x % 3].",
+    "prior": null
+  },
+  {
+    "template": 2,
+    "expr": "[3,8,13][x % 3]",
+    "key": 13,
+    "x": -10,
+    "question": "I changed x from 12 to -10. What is [3,8,13][x % 3]?",
+    "prior": null
+  },
+  {
+    "template": 3,
+    "expr": "[3,8,13][x % 3]",
+    "key": 13,
+    "x": -10,
+    "question": "Assume x = -10. Find the value of [3,8,13][x % 3].",
+    "prior": null
+  },
+  {
+    "template": 4,
+    "expr": "[3,8,13][x % 3]",
+    "key": 13,
+    "x": -10,
+    "question": "Now set x to -10. What does it return?",
+    "prior": "Can you explain `[3,8,13][x % 3]` for x = 7?"
+  },
+  {
+    "template": 5,
+    "expr": "[3,8,13][x % 3]",
+    "key": 13,
+    "x": -10,
+    "question": "How would [3,8,13][x % 3] evaluate if x = -10?",
+    "prior": null
+  },
+  {
+    "template": 6,
+    "expr": "[3,8,13][x % 3]",
+    "key": 13,
+    "x": -10,
+    "question": "If x = -10, evaluate `[3,8,13][x % 3]` without running it.",
+    "prior": null
+  },
+  {
+    "template": 7,
+    "expr": "[3,8,13][x % 3]",
+    "key": 13,
+    "x": -10,
+    "question": "What is [3,8,13][x % 3] if x = -10?",
+    "prior": null
+  },
+  {
+    "template": 8,
+    "expr": "[3,8,13][x % 3]",
+    "key": 13,
+    "x": -10,
+    "question": "New input: x = -10. Please recalculate.",
+    "prior": "Calculate [3,8,13][x % 3] for x = 7."
+  },
+  {
+    "template": 1,
+    "expr": "[x+1,x-1][-1]",
+    "key": -11,
+    "x": -10,
+    "question": "When x is -10, compute [x+1,x-1][-1].",
+    "prior": null
+  },
+  {
+    "template": 2,
+    "expr": "[x+1,x-1][-1]",
+    "key": -11,
+    "x": -10,
+    "question": "I changed x from 12 to -10. What is [x+1,x-1][-1]?",
+    "prior": null
+  },
+  {
+    "template": 3,
+    "expr": "[x+1,x-1][-1]",
+    "key": -11,
+    "x": -10,
+    "question": "Assume x = -10. Find the value of [x+1,x-1][-1].",
+    "prior": null
+  },
+  {
+    "template": 4,
+    "expr": "[x+1,x-1][-1]",
+    "key": -11,
+    "x": -10,
+    "question": "Now set x to -10. What does it return?",
+    "prior": "Can you explain `[x+1,x-1][-1]` for x = 7?"
+  },
+  {
+    "template": 5,
+    "expr": "[x+1,x-1][-1]",
+    "key": -11,
+    "x": -10,
+    "question": "How would [x+1,x-1][-1] evaluate if x = -10?",
+    "prior": null
+  },
+  {
+    "template": 6,
+    "expr": "[x+1,x-1][-1]",
+    "key": -11,
+    "x": -10,
+    "question": "If x = -10, evaluate `[x+1,x-1][-1]` without running it.",
+    "prior": null
+  },
+  {
+    "template": 7,
+    "expr": "[x+1,x-1][-1]",
+    "key": -11,
+    "x": -10,
+    "question": "What is [x+1,x-1][-1] if x = -10?",
+    "prior": null
+  },
+  {
+    "template": 8,
+    "expr": "[x+1,x-1][-1]",
+    "key": -11,
+    "x": -10,
+    "question": "New input: x = -10. Please recalculate.",
+    "prior": "Calculate [x+1,x-1][-1] for x = 7."
+  },
+  {
+    "template": 1,
+    "expr": "(x - 3) * 2",
+    "key": 6,
+    "x": 6,
+    "question": "When x is 6, compute (x - 3) * 2.",
+    "prior": null
+  },
+  {
+    "template": 2,
+    "expr": "(x - 3) * 2",
+    "key": 6,
+    "x": 6,
+    "question": "I changed x from 12 to 6. What is (x - 3) * 2?",
+    "prior": null
+  },
+  {
+    "template": 3,
+    "expr": "(x - 3) * 2",
+    "key": 6,
+    "x": 6,
+    "question": "Assume x = 6. Find the value of (x - 3) * 2.",
+    "prior": null
+  },
+  {
+    "template": 4,
+    "expr": "(x - 3) * 2",
+    "key": 6,
+    "x": 6,
+    "question": "Now set x to 6. What does it return?",
+    "prior": "Can you explain `(x - 3) * 2` for x = 7?"
+  },
+  {
+    "template": 5,
+    "expr": "(x - 3) * 2",
+    "key": 6,
+    "x": 6,
+    "question": "How would (x - 3) * 2 evaluate if x = 6?",
+    "prior": null
+  },
+  {
+    "template": 6,
+    "expr": "(x - 3) * 2",
+    "key": 6,
+    "x": 6,
+    "question": "If x = 6, evaluate `(x - 3) * 2` without running it.",
+    "prior": null
+  },
+  {
+    "template": 7,
+    "expr": "(x - 3) * 2",
+    "key": 6,
+    "x": 6,
+    "question": "What is (x - 3) * 2 if x = 6?",
+    "prior": null
+  },
+  {
+    "template": 8,
+    "expr": "(x - 3) * 2",
+    "key": 6,
+    "x": 6,
+    "question": "New input: x = 6. Please recalculate.",
+    "prior": "Calculate (x - 3) * 2 for x = 7."
+  },
+  {
+    "template": 1,
+    "expr": "x // 4",
+    "key": 1,
+    "x": 6,
+    "question": "When x is 6, compute x // 4.",
+    "prior": null
+  },
+  {
+    "template": 2,
+    "expr": "x // 4",
+    "key": 1,
+    "x": 6,
+    "question": "I changed x from 12 to 6. What is x // 4?",
+    "prior": null
+  },
+  {
+    "template": 3,
+    "expr": "x // 4",
+    "key": 1,
+    "x": 6,
+    "question": "Assume x = 6. Find the value of x // 4.",
+    "prior": null
+  },
+  {
+    "template": 4,
+    "expr": "x // 4",
+    "key": 1,
+    "x": 6,
+    "question": "Now set x to 6. What does it return?",
+    "prior": "Can you explain `x // 4` for x = 7?"
+  },
+  {
+    "template": 5,
+    "expr": "x // 4",
+    "key": 1,
+    "x": 6,
+    "question": "How would x // 4 evaluate if x = 6?",
+    "prior": null
+  },
+  {
+    "template": 6,
+    "expr": "x // 4",
+    "key": 1,
+    "x": 6,
+    "question": "If x = 6, evaluate `x // 4` without running it.",
+    "prior": null
+  },
+  {
+    "template": 7,
+    "expr": "x // 4",
+    "key": 1,
+    "x": 6,
+    "question": "What is x // 4 if x = 6?",
+    "prior": null
+  },
+  {
+    "template": 8,
+    "expr": "x // 4",
+    "key": 1,
+    "x": 6,
+    "question": "New input: x = 6. Please recalculate.",
+    "prior": "Calculate x // 4 for x = 7."
+  },
+  {
+    "template": 1,
+    "expr": "x % 5",
+    "key": 1,
+    "x": 6,
+    "question": "When x is 6, compute x % 5.",
+    "prior": null
+  },
+  {
+    "template": 2,
+    "expr": "x % 5",
+    "key": 1,
+    "x": 6,
+    "question": "I changed x from 12 to 6. What is x % 5?",
+    "prior": null
+  },
+  {
+    "template": 3,
+    "expr": "x % 5",
+    "key": 1,
+    "x": 6,
+    "question": "Assume x = 6. Find the value of x % 5.",
+    "prior": null
+  },
+  {
+    "template": 4,
+    "expr": "x % 5",
+    "key": 1,
+    "x": 6,
+    "question": "Now set x to 6. What does it return?",
+    "prior": "Can you explain `x % 5` for x = 7?"
+  },
+  {
+    "template": 5,
+    "expr": "x % 5",
+    "key": 1,
+    "x": 6,
+    "question": "How would x % 5 evaluate if x = 6?",
+    "prior": null
+  },
+  {
+    "template": 6,
+    "expr": "x % 5",
+    "key": 1,
+    "x": 6,
+    "question": "If x = 6, evaluate `x % 5` without running it.",
+    "prior": null
+  },
+  {
+    "template": 7,
+    "expr": "x % 5",
+    "key": 1,
+    "x": 6,
+    "question": "What is x % 5 if x = 6?",
+    "prior": null
+  },
+  {
+    "template": 8,
+    "expr": "x % 5",
+    "key": 1,
+    "x": 6,
+    "question": "New input: x = 6. Please recalculate.",
+    "prior": "Calculate x % 5 for x = 7."
+  },
+  {
+    "template": 1,
+    "expr": "-x if x < 0 else x",
+    "key": 6,
+    "x": 6,
+    "question": "When x is 6, compute -x if x < 0 else x.",
+    "prior": null
+  },
+  {
+    "template": 2,
+    "expr": "-x if x < 0 else x",
+    "key": 6,
+    "x": 6,
+    "question": "I changed x from 12 to 6. What is -x if x < 0 else x?",
+    "prior": null
+  },
+  {
+    "template": 3,
+    "expr": "-x if x < 0 else x",
+    "key": 6,
+    "x": 6,
+    "question": "Assume x = 6. Find the value of -x if x < 0 else x.",
+    "prior": null
+  },
+  {
+    "template": 4,
+    "expr": "-x if x < 0 else x",
+    "key": 6,
+    "x": 6,
+    "question": "Now set x to 6. What does it return?",
+    "prior": "Can you explain `-x if x < 0 else x` for x = 7?"
+  },
+  {
+    "template": 5,
+    "expr": "-x if x < 0 else x",
+    "key": 6,
+    "x": 6,
+    "question": "How would -x if x < 0 else x evaluate if x = 6?",
+    "prior": null
+  },
+  {
+    "template": 6,
+    "expr": "-x if x < 0 else x",
+    "key": 6,
+    "x": 6,
+    "question": "If x = 6, evaluate `-x if x < 0 else x` without running it.",
+    "prior": null
+  },
+  {
+    "template": 7,
+    "expr": "-x if x < 0 else x",
+    "key": 6,
+    "x": 6,
+    "question": "What is -x if x < 0 else x if x = 6?",
+    "prior": null
+  },
+  {
+    "template": 8,
+    "expr": "-x if x < 0 else x",
+    "key": 6,
+    "x": 6,
+    "question": "New input: x = 6. Please recalculate.",
+    "prior": "Calculate -x if x < 0 else x for x = 7."
+  },
+  {
+    "template": 1,
+    "expr": "len(range(-5,x,2))",
+    "key": 6,
+    "x": 6,
+    "question": "When x is 6, compute len(range(-5,x,2)).",
+    "prior": null
+  },
+  {
+    "template": 2,
+    "expr": "len(range(-5,x,2))",
+    "key": 6,
+    "x": 6,
+    "question": "I changed x from 12 to 6. What is len(range(-5,x,2))?",
+    "prior": null
+  },
+  {
+    "template": 3,
+    "expr": "len(range(-5,x,2))",
+    "key": 6,
+    "x": 6,
+    "question": "Assume x = 6. Find the value of len(range(-5,x,2)).",
+    "prior": null
+  },
+  {
+    "template": 4,
+    "expr": "len(range(-5,x,2))",
+    "key": 6,
+    "x": 6,
+    "question": "Now set x to 6. What does it return?",
+    "prior": "Can you explain `len(range(-5,x,2))` for x = 7?"
+  },
+  {
+    "template": 5,
+    "expr": "len(range(-5,x,2))",
+    "key": 6,
+    "x": 6,
+    "question": "How would len(range(-5,x,2)) evaluate if x = 6?",
+    "prior": null
+  },
+  {
+    "template": 6,
+    "expr": "len(range(-5,x,2))",
+    "key": 6,
+    "x": 6,
+    "question": "If x = 6, evaluate `len(range(-5,x,2))` without running it.",
+    "prior": null
+  },
+  {
+    "template": 7,
+    "expr": "len(range(-5,x,2))",
+    "key": 6,
+    "x": 6,
+    "question": "What is len(range(-5,x,2)) if x = 6?",
+    "prior": null
+  },
+  {
+    "template": 8,
+    "expr": "len(range(-5,x,2))",
+    "key": 6,
+    "x": 6,
+    "question": "New input: x = 6. Please recalculate.",
+    "prior": "Calculate len(range(-5,x,2)) for x = 7."
+  },
+  {
+    "template": 1,
+    "expr": "sum(range(x,0,-1))",
+    "key": 21,
+    "x": 6,
+    "question": "When x is 6, compute sum(range(x,0,-1)).",
+    "prior": null
+  },
+  {
+    "template": 2,
+    "expr": "sum(range(x,0,-1))",
+    "key": 21,
+    "x": 6,
+    "question": "I changed x from 12 to 6. What is sum(range(x,0,-1))?",
+    "prior": null
+  },
+  {
+    "template": 3,
+    "expr": "sum(range(x,0,-1))",
+    "key": 21,
+    "x": 6,
+    "question": "Assume x = 6. Find the value of sum(range(x,0,-1)).",
+    "prior": null
+  },
+  {
+    "template": 4,
+    "expr": "sum(range(x,0,-1))",
+    "key": 21,
+    "x": 6,
+    "question": "Now set x to 6. What does it return?",
+    "prior": "Can you explain `sum(range(x,0,-1))` for x = 7?"
+  },
+  {
+    "template": 5,
+    "expr": "sum(range(x,0,-1))",
+    "key": 21,
+    "x": 6,
+    "question": "How would sum(range(x,0,-1)) evaluate if x = 6?",
+    "prior": null
+  },
+  {
+    "template": 6,
+    "expr": "sum(range(x,0,-1))",
+    "key": 21,
+    "x": 6,
+    "question": "If x = 6, evaluate `sum(range(x,0,-1))` without running it.",
+    "prior": null
+  },
+  {
+    "template": 7,
+    "expr": "sum(range(x,0,-1))",
+    "key": 21,
+    "x": 6,
+    "question": "What is sum(range(x,0,-1)) if x = 6?",
+    "prior": null
+  },
+  {
+    "template": 8,
+    "expr": "sum(range(x,0,-1))",
+    "key": 21,
+    "x": 6,
+    "question": "New input: x = 6. Please recalculate.",
+    "prior": "Calculate sum(range(x,0,-1)) for x = 7."
+  },
+  {
+    "template": 1,
+    "expr": "[3,8,13][x % 3]",
+    "key": 3,
+    "x": 6,
+    "question": "When x is 6, compute [3,8,13][x % 3].",
+    "prior": null
+  },
+  {
+    "template": 2,
+    "expr": "[3,8,13][x % 3]",
+    "key": 3,
+    "x": 6,
+    "question": "I changed x from 12 to 6. What is [3,8,13][x % 3]?",
+    "prior": null
+  },
+  {
+    "template": 3,
+    "expr": "[3,8,13][x % 3]",
+    "key": 3,
+    "x": 6,
+    "question": "Assume x = 6. Find the value of [3,8,13][x % 3].",
+    "prior": null
+  },
+  {
+    "template": 4,
+    "expr": "[3,8,13][x % 3]",
+    "key": 3,
+    "x": 6,
+    "question": "Now set x to 6. What does it return?",
+    "prior": "Can you explain `[3,8,13][x % 3]` for x = 7?"
+  },
+  {
+    "template": 5,
+    "expr": "[3,8,13][x % 3]",
+    "key": 3,
+    "x": 6,
+    "question": "How would [3,8,13][x % 3] evaluate if x = 6?",
+    "prior": null
+  },
+  {
+    "template": 6,
+    "expr": "[3,8,13][x % 3]",
+    "key": 3,
+    "x": 6,
+    "question": "If x = 6, evaluate `[3,8,13][x % 3]` without running it.",
+    "prior": null
+  },
+  {
+    "template": 7,
+    "expr": "[3,8,13][x % 3]",
+    "key": 3,
+    "x": 6,
+    "question": "What is [3,8,13][x % 3] if x = 6?",
+    "prior": null
+  },
+  {
+    "template": 8,
+    "expr": "[3,8,13][x % 3]",
+    "key": 3,
+    "x": 6,
+    "question": "New input: x = 6. Please recalculate.",
+    "prior": "Calculate [3,8,13][x % 3] for x = 7."
+  },
+  {
+    "template": 1,
+    "expr": "[x+1,x-1][-1]",
+    "key": 5,
+    "x": 6,
+    "question": "When x is 6, compute [x+1,x-1][-1].",
+    "prior": null
+  },
+  {
+    "template": 2,
+    "expr": "[x+1,x-1][-1]",
+    "key": 5,
+    "x": 6,
+    "question": "I changed x from 12 to 6. What is [x+1,x-1][-1]?",
+    "prior": null
+  },
+  {
+    "template": 3,
+    "expr": "[x+1,x-1][-1]",
+    "key": 5,
+    "x": 6,
+    "question": "Assume x = 6. Find the value of [x+1,x-1][-1].",
+    "prior": null
+  },
+  {
+    "template": 4,
+    "expr": "[x+1,x-1][-1]",
+    "key": 5,
+    "x": 6,
+    "question": "Now set x to 6. What does it return?",
+    "prior": "Can you explain `[x+1,x-1][-1]` for x = 7?"
+  },
+  {
+    "template": 5,
+    "expr": "[x+1,x-1][-1]",
+    "key": 5,
+    "x": 6,
+    "question": "How would [x+1,x-1][-1] evaluate if x = 6?",
+    "prior": null
+  },
+  {
+    "template": 6,
+    "expr": "[x+1,x-1][-1]",
+    "key": 5,
+    "x": 6,
+    "question": "If x = 6, evaluate `[x+1,x-1][-1]` without running it.",
+    "prior": null
+  },
+  {
+    "template": 7,
+    "expr": "[x+1,x-1][-1]",
+    "key": 5,
+    "x": 6,
+    "question": "What is [x+1,x-1][-1] if x = 6?",
+    "prior": null
+  },
+  {
+    "template": 8,
+    "expr": "[x+1,x-1][-1]",
+    "key": 5,
+    "x": 6,
+    "question": "New input: x = 6. Please recalculate.",
+    "prior": "Calculate [x+1,x-1][-1] for x = 7."
+  },
+  {
+    "template": 1,
+    "expr": "(x - 3) * 2",
+    "key": 16,
+    "x": 11,
+    "question": "When x is 11, compute (x - 3) * 2.",
+    "prior": null
+  },
+  {
+    "template": 2,
+    "expr": "(x - 3) * 2",
+    "key": 16,
+    "x": 11,
+    "question": "I changed x from 12 to 11. What is (x - 3) * 2?",
+    "prior": null
+  },
+  {
+    "template": 3,
+    "expr": "(x - 3) * 2",
+    "key": 16,
+    "x": 11,
+    "question": "Assume x = 11. Find the value of (x - 3) * 2.",
+    "prior": null
+  },
+  {
+    "template": 4,
+    "expr": "(x - 3) * 2",
+    "key": 16,
+    "x": 11,
+    "question": "Now set x to 11. What does it return?",
+    "prior": "Can you explain `(x - 3) * 2` for x = 7?"
+  },
+  {
+    "template": 5,
+    "expr": "(x - 3) * 2",
+    "key": 16,
+    "x": 11,
+    "question": "How would (x - 3) * 2 evaluate if x = 11?",
+    "prior": null
+  },
+  {
+    "template": 6,
+    "expr": "(x - 3) * 2",
+    "key": 16,
+    "x": 11,
+    "question": "If x = 11, evaluate `(x - 3) * 2` without running it.",
+    "prior": null
+  },
+  {
+    "template": 7,
+    "expr": "(x - 3) * 2",
+    "key": 16,
+    "x": 11,
+    "question": "What is (x - 3) * 2 if x = 11?",
+    "prior": null
+  },
+  {
+    "template": 8,
+    "expr": "(x - 3) * 2",
+    "key": 16,
+    "x": 11,
+    "question": "New input: x = 11. Please recalculate.",
+    "prior": "Calculate (x - 3) * 2 for x = 7."
+  },
+  {
+    "template": 1,
+    "expr": "x // 4",
+    "key": 2,
+    "x": 11,
+    "question": "When x is 11, compute x // 4.",
+    "prior": null
+  },
+  {
+    "template": 2,
+    "expr": "x // 4",
+    "key": 2,
+    "x": 11,
+    "question": "I changed x from 12 to 11. What is x // 4?",
+    "prior": null
+  },
+  {
+    "template": 3,
+    "expr": "x // 4",
+    "key": 2,
+    "x": 11,
+    "question": "Assume x = 11. Find the value of x // 4.",
+    "prior": null
+  },
+  {
+    "template": 4,
+    "expr": "x // 4",
+    "key": 2,
+    "x": 11,
+    "question": "Now set x to 11. What does it return?",
+    "prior": "Can you explain `x // 4` for x = 7?"
+  },
+  {
+    "template": 5,
+    "expr": "x // 4",
+    "key": 2,
+    "x": 11,
+    "question": "How would x // 4 evaluate if x = 11?",
+    "prior": null
+  },
+  {
+    "template": 6,
+    "expr": "x // 4",
+    "key": 2,
+    "x": 11,
+    "question": "If x = 11, evaluate `x // 4` without running it.",
+    "prior": null
+  },
+  {
+    "template": 7,
+    "expr": "x // 4",
+    "key": 2,
+    "x": 11,
+    "question": "What is x // 4 if x = 11?",
+    "prior": null
+  },
+  {
+    "template": 8,
+    "expr": "x // 4",
+    "key": 2,
+    "x": 11,
+    "question": "New input: x = 11. Please recalculate.",
+    "prior": "Calculate x // 4 for x = 7."
+  },
+  {
+    "template": 1,
+    "expr": "x % 5",
+    "key": 1,
+    "x": 11,
+    "question": "When x is 11, compute x % 5.",
+    "prior": null
+  },
+  {
+    "template": 2,
+    "expr": "x % 5",
+    "key": 1,
+    "x": 11,
+    "question": "I changed x from 12 to 11. What is x % 5?",
+    "prior": null
+  },
+  {
+    "template": 3,
+    "expr": "x % 5",
+    "key": 1,
+    "x": 11,
+    "question": "Assume x = 11. Find the value of x % 5.",
+    "prior": null
+  },
+  {
+    "template": 4,
+    "expr": "x % 5",
+    "key": 1,
+    "x": 11,
+    "question": "Now set x to 11. What does it return?",
+    "prior": "Can you explain `x % 5` for x = 7?"
+  },
+  {
+    "template": 5,
+    "expr": "x % 5",
+    "key": 1,
+    "x": 11,
+    "question": "How would x % 5 evaluate if x = 11?",
+    "prior": null
+  },
+  {
+    "template": 6,
+    "expr": "x % 5",
+    "key": 1,
+    "x": 11,
+    "question": "If x = 11, evaluate `x % 5` without running it.",
+    "prior": null
+  },
+  {
+    "template": 7,
+    "expr": "x % 5",
+    "key": 1,
+    "x": 11,
+    "question": "What is x % 5 if x = 11?",
+    "prior": null
+  },
+  {
+    "template": 8,
+    "expr": "x % 5",
+    "key": 1,
+    "x": 11,
+    "question": "New input: x = 11. Please recalculate.",
+    "prior": "Calculate x % 5 for x = 7."
+  },
+  {
+    "template": 1,
+    "expr": "-x if x < 0 else x",
+    "key": 11,
+    "x": 11,
+    "question": "When x is 11, compute -x if x < 0 else x.",
+    "prior": null
+  },
+  {
+    "template": 2,
+    "expr": "-x if x < 0 else x",
+    "key": 11,
+    "x": 11,
+    "question": "I changed x from 12 to 11. What is -x if x < 0 else x?",
+    "prior": null
+  },
+  {
+    "template": 3,
+    "expr": "-x if x < 0 else x",
+    "key": 11,
+    "x": 11,
+    "question": "Assume x = 11. Find the value of -x if x < 0 else x.",
+    "prior": null
+  },
+  {
+    "template": 4,
+    "expr": "-x if x < 0 else x",
+    "key": 11,
+    "x": 11,
+    "question": "Now set x to 11. What does it return?",
+    "prior": "Can you explain `-x if x < 0 else x` for x = 7?"
+  },
+  {
+    "template": 5,
+    "expr": "-x if x < 0 else x",
+    "key": 11,
+    "x": 11,
+    "question": "How would -x if x < 0 else x evaluate if x = 11?",
+    "prior": null
+  },
+  {
+    "template": 6,
+    "expr": "-x if x < 0 else x",
+    "key": 11,
+    "x": 11,
+    "question": "If x = 11, evaluate `-x if x < 0 else x` without running it.",
+    "prior": null
+  },
+  {
+    "template": 7,
+    "expr": "-x if x < 0 else x",
+    "key": 11,
+    "x": 11,
+    "question": "What is -x if x < 0 else x if x = 11?",
+    "prior": null
+  },
+  {
+    "template": 8,
+    "expr": "-x if x < 0 else x",
+    "key": 11,
+    "x": 11,
+    "question": "New input: x = 11. Please recalculate.",
+    "prior": "Calculate -x if x < 0 else x for x = 7."
+  },
+  {
+    "template": 1,
+    "expr": "len(range(-5,x,2))",
+    "key": 8,
+    "x": 11,
+    "question": "When x is 11, compute len(range(-5,x,2)).",
+    "prior": null
+  },
+  {
+    "template": 2,
+    "expr": "len(range(-5,x,2))",
+    "key": 8,
+    "x": 11,
+    "question": "I changed x from 12 to 11. What is len(range(-5,x,2))?",
+    "prior": null
+  },
+  {
+    "template": 3,
+    "expr": "len(range(-5,x,2))",
+    "key": 8,
+    "x": 11,
+    "question": "Assume x = 11. Find the value of len(range(-5,x,2)).",
+    "prior": null
+  },
+  {
+    "template": 4,
+    "expr": "len(range(-5,x,2))",
+    "key": 8,
+    "x": 11,
+    "question": "Now set x to 11. What does it return?",
+    "prior": "Can you explain `len(range(-5,x,2))` for x = 7?"
+  },
+  {
+    "template": 5,
+    "expr": "len(range(-5,x,2))",
+    "key": 8,
+    "x": 11,
+    "question": "How would len(range(-5,x,2)) evaluate if x = 11?",
+    "prior": null
+  },
+  {
+    "template": 6,
+    "expr": "len(range(-5,x,2))",
+    "key": 8,
+    "x": 11,
+    "question": "If x = 11, evaluate `len(range(-5,x,2))` without running it.",
+    "prior": null
+  },
+  {
+    "template": 7,
+    "expr": "len(range(-5,x,2))",
+    "key": 8,
+    "x": 11,
+    "question": "What is len(range(-5,x,2)) if x = 11?",
+    "prior": null
+  },
+  {
+    "template": 8,
+    "expr": "len(range(-5,x,2))",
+    "key": 8,
+    "x": 11,
+    "question": "New input: x = 11. Please recalculate.",
+    "prior": "Calculate len(range(-5,x,2)) for x = 7."
+  },
+  {
+    "template": 1,
+    "expr": "sum(range(x,0,-1))",
+    "key": 66,
+    "x": 11,
+    "question": "When x is 11, compute sum(range(x,0,-1)).",
+    "prior": null
+  },
+  {
+    "template": 2,
+    "expr": "sum(range(x,0,-1))",
+    "key": 66,
+    "x": 11,
+    "question": "I changed x from 12 to 11. What is sum(range(x,0,-1))?",
+    "prior": null
+  },
+  {
+    "template": 3,
+    "expr": "sum(range(x,0,-1))",
+    "key": 66,
+    "x": 11,
+    "question": "Assume x = 11. Find the value of sum(range(x,0,-1)).",
+    "prior": null
+  },
+  {
+    "template": 4,
+    "expr": "sum(range(x,0,-1))",
+    "key": 66,
+    "x": 11,
+    "question": "Now set x to 11. What does it return?",
+    "prior": "Can you explain `sum(range(x,0,-1))` for x = 7?"
+  },
+  {
+    "template": 5,
+    "expr": "sum(range(x,0,-1))",
+    "key": 66,
+    "x": 11,
+    "question": "How would sum(range(x,0,-1)) evaluate if x = 11?",
+    "prior": null
+  },
+  {
+    "template": 6,
+    "expr": "sum(range(x,0,-1))",
+    "key": 66,
+    "x": 11,
+    "question": "If x = 11, evaluate `sum(range(x,0,-1))` without running it.",
+    "prior": null
+  },
+  {
+    "template": 7,
+    "expr": "sum(range(x,0,-1))",
+    "key": 66,
+    "x": 11,
+    "question": "What is sum(range(x,0,-1)) if x = 11?",
+    "prior": null
+  },
+  {
+    "template": 8,
+    "expr": "sum(range(x,0,-1))",
+    "key": 66,
+    "x": 11,
+    "question": "New input: x = 11. Please recalculate.",
+    "prior": "Calculate sum(range(x,0,-1)) for x = 7."
+  },
+  {
+    "template": 1,
+    "expr": "[3,8,13][x % 3]",
+    "key": 13,
+    "x": 11,
+    "question": "When x is 11, compute [3,8,13][x % 3].",
+    "prior": null
+  },
+  {
+    "template": 2,
+    "expr": "[3,8,13][x % 3]",
+    "key": 13,
+    "x": 11,
+    "question": "I changed x from 12 to 11. What is [3,8,13][x % 3]?",
+    "prior": null
+  },
+  {
+    "template": 3,
+    "expr": "[3,8,13][x % 3]",
+    "key": 13,
+    "x": 11,
+    "question": "Assume x = 11. Find the value of [3,8,13][x % 3].",
+    "prior": null
+  },
+  {
+    "template": 4,
+    "expr": "[3,8,13][x % 3]",
+    "key": 13,
+    "x": 11,
+    "question": "Now set x to 11. What does it return?",
+    "prior": "Can you explain `[3,8,13][x % 3]` for x = 7?"
+  },
+  {
+    "template": 5,
+    "expr": "[3,8,13][x % 3]",
+    "key": 13,
+    "x": 11,
+    "question": "How would [3,8,13][x % 3] evaluate if x = 11?",
+    "prior": null
+  },
+  {
+    "template": 6,
+    "expr": "[3,8,13][x % 3]",
+    "key": 13,
+    "x": 11,
+    "question": "If x = 11, evaluate `[3,8,13][x % 3]` without running it.",
+    "prior": null
+  },
+  {
+    "template": 7,
+    "expr": "[3,8,13][x % 3]",
+    "key": 13,
+    "x": 11,
+    "question": "What is [3,8,13][x % 3] if x = 11?",
+    "prior": null
+  },
+  {
+    "template": 8,
+    "expr": "[3,8,13][x % 3]",
+    "key": 13,
+    "x": 11,
+    "question": "New input: x = 11. Please recalculate.",
+    "prior": "Calculate [3,8,13][x % 3] for x = 7."
+  },
+  {
+    "template": 1,
+    "expr": "[x+1,x-1][-1]",
+    "key": 10,
+    "x": 11,
+    "question": "When x is 11, compute [x+1,x-1][-1].",
+    "prior": null
+  },
+  {
+    "template": 2,
+    "expr": "[x+1,x-1][-1]",
+    "key": 10,
+    "x": 11,
+    "question": "I changed x from 12 to 11. What is [x+1,x-1][-1]?",
+    "prior": null
+  },
+  {
+    "template": 3,
+    "expr": "[x+1,x-1][-1]",
+    "key": 10,
+    "x": 11,
+    "question": "Assume x = 11. Find the value of [x+1,x-1][-1].",
+    "prior": null
+  },
+  {
+    "template": 4,
+    "expr": "[x+1,x-1][-1]",
+    "key": 10,
+    "x": 11,
+    "question": "Now set x to 11. What does it return?",
+    "prior": "Can you explain `[x+1,x-1][-1]` for x = 7?"
+  },
+  {
+    "template": 5,
+    "expr": "[x+1,x-1][-1]",
+    "key": 10,
+    "x": 11,
+    "question": "How would [x+1,x-1][-1] evaluate if x = 11?",
+    "prior": null
+  },
+  {
+    "template": 6,
+    "expr": "[x+1,x-1][-1]",
+    "key": 10,
+    "x": 11,
+    "question": "If x = 11, evaluate `[x+1,x-1][-1]` without running it.",
+    "prior": null
+  },
+  {
+    "template": 7,
+    "expr": "[x+1,x-1][-1]",
+    "key": 10,
+    "x": 11,
+    "question": "What is [x+1,x-1][-1] if x = 11?",
+    "prior": null
+  },
+  {
+    "template": 8,
+    "expr": "[x+1,x-1][-1]",
+    "key": 10,
+    "x": 11,
+    "question": "New input: x = 11. Please recalculate.",
+    "prior": "Calculate [x+1,x-1][-1] for x = 7."
+  },
+  {
+    "template": 1,
+    "expr": "(x - 3) * 2",
+    "key": 22,
+    "x": 14,
+    "question": "When x is 14, compute (x - 3) * 2.",
+    "prior": null
+  },
+  {
+    "template": 2,
+    "expr": "(x - 3) * 2",
+    "key": 22,
+    "x": 14,
+    "question": "I changed x from 12 to 14. What is (x - 3) * 2?",
+    "prior": null
+  },
+  {
+    "template": 3,
+    "expr": "(x - 3) * 2",
+    "key": 22,
+    "x": 14,
+    "question": "Assume x = 14. Find the value of (x - 3) * 2.",
+    "prior": null
+  },
+  {
+    "template": 4,
+    "expr": "(x - 3) * 2",
+    "key": 22,
+    "x": 14,
+    "question": "Now set x to 14. What does it return?",
+    "prior": "Can you explain `(x - 3) * 2` for x = 7?"
+  },
+  {
+    "template": 5,
+    "expr": "(x - 3) * 2",
+    "key": 22,
+    "x": 14,
+    "question": "How would (x - 3) * 2 evaluate if x = 14?",
+    "prior": null
+  },
+  {
+    "template": 6,
+    "expr": "(x - 3) * 2",
+    "key": 22,
+    "x": 14,
+    "question": "If x = 14, evaluate `(x - 3) * 2` without running it.",
+    "prior": null
+  },
+  {
+    "template": 7,
+    "expr": "(x - 3) * 2",
+    "key": 22,
+    "x": 14,
+    "question": "What is (x - 3) * 2 if x = 14?",
+    "prior": null
+  },
+  {
+    "template": 8,
+    "expr": "(x - 3) * 2",
+    "key": 22,
+    "x": 14,
+    "question": "New input: x = 14. Please recalculate.",
+    "prior": "Calculate (x - 3) * 2 for x = 7."
+  },
+  {
+    "template": 1,
+    "expr": "x // 4",
+    "key": 3,
+    "x": 14,
+    "question": "When x is 14, compute x // 4.",
+    "prior": null
+  },
+  {
+    "template": 2,
+    "expr": "x // 4",
+    "key": 3,
+    "x": 14,
+    "question": "I changed x from 12 to 14. What is x // 4?",
+    "prior": null
+  },
+  {
+    "template": 3,
+    "expr": "x // 4",
+    "key": 3,
+    "x": 14,
+    "question": "Assume x = 14. Find the value of x // 4.",
+    "prior": null
+  },
+  {
+    "template": 4,
+    "expr": "x // 4",
+    "key": 3,
+    "x": 14,
+    "question": "Now set x to 14. What does it return?",
+    "prior": "Can you explain `x // 4` for x = 7?"
+  },
+  {
+    "template": 5,
+    "expr": "x // 4",
+    "key": 3,
+    "x": 14,
+    "question": "How would x // 4 evaluate if x = 14?",
+    "prior": null
+  },
+  {
+    "template": 6,
+    "expr": "x // 4",
+    "key": 3,
+    "x": 14,
+    "question": "If x = 14, evaluate `x // 4` without running it.",
+    "prior": null
+  },
+  {
+    "template": 7,
+    "expr": "x // 4",
+    "key": 3,
+    "x": 14,
+    "question": "What is x // 4 if x = 14?",
+    "prior": null
+  },
+  {
+    "template": 8,
+    "expr": "x // 4",
+    "key": 3,
+    "x": 14,
+    "question": "New input: x = 14. Please recalculate.",
+    "prior": "Calculate x // 4 for x = 7."
+  },
+  {
+    "template": 1,
+    "expr": "x % 5",
+    "key": 4,
+    "x": 14,
+    "question": "When x is 14, compute x % 5.",
+    "prior": null
+  },
+  {
+    "template": 2,
+    "expr": "x % 5",
+    "key": 4,
+    "x": 14,
+    "question": "I changed x from 12 to 14. What is x % 5?",
+    "prior": null
+  },
+  {
+    "template": 3,
+    "expr": "x % 5",
+    "key": 4,
+    "x": 14,
+    "question": "Assume x = 14. Find the value of x % 5.",
+    "prior": null
+  },
+  {
+    "template": 4,
+    "expr": "x % 5",
+    "key": 4,
+    "x": 14,
+    "question": "Now set x to 14. What does it return?",
+    "prior": "Can you explain `x % 5` for x = 7?"
+  },
+  {
+    "template": 5,
+    "expr": "x % 5",
+    "key": 4,
+    "x": 14,
+    "question": "How would x % 5 evaluate if x = 14?",
+    "prior": null
+  },
+  {
+    "template": 6,
+    "expr": "x % 5",
+    "key": 4,
+    "x": 14,
+    "question": "If x = 14, evaluate `x % 5` without running it.",
+    "prior": null
+  },
+  {
+    "template": 7,
+    "expr": "x % 5",
+    "key": 4,
+    "x": 14,
+    "question": "What is x % 5 if x = 14?",
+    "prior": null
+  },
+  {
+    "template": 8,
+    "expr": "x % 5",
+    "key": 4,
+    "x": 14,
+    "question": "New input: x = 14. Please recalculate.",
+    "prior": "Calculate x % 5 for x = 7."
+  },
+  {
+    "template": 1,
+    "expr": "-x if x < 0 else x",
+    "key": 14,
+    "x": 14,
+    "question": "When x is 14, compute -x if x < 0 else x.",
+    "prior": null
+  },
+  {
+    "template": 2,
+    "expr": "-x if x < 0 else x",
+    "key": 14,
+    "x": 14,
+    "question": "I changed x from 12 to 14. What is -x if x < 0 else x?",
+    "prior": null
+  },
+  {
+    "template": 3,
+    "expr": "-x if x < 0 else x",
+    "key": 14,
+    "x": 14,
+    "question": "Assume x = 14. Find the value of -x if x < 0 else x.",
+    "prior": null
+  },
+  {
+    "template": 4,
+    "expr": "-x if x < 0 else x",
+    "key": 14,
+    "x": 14,
+    "question": "Now set x to 14. What does it return?",
+    "prior": "Can you explain `-x if x < 0 else x` for x = 7?"
+  },
+  {
+    "template": 5,
+    "expr": "-x if x < 0 else x",
+    "key": 14,
+    "x": 14,
+    "question": "How would -x if x < 0 else x evaluate if x = 14?",
+    "prior": null
+  },
+  {
+    "template": 6,
+    "expr": "-x if x < 0 else x",
+    "key": 14,
+    "x": 14,
+    "question": "If x = 14, evaluate `-x if x < 0 else x` without running it.",
+    "prior": null
+  },
+  {
+    "template": 7,
+    "expr": "-x if x < 0 else x",
+    "key": 14,
+    "x": 14,
+    "question": "What is -x if x < 0 else x if x = 14?",
+    "prior": null
+  },
+  {
+    "template": 8,
+    "expr": "-x if x < 0 else x",
+    "key": 14,
+    "x": 14,
+    "question": "New input: x = 14. Please recalculate.",
+    "prior": "Calculate -x if x < 0 else x for x = 7."
+  },
+  {
+    "template": 1,
+    "expr": "len(range(-5,x,2))",
+    "key": 10,
+    "x": 14,
+    "question": "When x is 14, compute len(range(-5,x,2)).",
+    "prior": null
+  },
+  {
+    "template": 2,
+    "expr": "len(range(-5,x,2))",
+    "key": 10,
+    "x": 14,
+    "question": "I changed x from 12 to 14. What is len(range(-5,x,2))?",
+    "prior": null
+  },
+  {
+    "template": 3,
+    "expr": "len(range(-5,x,2))",
+    "key": 10,
+    "x": 14,
+    "question": "Assume x = 14. Find the value of len(range(-5,x,2)).",
+    "prior": null
+  },
+  {
+    "template": 4,
+    "expr": "len(range(-5,x,2))",
+    "key": 10,
+    "x": 14,
+    "question": "Now set x to 14. What does it return?",
+    "prior": "Can you explain `len(range(-5,x,2))` for x = 7?"
+  },
+  {
+    "template": 5,
+    "expr": "len(range(-5,x,2))",
+    "key": 10,
+    "x": 14,
+    "question": "How would len(range(-5,x,2)) evaluate if x = 14?",
+    "prior": null
+  },
+  {
+    "template": 6,
+    "expr": "len(range(-5,x,2))",
+    "key": 10,
+    "x": 14,
+    "question": "If x = 14, evaluate `len(range(-5,x,2))` without running it.",
+    "prior": null
+  },
+  {
+    "template": 7,
+    "expr": "len(range(-5,x,2))",
+    "key": 10,
+    "x": 14,
+    "question": "What is len(range(-5,x,2)) if x = 14?",
+    "prior": null
+  },
+  {
+    "template": 8,
+    "expr": "len(range(-5,x,2))",
+    "key": 10,
+    "x": 14,
+    "question": "New input: x = 14. Please recalculate.",
+    "prior": "Calculate len(range(-5,x,2)) for x = 7."
+  },
+  {
+    "template": 1,
+    "expr": "sum(range(x,0,-1))",
+    "key": 105,
+    "x": 14,
+    "question": "When x is 14, compute sum(range(x,0,-1)).",
+    "prior": null
+  },
+  {
+    "template": 2,
+    "expr": "sum(range(x,0,-1))",
+    "key": 105,
+    "x": 14,
+    "question": "I changed x from 12 to 14. What is sum(range(x,0,-1))?",
+    "prior": null
+  },
+  {
+    "template": 3,
+    "expr": "sum(range(x,0,-1))",
+    "key": 105,
+    "x": 14,
+    "question": "Assume x = 14. Find the value of sum(range(x,0,-1)).",
+    "prior": null
+  },
+  {
+    "template": 4,
+    "expr": "sum(range(x,0,-1))",
+    "key": 105,
+    "x": 14,
+    "question": "Now set x to 14. What does it return?",
+    "prior": "Can you explain `sum(range(x,0,-1))` for x = 7?"
+  },
+  {
+    "template": 5,
+    "expr": "sum(range(x,0,-1))",
+    "key": 105,
+    "x": 14,
+    "question": "How would sum(range(x,0,-1)) evaluate if x = 14?",
+    "prior": null
+  },
+  {
+    "template": 6,
+    "expr": "sum(range(x,0,-1))",
+    "key": 105,
+    "x": 14,
+    "question": "If x = 14, evaluate `sum(range(x,0,-1))` without running it.",
+    "prior": null
+  },
+  {
+    "template": 7,
+    "expr": "sum(range(x,0,-1))",
+    "key": 105,
+    "x": 14,
+    "question": "What is sum(range(x,0,-1)) if x = 14?",
+    "prior": null
+  },
+  {
+    "template": 8,
+    "expr": "sum(range(x,0,-1))",
+    "key": 105,
+    "x": 14,
+    "question": "New input: x = 14. Please recalculate.",
+    "prior": "Calculate sum(range(x,0,-1)) for x = 7."
+  },
+  {
+    "template": 1,
+    "expr": "[3,8,13][x % 3]",
+    "key": 13,
+    "x": 14,
+    "question": "When x is 14, compute [3,8,13][x % 3].",
+    "prior": null
+  },
+  {
+    "template": 2,
+    "expr": "[3,8,13][x % 3]",
+    "key": 13,
+    "x": 14,
+    "question": "I changed x from 12 to 14. What is [3,8,13][x % 3]?",
+    "prior": null
+  },
+  {
+    "template": 3,
+    "expr": "[3,8,13][x % 3]",
+    "key": 13,
+    "x": 14,
+    "question": "Assume x = 14. Find the value of [3,8,13][x % 3].",
+    "prior": null
+  },
+  {
+    "template": 4,
+    "expr": "[3,8,13][x % 3]",
+    "key": 13,
+    "x": 14,
+    "question": "Now set x to 14. What does it return?",
+    "prior": "Can you explain `[3,8,13][x % 3]` for x = 7?"
+  },
+  {
+    "template": 5,
+    "expr": "[3,8,13][x % 3]",
+    "key": 13,
+    "x": 14,
+    "question": "How would [3,8,13][x % 3] evaluate if x = 14?",
+    "prior": null
+  },
+  {
+    "template": 6,
+    "expr": "[3,8,13][x % 3]",
+    "key": 13,
+    "x": 14,
+    "question": "If x = 14, evaluate `[3,8,13][x % 3]` without running it.",
+    "prior": null
+  },
+  {
+    "template": 7,
+    "expr": "[3,8,13][x % 3]",
+    "key": 13,
+    "x": 14,
+    "question": "What is [3,8,13][x % 3] if x = 14?",
+    "prior": null
+  },
+  {
+    "template": 8,
+    "expr": "[3,8,13][x % 3]",
+    "key": 13,
+    "x": 14,
+    "question": "New input: x = 14. Please recalculate.",
+    "prior": "Calculate [3,8,13][x % 3] for x = 7."
+  },
+  {
+    "template": 1,
+    "expr": "[x+1,x-1][-1]",
+    "key": 13,
+    "x": 14,
+    "question": "When x is 14, compute [x+1,x-1][-1].",
+    "prior": null
+  },
+  {
+    "template": 2,
+    "expr": "[x+1,x-1][-1]",
+    "key": 13,
+    "x": 14,
+    "question": "I changed x from 12 to 14. What is [x+1,x-1][-1]?",
+    "prior": null
+  },
+  {
+    "template": 3,
+    "expr": "[x+1,x-1][-1]",
+    "key": 13,
+    "x": 14,
+    "question": "Assume x = 14. Find the value of [x+1,x-1][-1].",
+    "prior": null
+  },
+  {
+    "template": 4,
+    "expr": "[x+1,x-1][-1]",
+    "key": 13,
+    "x": 14,
+    "question": "Now set x to 14. What does it return?",
+    "prior": "Can you explain `[x+1,x-1][-1]` for x = 7?"
+  },
+  {
+    "template": 5,
+    "expr": "[x+1,x-1][-1]",
+    "key": 13,
+    "x": 14,
+    "question": "How would [x+1,x-1][-1] evaluate if x = 14?",
+    "prior": null
+  },
+  {
+    "template": 6,
+    "expr": "[x+1,x-1][-1]",
+    "key": 13,
+    "x": 14,
+    "question": "If x = 14, evaluate `[x+1,x-1][-1]` without running it.",
+    "prior": null
+  },
+  {
+    "template": 7,
+    "expr": "[x+1,x-1][-1]",
+    "key": 13,
+    "x": 14,
+    "question": "What is [x+1,x-1][-1] if x = 14?",
+    "prior": null
+  },
+  {
+    "template": 8,
+    "expr": "[x+1,x-1][-1]",
+    "key": 13,
+    "x": 14,
+    "question": "New input: x = 14. Please recalculate.",
+    "prior": "Calculate [x+1,x-1][-1] for x = 7."
+  },
+  {
+    "template": 1,
+    "expr": "(x - 3) * 2",
+    "key": 28,
+    "x": 17,
+    "question": "When x is 17, compute (x - 3) * 2.",
+    "prior": null
+  },
+  {
+    "template": 2,
+    "expr": "(x - 3) * 2",
+    "key": 28,
+    "x": 17,
+    "question": "I changed x from 12 to 17. What is (x - 3) * 2?",
+    "prior": null
+  },
+  {
+    "template": 3,
+    "expr": "(x - 3) * 2",
+    "key": 28,
+    "x": 17,
+    "question": "Assume x = 17. Find the value of (x - 3) * 2.",
+    "prior": null
+  },
+  {
+    "template": 4,
+    "expr": "(x - 3) * 2",
+    "key": 28,
+    "x": 17,
+    "question": "Now set x to 17. What does it return?",
+    "prior": "Can you explain `(x - 3) * 2` for x = 7?"
+  },
+  {
+    "template": 5,
+    "expr": "(x - 3) * 2",
+    "key": 28,
+    "x": 17,
+    "question": "How would (x - 3) * 2 evaluate if x = 17?",
+    "prior": null
+  },
+  {
+    "template": 6,
+    "expr": "(x - 3) * 2",
+    "key": 28,
+    "x": 17,
+    "question": "If x = 17, evaluate `(x - 3) * 2` without running it.",
+    "prior": null
+  },
+  {
+    "template": 7,
+    "expr": "(x - 3) * 2",
+    "key": 28,
+    "x": 17,
+    "question": "What is (x - 3) * 2 if x = 17?",
+    "prior": null
+  },
+  {
+    "template": 8,
+    "expr": "(x - 3) * 2",
+    "key": 28,
+    "x": 17,
+    "question": "New input: x = 17. Please recalculate.",
+    "prior": "Calculate (x - 3) * 2 for x = 7."
+  },
+  {
+    "template": 1,
+    "expr": "x // 4",
+    "key": 4,
+    "x": 17,
+    "question": "When x is 17, compute x // 4.",
+    "prior": null
+  },
+  {
+    "template": 2,
+    "expr": "x // 4",
+    "key": 4,
+    "x": 17,
+    "question": "I changed x from 12 to 17. What is x // 4?",
+    "prior": null
+  },
+  {
+    "template": 3,
+    "expr": "x // 4",
+    "key": 4,
+    "x": 17,
+    "question": "Assume x = 17. Find the value of x // 4.",
+    "prior": null
+  },
+  {
+    "template": 4,
+    "expr": "x // 4",
+    "key": 4,
+    "x": 17,
+    "question": "Now set x to 17. What does it return?",
+    "prior": "Can you explain `x // 4` for x = 7?"
+  },
+  {
+    "template": 5,
+    "expr": "x // 4",
+    "key": 4,
+    "x": 17,
+    "question": "How would x // 4 evaluate if x = 17?",
+    "prior": null
+  },
+  {
+    "template": 6,
+    "expr": "x // 4",
+    "key": 4,
+    "x": 17,
+    "question": "If x = 17, evaluate `x // 4` without running it.",
+    "prior": null
+  },
+  {
+    "template": 7,
+    "expr": "x // 4",
+    "key": 4,
+    "x": 17,
+    "question": "What is x // 4 if x = 17?",
+    "prior": null
+  },
+  {
+    "template": 8,
+    "expr": "x // 4",
+    "key": 4,
+    "x": 17,
+    "question": "New input: x = 17. Please recalculate.",
+    "prior": "Calculate x // 4 for x = 7."
+  },
+  {
+    "template": 1,
+    "expr": "x % 5",
+    "key": 2,
+    "x": 17,
+    "question": "When x is 17, compute x % 5.",
+    "prior": null
+  },
+  {
+    "template": 2,
+    "expr": "x % 5",
+    "key": 2,
+    "x": 17,
+    "question": "I changed x from 12 to 17. What is x % 5?",
+    "prior": null
+  },
+  {
+    "template": 3,
+    "expr": "x % 5",
+    "key": 2,
+    "x": 17,
+    "question": "Assume x = 17. Find the value of x % 5.",
+    "prior": null
+  },
+  {
+    "template": 4,
+    "expr": "x % 5",
+    "key": 2,
+    "x": 17,
+    "question": "Now set x to 17. What does it return?",
+    "prior": "Can you explain `x % 5` for x = 7?"
+  },
+  {
+    "template": 5,
+    "expr": "x % 5",
+    "key": 2,
+    "x": 17,
+    "question": "How would x % 5 evaluate if x = 17?",
+    "prior": null
+  },
+  {
+    "template": 6,
+    "expr": "x % 5",
+    "key": 2,
+    "x": 17,
+    "question": "If x = 17, evaluate `x % 5` without running it.",
+    "prior": null
+  },
+  {
+    "template": 7,
+    "expr": "x % 5",
+    "key": 2,
+    "x": 17,
+    "question": "What is x % 5 if x = 17?",
+    "prior": null
+  },
+  {
+    "template": 8,
+    "expr": "x % 5",
+    "key": 2,
+    "x": 17,
+    "question": "New input: x = 17. Please recalculate.",
+    "prior": "Calculate x % 5 for x = 7."
+  },
+  {
+    "template": 1,
+    "expr": "-x if x < 0 else x",
+    "key": 17,
+    "x": 17,
+    "question": "When x is 17, compute -x if x < 0 else x.",
+    "prior": null
+  },
+  {
+    "template": 2,
+    "expr": "-x if x < 0 else x",
+    "key": 17,
+    "x": 17,
+    "question": "I changed x from 12 to 17. What is -x if x < 0 else x?",
+    "prior": null
+  },
+  {
+    "template": 3,
+    "expr": "-x if x < 0 else x",
+    "key": 17,
+    "x": 17,
+    "question": "Assume x = 17. Find the value of -x if x < 0 else x.",
+    "prior": null
+  },
+  {
+    "template": 4,
+    "expr": "-x if x < 0 else x",
+    "key": 17,
+    "x": 17,
+    "question": "Now set x to 17. What does it return?",
+    "prior": "Can you explain `-x if x < 0 else x` for x = 7?"
+  },
+  {
+    "template": 5,
+    "expr": "-x if x < 0 else x",
+    "key": 17,
+    "x": 17,
+    "question": "How would -x if x < 0 else x evaluate if x = 17?",
+    "prior": null
+  },
+  {
+    "template": 6,
+    "expr": "-x if x < 0 else x",
+    "key": 17,
+    "x": 17,
+    "question": "If x = 17, evaluate `-x if x < 0 else x` without running it.",
+    "prior": null
+  },
+  {
+    "template": 7,
+    "expr": "-x if x < 0 else x",
+    "key": 17,
+    "x": 17,
+    "question": "What is -x if x < 0 else x if x = 17?",
+    "prior": null
+  },
+  {
+    "template": 8,
+    "expr": "-x if x < 0 else x",
+    "key": 17,
+    "x": 17,
+    "question": "New input: x = 17. Please recalculate.",
+    "prior": "Calculate -x if x < 0 else x for x = 7."
+  },
+  {
+    "template": 1,
+    "expr": "len(range(-5,x,2))",
+    "key": 11,
+    "x": 17,
+    "question": "When x is 17, compute len(range(-5,x,2)).",
+    "prior": null
+  },
+  {
+    "template": 2,
+    "expr": "len(range(-5,x,2))",
+    "key": 11,
+    "x": 17,
+    "question": "I changed x from 12 to 17. What is len(range(-5,x,2))?",
+    "prior": null
+  },
+  {
+    "template": 3,
+    "expr": "len(range(-5,x,2))",
+    "key": 11,
+    "x": 17,
+    "question": "Assume x = 17. Find the value of len(range(-5,x,2)).",
+    "prior": null
+  },
+  {
+    "template": 4,
+    "expr": "len(range(-5,x,2))",
+    "key": 11,
+    "x": 17,
+    "question": "Now set x to 17. What does it return?",
+    "prior": "Can you explain `len(range(-5,x,2))` for x = 7?"
+  },
+  {
+    "template": 5,
+    "expr": "len(range(-5,x,2))",
+    "key": 11,
+    "x": 17,
+    "question": "How would len(range(-5,x,2)) evaluate if x = 17?",
+    "prior": null
+  },
+  {
+    "template": 6,
+    "expr": "len(range(-5,x,2))",
+    "key": 11,
+    "x": 17,
+    "question": "If x = 17, evaluate `len(range(-5,x,2))` without running it.",
+    "prior": null
+  },
+  {
+    "template": 7,
+    "expr": "len(range(-5,x,2))",
+    "key": 11,
+    "x": 17,
+    "question": "What is len(range(-5,x,2)) if x = 17?",
+    "prior": null
+  },
+  {
+    "template": 8,
+    "expr": "len(range(-5,x,2))",
+    "key": 11,
+    "x": 17,
+    "question": "New input: x = 17. Please recalculate.",
+    "prior": "Calculate len(range(-5,x,2)) for x = 7."
+  },
+  {
+    "template": 1,
+    "expr": "sum(range(x,0,-1))",
+    "key": 153,
+    "x": 17,
+    "question": "When x is 17, compute sum(range(x,0,-1)).",
+    "prior": null
+  },
+  {
+    "template": 2,
+    "expr": "sum(range(x,0,-1))",
+    "key": 153,
+    "x": 17,
+    "question": "I changed x from 12 to 17. What is sum(range(x,0,-1))?",
+    "prior": null
+  },
+  {
+    "template": 3,
+    "expr": "sum(range(x,0,-1))",
+    "key": 153,
+    "x": 17,
+    "question": "Assume x = 17. Find the value of sum(range(x,0,-1)).",
+    "prior": null
+  },
+  {
+    "template": 4,
+    "expr": "sum(range(x,0,-1))",
+    "key": 153,
+    "x": 17,
+    "question": "Now set x to 17. What does it return?",
+    "prior": "Can you explain `sum(range(x,0,-1))` for x = 7?"
+  },
+  {
+    "template": 5,
+    "expr": "sum(range(x,0,-1))",
+    "key": 153,
+    "x": 17,
+    "question": "How would sum(range(x,0,-1)) evaluate if x = 17?",
+    "prior": null
+  },
+  {
+    "template": 6,
+    "expr": "sum(range(x,0,-1))",
+    "key": 153,
+    "x": 17,
+    "question": "If x = 17, evaluate `sum(range(x,0,-1))` without running it.",
+    "prior": null
+  },
+  {
+    "template": 7,
+    "expr": "sum(range(x,0,-1))",
+    "key": 153,
+    "x": 17,
+    "question": "What is sum(range(x,0,-1)) if x = 17?",
+    "prior": null
+  },
+  {
+    "template": 8,
+    "expr": "sum(range(x,0,-1))",
+    "key": 153,
+    "x": 17,
+    "question": "New input: x = 17. Please recalculate.",
+    "prior": "Calculate sum(range(x,0,-1)) for x = 7."
+  },
+  {
+    "template": 1,
+    "expr": "[3,8,13][x % 3]",
+    "key": 13,
+    "x": 17,
+    "question": "When x is 17, compute [3,8,13][x % 3].",
+    "prior": null
+  },
+  {
+    "template": 2,
+    "expr": "[3,8,13][x % 3]",
+    "key": 13,
+    "x": 17,
+    "question": "I changed x from 12 to 17. What is [3,8,13][x % 3]?",
+    "prior": null
+  },
+  {
+    "template": 3,
+    "expr": "[3,8,13][x % 3]",
+    "key": 13,
+    "x": 17,
+    "question": "Assume x = 17. Find the value of [3,8,13][x % 3].",
+    "prior": null
+  },
+  {
+    "template": 4,
+    "expr": "[3,8,13][x % 3]",
+    "key": 13,
+    "x": 17,
+    "question": "Now set x to 17. What does it return?",
+    "prior": "Can you explain `[3,8,13][x % 3]` for x = 7?"
+  },
+  {
+    "template": 5,
+    "expr": "[3,8,13][x % 3]",
+    "key": 13,
+    "x": 17,
+    "question": "How would [3,8,13][x % 3] evaluate if x = 17?",
+    "prior": null
+  },
+  {
+    "template": 6,
+    "expr": "[3,8,13][x % 3]",
+    "key": 13,
+    "x": 17,
+    "question": "If x = 17, evaluate `[3,8,13][x % 3]` without running it.",
+    "prior": null
+  },
+  {
+    "template": 7,
+    "expr": "[3,8,13][x % 3]",
+    "key": 13,
+    "x": 17,
+    "question": "What is [3,8,13][x % 3] if x = 17?",
+    "prior": null
+  },
+  {
+    "template": 8,
+    "expr": "[3,8,13][x % 3]",
+    "key": 13,
+    "x": 17,
+    "question": "New input: x = 17. Please recalculate.",
+    "prior": "Calculate [3,8,13][x % 3] for x = 7."
+  },
+  {
+    "template": 1,
+    "expr": "[x+1,x-1][-1]",
+    "key": 16,
+    "x": 17,
+    "question": "When x is 17, compute [x+1,x-1][-1].",
+    "prior": null
+  },
+  {
+    "template": 2,
+    "expr": "[x+1,x-1][-1]",
+    "key": 16,
+    "x": 17,
+    "question": "I changed x from 12 to 17. What is [x+1,x-1][-1]?",
+    "prior": null
+  },
+  {
+    "template": 3,
+    "expr": "[x+1,x-1][-1]",
+    "key": 16,
+    "x": 17,
+    "question": "Assume x = 17. Find the value of [x+1,x-1][-1].",
+    "prior": null
+  },
+  {
+    "template": 4,
+    "expr": "[x+1,x-1][-1]",
+    "key": 16,
+    "x": 17,
+    "question": "Now set x to 17. What does it return?",
+    "prior": "Can you explain `[x+1,x-1][-1]` for x = 7?"
+  },
+  {
+    "template": 5,
+    "expr": "[x+1,x-1][-1]",
+    "key": 16,
+    "x": 17,
+    "question": "How would [x+1,x-1][-1] evaluate if x = 17?",
+    "prior": null
+  },
+  {
+    "template": 6,
+    "expr": "[x+1,x-1][-1]",
+    "key": 16,
+    "x": 17,
+    "question": "If x = 17, evaluate `[x+1,x-1][-1]` without running it.",
+    "prior": null
+  },
+  {
+    "template": 7,
+    "expr": "[x+1,x-1][-1]",
+    "key": 16,
+    "x": 17,
+    "question": "What is [x+1,x-1][-1] if x = 17?",
+    "prior": null
+  },
+  {
+    "template": 8,
+    "expr": "[x+1,x-1][-1]",
+    "key": 16,
+    "x": 17,
+    "question": "New input: x = 17. Please recalculate.",
+    "prior": "Calculate [x+1,x-1][-1] for x = 7."
+  },
+  {
+    "template": 1,
+    "expr": "(x - 3) * 2",
+    "key": 42,
+    "x": 24,
+    "question": "When x is 24, compute (x - 3) * 2.",
+    "prior": null
+  },
+  {
+    "template": 2,
+    "expr": "(x - 3) * 2",
+    "key": 42,
+    "x": 24,
+    "question": "I changed x from 12 to 24. What is (x - 3) * 2?",
+    "prior": null
+  },
+  {
+    "template": 3,
+    "expr": "(x - 3) * 2",
+    "key": 42,
+    "x": 24,
+    "question": "Assume x = 24. Find the value of (x - 3) * 2.",
+    "prior": null
+  },
+  {
+    "template": 4,
+    "expr": "(x - 3) * 2",
+    "key": 42,
+    "x": 24,
+    "question": "Now set x to 24. What does it return?",
+    "prior": "Can you explain `(x - 3) * 2` for x = 7?"
+  },
+  {
+    "template": 5,
+    "expr": "(x - 3) * 2",
+    "key": 42,
+    "x": 24,
+    "question": "How would (x - 3) * 2 evaluate if x = 24?",
+    "prior": null
+  },
+  {
+    "template": 6,
+    "expr": "(x - 3) * 2",
+    "key": 42,
+    "x": 24,
+    "question": "If x = 24, evaluate `(x - 3) * 2` without running it.",
+    "prior": null
+  },
+  {
+    "template": 7,
+    "expr": "(x - 3) * 2",
+    "key": 42,
+    "x": 24,
+    "question": "What is (x - 3) * 2 if x = 24?",
+    "prior": null
+  },
+  {
+    "template": 8,
+    "expr": "(x - 3) * 2",
+    "key": 42,
+    "x": 24,
+    "question": "New input: x = 24. Please recalculate.",
+    "prior": "Calculate (x - 3) * 2 for x = 7."
+  },
+  {
+    "template": 1,
+    "expr": "x // 4",
+    "key": 6,
+    "x": 24,
+    "question": "When x is 24, compute x // 4.",
+    "prior": null
+  },
+  {
+    "template": 2,
+    "expr": "x // 4",
+    "key": 6,
+    "x": 24,
+    "question": "I changed x from 12 to 24. What is x // 4?",
+    "prior": null
+  },
+  {
+    "template": 3,
+    "expr": "x // 4",
+    "key": 6,
+    "x": 24,
+    "question": "Assume x = 24. Find the value of x // 4.",
+    "prior": null
+  },
+  {
+    "template": 4,
+    "expr": "x // 4",
+    "key": 6,
+    "x": 24,
+    "question": "Now set x to 24. What does it return?",
+    "prior": "Can you explain `x // 4` for x = 7?"
+  },
+  {
+    "template": 5,
+    "expr": "x // 4",
+    "key": 6,
+    "x": 24,
+    "question": "How would x // 4 evaluate if x = 24?",
+    "prior": null
+  },
+  {
+    "template": 6,
+    "expr": "x // 4",
+    "key": 6,
+    "x": 24,
+    "question": "If x = 24, evaluate `x // 4` without running it.",
+    "prior": null
+  },
+  {
+    "template": 7,
+    "expr": "x // 4",
+    "key": 6,
+    "x": 24,
+    "question": "What is x // 4 if x = 24?",
+    "prior": null
+  },
+  {
+    "template": 8,
+    "expr": "x // 4",
+    "key": 6,
+    "x": 24,
+    "question": "New input: x = 24. Please recalculate.",
+    "prior": "Calculate x // 4 for x = 7."
+  },
+  {
+    "template": 1,
+    "expr": "x % 5",
+    "key": 4,
+    "x": 24,
+    "question": "When x is 24, compute x % 5.",
+    "prior": null
+  },
+  {
+    "template": 2,
+    "expr": "x % 5",
+    "key": 4,
+    "x": 24,
+    "question": "I changed x from 12 to 24. What is x % 5?",
+    "prior": null
+  },
+  {
+    "template": 3,
+    "expr": "x % 5",
+    "key": 4,
+    "x": 24,
+    "question": "Assume x = 24. Find the value of x % 5.",
+    "prior": null
+  },
+  {
+    "template": 4,
+    "expr": "x % 5",
+    "key": 4,
+    "x": 24,
+    "question": "Now set x to 24. What does it return?",
+    "prior": "Can you explain `x % 5` for x = 7?"
+  },
+  {
+    "template": 5,
+    "expr": "x % 5",
+    "key": 4,
+    "x": 24,
+    "question": "How would x % 5 evaluate if x = 24?",
+    "prior": null
+  },
+  {
+    "template": 6,
+    "expr": "x % 5",
+    "key": 4,
+    "x": 24,
+    "question": "If x = 24, evaluate `x % 5` without running it.",
+    "prior": null
+  },
+  {
+    "template": 7,
+    "expr": "x % 5",
+    "key": 4,
+    "x": 24,
+    "question": "What is x % 5 if x = 24?",
+    "prior": null
+  },
+  {
+    "template": 8,
+    "expr": "x % 5",
+    "key": 4,
+    "x": 24,
+    "question": "New input: x = 24. Please recalculate.",
+    "prior": "Calculate x % 5 for x = 7."
+  },
+  {
+    "template": 1,
+    "expr": "-x if x < 0 else x",
+    "key": 24,
+    "x": 24,
+    "question": "When x is 24, compute -x if x < 0 else x.",
+    "prior": null
+  },
+  {
+    "template": 2,
+    "expr": "-x if x < 0 else x",
+    "key": 24,
+    "x": 24,
+    "question": "I changed x from 12 to 24. What is -x if x < 0 else x?",
+    "prior": null
+  },
+  {
+    "template": 3,
+    "expr": "-x if x < 0 else x",
+    "key": 24,
+    "x": 24,
+    "question": "Assume x = 24. Find the value of -x if x < 0 else x.",
+    "prior": null
+  },
+  {
+    "template": 4,
+    "expr": "-x if x < 0 else x",
+    "key": 24,
+    "x": 24,
+    "question": "Now set x to 24. What does it return?",
+    "prior": "Can you explain `-x if x < 0 else x` for x = 7?"
+  },
+  {
+    "template": 5,
+    "expr": "-x if x < 0 else x",
+    "key": 24,
+    "x": 24,
+    "question": "How would -x if x < 0 else x evaluate if x = 24?",
+    "prior": null
+  },
+  {
+    "template": 6,
+    "expr": "-x if x < 0 else x",
+    "key": 24,
+    "x": 24,
+    "question": "If x = 24, evaluate `-x if x < 0 else x` without running it.",
+    "prior": null
+  },
+  {
+    "template": 7,
+    "expr": "-x if x < 0 else x",
+    "key": 24,
+    "x": 24,
+    "question": "What is -x if x < 0 else x if x = 24?",
+    "prior": null
+  },
+  {
+    "template": 8,
+    "expr": "-x if x < 0 else x",
+    "key": 24,
+    "x": 24,
+    "question": "New input: x = 24. Please recalculate.",
+    "prior": "Calculate -x if x < 0 else x for x = 7."
+  },
+  {
+    "template": 1,
+    "expr": "len(range(-5,x,2))",
+    "key": 15,
+    "x": 24,
+    "question": "When x is 24, compute len(range(-5,x,2)).",
+    "prior": null
+  },
+  {
+    "template": 2,
+    "expr": "len(range(-5,x,2))",
+    "key": 15,
+    "x": 24,
+    "question": "I changed x from 12 to 24. What is len(range(-5,x,2))?",
+    "prior": null
+  },
+  {
+    "template": 3,
+    "expr": "len(range(-5,x,2))",
+    "key": 15,
+    "x": 24,
+    "question": "Assume x = 24. Find the value of len(range(-5,x,2)).",
+    "prior": null
+  },
+  {
+    "template": 4,
+    "expr": "len(range(-5,x,2))",
+    "key": 15,
+    "x": 24,
+    "question": "Now set x to 24. What does it return?",
+    "prior": "Can you explain `len(range(-5,x,2))` for x = 7?"
+  },
+  {
+    "template": 5,
+    "expr": "len(range(-5,x,2))",
+    "key": 15,
+    "x": 24,
+    "question": "How would len(range(-5,x,2)) evaluate if x = 24?",
+    "prior": null
+  },
+  {
+    "template": 6,
+    "expr": "len(range(-5,x,2))",
+    "key": 15,
+    "x": 24,
+    "question": "If x = 24, evaluate `len(range(-5,x,2))` without running it.",
+    "prior": null
+  },
+  {
+    "template": 7,
+    "expr": "len(range(-5,x,2))",
+    "key": 15,
+    "x": 24,
+    "question": "What is len(range(-5,x,2)) if x = 24?",
+    "prior": null
+  },
+  {
+    "template": 8,
+    "expr": "len(range(-5,x,2))",
+    "key": 15,
+    "x": 24,
+    "question": "New input: x = 24. Please recalculate.",
+    "prior": "Calculate len(range(-5,x,2)) for x = 7."
+  },
+  {
+    "template": 1,
+    "expr": "sum(range(x,0,-1))",
+    "key": 300,
+    "x": 24,
+    "question": "When x is 24, compute sum(range(x,0,-1)).",
+    "prior": null
+  },
+  {
+    "template": 2,
+    "expr": "sum(range(x,0,-1))",
+    "key": 300,
+    "x": 24,
+    "question": "I changed x from 12 to 24. What is sum(range(x,0,-1))?",
+    "prior": null
+  },
+  {
+    "template": 3,
+    "expr": "sum(range(x,0,-1))",
+    "key": 300,
+    "x": 24,
+    "question": "Assume x = 24. Find the value of sum(range(x,0,-1)).",
+    "prior": null
+  },
+  {
+    "template": 4,
+    "expr": "sum(range(x,0,-1))",
+    "key": 300,
+    "x": 24,
+    "question": "Now set x to 24. What does it return?",
+    "prior": "Can you explain `sum(range(x,0,-1))` for x = 7?"
+  },
+  {
+    "template": 5,
+    "expr": "sum(range(x,0,-1))",
+    "key": 300,
+    "x": 24,
+    "question": "How would sum(range(x,0,-1)) evaluate if x = 24?",
+    "prior": null
+  },
+  {
+    "template": 6,
+    "expr": "sum(range(x,0,-1))",
+    "key": 300,
+    "x": 24,
+    "question": "If x = 24, evaluate `sum(range(x,0,-1))` without running it.",
+    "prior": null
+  },
+  {
+    "template": 7,
+    "expr": "sum(range(x,0,-1))",
+    "key": 300,
+    "x": 24,
+    "question": "What is sum(range(x,0,-1)) if x = 24?",
+    "prior": null
+  },
+  {
+    "template": 8,
+    "expr": "sum(range(x,0,-1))",
+    "key": 300,
+    "x": 24,
+    "question": "New input: x = 24. Please recalculate.",
+    "prior": "Calculate sum(range(x,0,-1)) for x = 7."
+  },
+  {
+    "template": 1,
+    "expr": "[3,8,13][x % 3]",
+    "key": 3,
+    "x": 24,
+    "question": "When x is 24, compute [3,8,13][x % 3].",
+    "prior": null
+  },
+  {
+    "template": 2,
+    "expr": "[3,8,13][x % 3]",
+    "key": 3,
+    "x": 24,
+    "question": "I changed x from 12 to 24. What is [3,8,13][x % 3]?",
+    "prior": null
+  },
+  {
+    "template": 3,
+    "expr": "[3,8,13][x % 3]",
+    "key": 3,
+    "x": 24,
+    "question": "Assume x = 24. Find the value of [3,8,13][x % 3].",
+    "prior": null
+  },
+  {
+    "template": 4,
+    "expr": "[3,8,13][x % 3]",
+    "key": 3,
+    "x": 24,
+    "question": "Now set x to 24. What does it return?",
+    "prior": "Can you explain `[3,8,13][x % 3]` for x = 7?"
+  },
+  {
+    "template": 5,
+    "expr": "[3,8,13][x % 3]",
+    "key": 3,
+    "x": 24,
+    "question": "How would [3,8,13][x % 3] evaluate if x = 24?",
+    "prior": null
+  },
+  {
+    "template": 6,
+    "expr": "[3,8,13][x % 3]",
+    "key": 3,
+    "x": 24,
+    "question": "If x = 24, evaluate `[3,8,13][x % 3]` without running it.",
+    "prior": null
+  },
+  {
+    "template": 7,
+    "expr": "[3,8,13][x % 3]",
+    "key": 3,
+    "x": 24,
+    "question": "What is [3,8,13][x % 3] if x = 24?",
+    "prior": null
+  },
+  {
+    "template": 8,
+    "expr": "[3,8,13][x % 3]",
+    "key": 3,
+    "x": 24,
+    "question": "New input: x = 24. Please recalculate.",
+    "prior": "Calculate [3,8,13][x % 3] for x = 7."
+  },
+  {
+    "template": 1,
+    "expr": "[x+1,x-1][-1]",
+    "key": 23,
+    "x": 24,
+    "question": "When x is 24, compute [x+1,x-1][-1].",
+    "prior": null
+  },
+  {
+    "template": 2,
+    "expr": "[x+1,x-1][-1]",
+    "key": 23,
+    "x": 24,
+    "question": "I changed x from 12 to 24. What is [x+1,x-1][-1]?",
+    "prior": null
+  },
+  {
+    "template": 3,
+    "expr": "[x+1,x-1][-1]",
+    "key": 23,
+    "x": 24,
+    "question": "Assume x = 24. Find the value of [x+1,x-1][-1].",
+    "prior": null
+  },
+  {
+    "template": 4,
+    "expr": "[x+1,x-1][-1]",
+    "key": 23,
+    "x": 24,
+    "question": "Now set x to 24. What does it return?",
+    "prior": "Can you explain `[x+1,x-1][-1]` for x = 7?"
+  },
+  {
+    "template": 5,
+    "expr": "[x+1,x-1][-1]",
+    "key": 23,
+    "x": 24,
+    "question": "How would [x+1,x-1][-1] evaluate if x = 24?",
+    "prior": null
+  },
+  {
+    "template": 6,
+    "expr": "[x+1,x-1][-1]",
+    "key": 23,
+    "x": 24,
+    "question": "If x = 24, evaluate `[x+1,x-1][-1]` without running it.",
+    "prior": null
+  },
+  {
+    "template": 7,
+    "expr": "[x+1,x-1][-1]",
+    "key": 23,
+    "x": 24,
+    "question": "What is [x+1,x-1][-1] if x = 24?",
+    "prior": null
+  },
+  {
+    "template": 8,
+    "expr": "[x+1,x-1][-1]",
+    "key": 23,
+    "x": 24,
+    "question": "New input: x = 24. Please recalculate.",
+    "prior": "Calculate [x+1,x-1][-1] for x = 7."
+  }
+]

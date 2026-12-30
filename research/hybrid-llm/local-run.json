@@ -1,0 +1,56 @@
+{
+  "scenario": "One fixed example, same learner, four identical concurrent requests then one repeat",
+  "totalMs": 3919,
+  "concurrent": [
+    {
+      "provider": "Ollama · llama3.2:latest",
+      "via": "generated",
+      "elapsed": 3881,
+      "sources": [
+        "mentor/bounds",
+        "python/3",
+        "example/bounds"
+      ]
+    },
+    {
+      "provider": "Ollama · llama3.2:latest",
+      "via": "shared",
+      "elapsed": 3893,
+      "sources": [
+        "mentor/bounds",
+        "python/3",
+        "example/bounds"
+      ]
+    },
+    {
+      "provider": "Ollama · llama3.2:latest",
+      "via": "shared",
+      "elapsed": 3894,
+      "sources": [
+        "mentor/bounds",
+        "python/3",
+        "example/bounds"
+      ]
+    },
+    {
+      "provider": "Ollama · llama3.2:latest",
+      "via": "shared",
+      "elapsed": 3894,
+      "sources": [
+        "mentor/bounds",
+        "python/3",
+        "example/bounds"
+      ]
+    }
+  ],
+  "repeat": {
+    "provider": "Ollama · llama3.2:latest",
+    "via": "cache",
+    "elapsed": 0,
+    "sources": [
+      "mentor/bounds",
+      "python/3",
+      "example/bounds"
+    ]
+  }
+}

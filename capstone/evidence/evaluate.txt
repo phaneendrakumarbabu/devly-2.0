@@ -1,0 +1,14 @@
+npm run evaluate
+Exit code 0
+
+> code-crafters@0.1.0 evaluate
+> tsx scripts/evaluate-forecast.ts
+
+Simulation only. Second-run practice answers, scored before each update.
+{ simulatedLearners: 100, predictions: 1737 }
+┌──────────┬─────────────────────┬────────────────────┬────────────────────┐
+│ (index)  │ brier               │ accuracy           │ f1                 │
+├──────────┼─────────────────────┼────────────────────┼────────────────────┤
+│ logistic │ 0.16076053617943295 │ 0.8111686816350029 │ 0.8950735764555342 │
+│ baseline │ 0.15949760751696485 │ 0.816350028785262  │ 0.8984399872652021 │
+└──────────┴─────────────────────┴────────────────────┴────────────────────┘

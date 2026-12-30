@@ -1,0 +1,67 @@
+
+> code-crafters@0.1.0 test
+> tsx --test tests/learning.test.ts tests/forecast.test.ts tests/mentor.test.ts tests/placement.test.ts tests/support-check.test.ts tests/hybrid-mentor.test.ts tests/phase16.test.ts tests/phase17.test.ts tests/upgrades.test.ts tests/phase18.test.ts
+
+✔ forecasts begin after the diagnostic and react to prior evidence (13.6959ms)
+✔ every logged forecast is identical to the prediction before the answer (16.9413ms)
+✔ training transfers only the supplied learner model and leaves it unmodified (1.8299ms)
+✔ final questions cannot affect model training, predictions or skill gaps (20.2299ms)
+✔ Brier, F1 and accuracy handle both classes and empty data (0.7102ms)
+✔ retrieval uses Devly excerpts, not answer keys or Python context for Java (3.8421ms)
+✔ default is local and cannot spill to cloud on invalid replies (31.4761ms)
+✔ auto routes by complexity, validates output and falls back both ways (1.5012ms)
+✔ requests coalesce per learner, expire, isolate users and retry failures (1.4448ms)
+✔ bounded queues reject overflow and expire waiting tasks (26.4131ms)
+✔ guest requests cannot supply custom code through the example route (4.8909ms)
+✔ curated examples use verified traces only for exact matches (2.0061ms)
+✔ diagnostic alone cannot unlock prerequisites (2.8552ms)
+✔ weakest available skill comes first, even when a locked skill scores lower (0.9585ms)
+✔ missed practice can be recovered and a zero baseline can reach mastery (6.9489ms)
+✔ rejects malformed answers and client-supplied scores (110.8607ms)
+✔ complete track has 28 questions, each with exactly one correct option and no key in the prompt (80.1474ms)
+✔ classifies the example diagnostics and supports traceback and compiler formats (2.9613ms)
+✔ each category has progressive hints and a single valid drill answer (0.3594ms)
+✔ metadata excludes raw code and diagnostics, malformed Gemini feedback is rejected (3.9881ms)
+✔ reopening a report does not inflate counts and recent history is bounded (0.934ms)
+✔ Gemini requests need authentication and are disabled for the local demo (20.6256ms)
+✔ mentor passes validated inputs to the model and handles invalid or unavailable output (6.6433ms)
+✔ local and cloud stay within provider boundaries, auto can recover (8.6068ms)
+✔ browser memory is scoped, validated and bounded for follow-ups (5.8918ms)
+✔ follow-ups carry context and retrieval while concurrent learners stay separate (112.3359ms)
+✔ all probes resolve from explicit text and remembered questions (15.7437ms)
+✔ bounded Python subset handles signs, precedence and lazy branches (2.4053ms)
+✔ wrong model answer is replaced and missing expression prompts clarification (113.855ms)
+✔ last assignment wins and inline expressions take precedence over stale history (17.0915ms)
+✔ seed zero and nonzero drive scheduling, forecasting and replay together (222.3464ms)
+✔ admin model selection isolates cached and in-flight requests (321.3378ms)
+✔ word boundaries, aliases and job coverage are deterministic (8.7367ms)
+✔ all seven career paths include a task for each template skill and three interview prompts (1.3476ms)
+✔ the plan prioritises gaps and excludes résumé text and invalid completion markers (2.4523ms)
+✔ interview checklist and AI feedback only use approved fields (34.4773ms)
+✔ support check respects the audit window and rejects inconsistent histories (4.8325ms)
+✔ first practice comparisons change only other topics and preserve actual records (4.6357ms)
+✔ a changed next question and a changed earlier path are excluded separately (14.1381ms)
+✔ a stronger forecast never triggers removal of help (0.7029ms)
+✔ verifyHintAgainstDiagnostic replaces explicitly mismatched diagnoses (4.3006ms)
+✔ verifyHintAgainstDiagnostic preserves aligned hints (1.7013ms)
+✔ extended bank adds 4 topics and 56 unique curated items (84 total) (1.2798ms)
+✔ nextItemFair balances Decisions vs Loops ties across seeds reproducibly (10.7693ms)
+ℹ tests 44
+ℹ suites 0
+ℹ pass 44
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 2510.8448
+test exit 0
+
+> code-crafters@0.1.0 typecheck
+> tsc --noEmit
+
+src/lib/learning.ts(34,17): error TS7023: 'nextItem' implicitly has return type 'any' because it does not have a return type annotation and is referenced directly or indirectly in one of its return expressions.
+src/lib/learning.ts(61,17): error TS7023: 'nextItemFair' implicitly has return type 'any' because it does not have a return type annotation and is referenced directly or indirectly in one of its return expressions.
+tests/phase18.test.ts(15,19): error TS2339: Property 'result' does not exist on type '{ readonly missing: true; } | { readonly result: number; readonly steps: string[]; readonly missing: false; readonly expr: string; readonly variable: string; readonly x: number; }'.
+  Property 'result' does not exist on type '{ readonly missing: true; }'.
+tsc exit 2
+lint exit 0

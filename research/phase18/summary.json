@@ -1,0 +1,234 @@
+{
+  "frozen": {
+    "histories": 32512,
+    "changedPath": 6824,
+    "changedTarget": 2616,
+    "comparable": 185632,
+    "switches": 11780,
+    "noComparison": 0,
+    "sensitive": 4283,
+    "eligible": 13776,
+    "offers": 2052,
+    "marginHits": 1820,
+    "randomHits": 318.70410720825924
+  },
+  "fixed": {
+    "histories": 32512,
+    "changedPath": 6824,
+    "changedTarget": 2616,
+    "comparable": 185632,
+    "switches": 30716,
+    "noComparison": 0,
+    "sensitive": 10552,
+    "eligible": 20319,
+    "offers": 5222,
+    "marginHits": 5011.666666666667,
+    "randomHits": 1371.1035854109728,
+    "oldWrongTarget": 0,
+    "oldRejected": 0
+  },
+  "numeric": {
+    "histories": 260096,
+    "changedPath": 54976,
+    "changedTarget": 20800,
+    "comparable": 1484800,
+    "switches": 245760,
+    "noComparison": 0,
+    "sensitive": 84448,
+    "eligible": 162552,
+    "offers": 41776,
+    "marginHits": 40093.333333333336,
+    "randomHits": 10968.828683287782,
+    "oldWrongTarget": 10592,
+    "oldRejected": 18432,
+    "target_concordance_after": 260096,
+    "eligible_overlap": 0.959721690284693
+  },
+  "hashed": {
+    "histories": 520192,
+    "changedPath": 113896,
+    "changedTarget": 43864,
+    "comparable": 2963392,
+    "switches": 491464,
+    "noComparison": 0,
+    "sensitive": 169017,
+    "eligible": 325116,
+    "offers": 83696,
+    "marginHits": 80344.66666666667,
+    "randomHits": 22011.54528901933,
+    "oldWrongTarget": 11340,
+    "oldRejected": 20544,
+    "target_concordance_after": 520192,
+    "eligible_overlap": 0.9599582616453196
+  },
+  "beforeH": {
+    "raw": [
+      4,
+      1
+    ],
+    "answer": [
+      4,
+      1
+    ]
+  },
+  "unassistedH": {
+    "raw": [
+      2,
+      2
+    ],
+    "answer": [
+      8,
+      8
+    ]
+  },
+  "unassistedE": {
+    "raw": [
+      2,
+      2
+    ],
+    "answer": [
+      8,
+      8
+    ]
+  },
+  "unassistedM": 16,
+  "afterH": {
+    "raw": [
+      7,
+      7
+    ],
+    "answer": [
+      8,
+      8
+    ]
+  },
+  "afterE": {
+    "raw": [
+      7,
+      7
+    ],
+    "answer": [
+      8,
+      8
+    ]
+  },
+  "afterM": 16,
+  "edge": {
+    "checked": 16,
+    "old_wrong": 5
+  },
+  "challenge": {
+    "old": {
+      "general": 432,
+      "exact": 144
+    },
+    "interim": {
+      "exact": 288,
+      "general": 288
+    },
+    "current": {
+      "exact": 360,
+      "general": 216
+    }
+  },
+  "grid": {
+    "old": {
+      "exact": 144,
+      "clarify": 72,
+      "wrong": 72,
+      "general": 288
+    },
+    "interim": {
+      "exact": 360,
+      "general": 216
+    },
+    "current": {
+      "exact": 576
+    }
+  },
+  "burst": [
+    2009,
+    5585.5,
+    9113,
+    9117
+  ],
+  "hints": {
+    "llama3.2:latest": {
+      "scores": {
+        "NoDiag": 6,
+        "Base": 19,
+        "+Ret": 12,
+        "+Exec": 29,
+        "+Ret+Exec": 31
+      },
+      "gain": 2,
+      "loss": 9,
+      "p": 0.0654296875,
+      "p_bonferroni": 0.130859375,
+      "valid": 210,
+      "transport_ok": 210
+    },
+    "qwen2.5-coder:7b": {
+      "scores": {
+        "NoDiag": 21,
+        "Base": 32,
+        "+Ret": 30,
+        "+Exec": 41,
+        "+Ret+Exec": 41
+      },
+      "gain": 0,
+      "loss": 2,
+      "p": 0.5,
+      "p_bonferroni": 1,
+      "valid": 210,
+      "transport_ok": 210
+    }
+  },
+  "priorHints": {
+    "llama3.2:latest": {
+      "scores": {
+        "NoDiag": 6,
+        "Base": 19,
+        "+Ret": 12,
+        "+Exec": 29,
+        "+Ret+Exec": 31
+      },
+      "gain": 2,
+      "loss": 9,
+      "p": 0.0654296875,
+      "p_bonferroni": 0.130859375,
+      "valid": 210,
+      "transport_ok": 210
+    },
+    "qwen2.5-coder:7b": {
+      "scores": {
+        "NoDiag": 21,
+        "Base": 32,
+        "+Ret": 30,
+        "+Exec": 41,
+        "+Ret+Exec": 41
+      },
+      "gain": 0,
+      "loss": 2,
+      "p": 0.5,
+      "p_bonferroni": 1,
+      "valid": 210,
+      "transport_ok": 210
+    }
+  },
+  "llama_repeat": {
+    "scores": {
+      "NoDiag": 6,
+      "Base": 19,
+      "+Ret": 12,
+      "+Exec": 29,
+      "+Ret+Exec": 32
+    },
+    "gain": 2,
+    "loss": 9,
+    "p": 0.0654296875,
+    "p_bonferroni": 0.130859375,
+    "valid": 210,
+    "transport_ok": 210
+  }
+}

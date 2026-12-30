@@ -1,0 +1,49 @@
+{
+  "workload": "Single burst, four synthetic identities, distinct local prompts, server function only",
+  "wallMs": 13921,
+  "successful": 4,
+  "medianMs": 8429.5,
+  "maxMs": 13908,
+  "rows": [
+    {
+      "case": 1,
+      "status": 200,
+      "ms": 2669,
+      "ok": true,
+      "model": "llama3.2:latest",
+      "notes": [
+        "Expressions"
+      ]
+    },
+    {
+      "case": 2,
+      "status": 200,
+      "ms": 6610,
+      "ok": true,
+      "model": "llama3.2:latest",
+      "notes": [
+        "Loops"
+      ]
+    },
+    {
+      "case": 3,
+      "status": 200,
+      "ms": 10249,
+      "ok": true,
+      "model": "llama3.2:latest",
+      "notes": [
+        "Lists"
+      ]
+    },
+    {
+      "case": 4,
+      "status": 200,
+      "ms": 13908,
+      "ok": true,
+      "model": "llama3.2:latest",
+      "notes": [
+        "Decisions"
+      ]
+    }
+  ]
+}

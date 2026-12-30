@@ -1,0 +1,6 @@
+policy,mean_steps,sd_steps,tie_decisions,tie_loops,mean_expr,mean_dec,mean_loops,mean_lists,diag_acc,final_acc
+curriculum,26.595,7.191,93,0,6.62,6.74,6.49,6.75,0.575,0.799
+reverse,26.65,7.83,0,74,6.62,6.63,6.76,6.63,0.575,0.796
+random_tie,26.8,7.637,45,35,6.61,7.08,6.63,6.49,0.575,0.805
+round_robin,26.8,7.231,82,0,6.62,7.09,6.87,6.21,0.575,0.811
+random_elig,26.885,7.096,57,25,6.62,6.97,6.66,6.63,0.575,0.795

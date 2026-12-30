@@ -1,0 +1,5186 @@
+[
+  {
+    "template": 1,
+    "x": -19,
+    "expr": "(x - 3) * 2",
+    "key": -44,
+    "old": "general",
+    "interim": "exact",
+    "current": "exact"
+  },
+  {
+    "template": 2,
+    "x": -19,
+    "expr": "(x - 3) * 2",
+    "key": -44,
+    "old": "general",
+    "interim": "general",
+    "current": "general"
+  },
+  {
+    "template": 3,
+    "x": -19,
+    "expr": "(x - 3) * 2",
+    "key": -44,
+    "old": "general",
+    "interim": "general",
+    "current": "exact"
+  },
+  {
+    "template": 4,
+    "x": -19,
+    "expr": "(x - 3) * 2",
+    "key": -44,
+    "old": "exact",
+    "interim": "exact",
+    "current": "exact"
+  },
+  {
+    "template": 5,
+    "x": -19,
+    "expr": "(x - 3) * 2",
+    "key": -44,
+    "old": "general",
+    "interim": "general",
+    "current": "general"
+  },
+  {
+    "template": 6,
+    "x": -19,
+    "expr": "(x - 3) * 2",
+    "key": -44,
+    "old": "exact",
+    "interim": "exact",
+    "current": "exact"
+  },
+  {
+    "template": 7,
+    "x": -19,
+    "expr": "(x - 3) * 2",
+    "key": -44,
+    "old": "general",
+    "interim": "exact",
+    "current": "exact"
+  },
+  {
+    "template": 8,
+    "x": -19,
+    "expr": "(x - 3) * 2",
+    "key": -44,
+    "old": "general",
+    "interim": "general",
+    "current": "general"
+  },
+  {
+    "template": 1,
+    "x": -19,
+    "expr": "x // 4",
+    "key": -5,
+    "old": "general",
+    "interim": "exact",
+    "current": "exact"
+  },
+  {
+    "template": 2,
+    "x": -19,
+    "expr": "x // 4",
+    "key": -5,
+    "old": "general",
+    "interim": "general",
+    "current": "general"
+  },
+  {
+    "template": 3,
+    "x": -19,
+    "expr": "x // 4",
+    "key": -5,
+    "old": "general",
+    "interim": "general",
+    "current": "exact"
+  },
+  {
+    "template": 4,
+    "x": -19,
+    "expr": "x // 4",
+    "key": -5,
+    "old": "exact",
+    "interim": "exact",
+    "current": "exact"
+  },
+  {
+    "template": 5,
+    "x": -19,
+    "expr": "x // 4",
+    "key": -5,
+    "old": "general",
+    "interim": "general",
+    "current": "general"
+  },
+  {
+    "template": 6,
+    "x": -19,
+    "expr": "x // 4",
+    "key": -5,
+    "old": "exact",
+    "interim": "exact",
+    "current": "exact"
+  },
+  {
+    "template": 7,
+    "x": -19,
+    "expr": "x // 4",
+    "key": -5,
+    "old": "general",
+    "interim": "exact",
+    "current": "exact"
+  },
+  {
+    "template": 8,
+    "x": -19,
+    "expr": "x // 4",
+    "key": -5,
+    "old": "general",
+    "interim": "general",
+    "current": "general"
+  },
+  {
+    "template": 1,
+    "x": -19,
+    "expr": "x % 5",
+    "key": 1,
+    "old": "general",
+    "interim": "exact",
+    "current": "exact"
+  },
+  {
+    "template": 2,
+    "x": -19,
+    "expr": "x % 5",
+    "key": 1,
+    "old": "general",
+    "interim": "general",
+    "current": "general"
+  },
+  {
+    "template": 3,
+    "x": -19,
+    "expr": "x % 5",
+    "key": 1,
+    "old": "general",
+    "interim": "general",
+    "current": "exact"
+  },
+  {
+    "template": 4,
+    "x": -19,
+    "expr": "x % 5",
+    "key": 1,
+    "old": "exact",
+    "interim": "exact",
+    "current": "exact"
+  },
+  {
+    "template": 5,
+    "x": -19,
+    "expr": "x % 5",
+    "key": 1,
+    "old": "general",
+    "interim": "general",
+    "current": "general"
+  },
+  {
+    "template": 6,
+    "x": -19,
+    "expr": "x % 5",
+    "key": 1,
+    "old": "exact",
+    "interim": "exact",
+    "current": "exact"
+  },
+  {
+    "template": 7,
+    "x": -19,
+    "expr": "x % 5",
+    "key": 1,
+    "old": "general",
+    "interim": "exact",
+    "current": "exact"
+  },
+  {
+    "template": 8,
+    "x": -19,
+    "expr": "x % 5",
+    "key": 1,
+    "old": "general",
+    "interim": "general",
+    "current": "general"
+  },
+  {
+    "template": 1,
+    "x": -19,
+    "expr": "-x if x < 0 else x",
+    "key": 19,
+    "old": "general",
+    "interim": "exact",
+    "current": "exact"
+  },
+  {
+    "template": 2,
+    "x": -19,
+    "expr": "-x if x < 0 else x",
+    "key": 19,
+    "old": "general",
+    "interim": "general",
+    "current": "general"
+  },
+  {
+    "template": 3,
+    "x": -19,
+    "expr": "-x if x < 0 else x",
+    "key": 19,
+    "old": "general",
+    "interim": "general",
+    "current": "exact"
+  },
+  {
+    "template": 4,
+    "x": -19,
+    "expr": "-x if x < 0 else x",
+    "key": 19,
+    "old": "exact",
+    "interim": "exact",
+    "current": "exact"
+  },
+  {
+    "template": 5,
+    "x": -19,
+    "expr": "-x if x < 0 else x",
+    "key": 19,
+    "old": "general",
+    "interim": "general",
+    "current": "general"
+  },
+  {
+    "template": 6,
+    "x": -19,
+    "expr": "-x if x < 0 else x",
+    "key": 19,
+    "old": "exact",
+    "interim": "exact",
+    "current": "exact"
+  },
+  {
+    "template": 7,
+    "x": -19,
+    "expr": "-x if x < 0 else x",
+    "key": 19,
+    "old": "general",
+    "interim": "exact",
+    "current": "exact"
+  },
+  {
+    "template": 8,
+    "x": -19,
+    "expr": "-x if x < 0 else x",
+    "key": 19,
+    "old": "general",
+    "interim": "general",
+    "current": "general"
+  },
+  {
+    "template": 1,
+    "x": -19,
+    "expr": "len(range(-5,x,2))",
+    "key": 0,
+    "old": "general",
+    "interim": "exact",
+    "current": "exact"
+  },
+  {
+    "template": 2,
+    "x": -19,
+    "expr": "len(range(-5,x,2))",
+    "key": 0,
+    "old": "general",
+    "interim": "general",
+    "current": "general"
+  },
+  {
+    "template": 3,
+    "x": -19,
+    "expr": "len(range(-5,x,2))",
+    "key": 0,
+    "old": "general",
+    "interim": "general",
+    "current": "exact"
+  },
+  {
+    "template": 4,
+    "x": -19,
+    "expr": "len(range(-5,x,2))",
+    "key": 0,
+    "old": "exact",
+    "interim": "exact",
+    "current": "exact"
+  },
+  {
+    "template": 5,
+    "x": -19,
+    "expr": "len(range(-5,x,2))",
+    "key": 0,
+    "old": "general",
+    "interim": "general",
+    "current": "general"
+  },
+  {
+    "template": 6,
+    "x": -19,
+    "expr": "len(range(-5,x,2))",
+    "key": 0,
+    "old": "exact",
+    "interim": "exact",
+    "current": "exact"
+  },
+  {
+    "template": 7,
+    "x": -19,
+    "expr": "len(range(-5,x,2))",
+    "key": 0,
+    "old": "general",
+    "interim": "exact",
+    "current": "exact"
+  },
+  {
+    "template": 8,
+    "x": -19,
+    "expr": "len(range(-5,x,2))",
+    "key": 0,
+    "old": "general",
+    "interim": "general",
+    "current": "general"
+  },
+  {
+    "template": 1,
+    "x": -19,
+    "expr": "sum(range(x,0,-1))",
+    "key": 0,
+    "old": "general",
+    "interim": "exact",
+    "current": "exact"
+  },
+  {
+    "template": 2,
+    "x": -19,
+    "expr": "sum(range(x,0,-1))",
+    "key": 0,
+    "old": "general",
+    "interim": "general",
+    "current": "general"
+  },
+  {
+    "template": 3,
+    "x": -19,
+    "expr": "sum(range(x,0,-1))",
+    "key": 0,
+    "old": "general",
+    "interim": "general",
+    "current": "exact"
+  },
+  {
+    "template": 4,
+    "x": -19,
+    "expr": "sum(range(x,0,-1))",
+    "key": 0,
+    "old": "exact",
+    "interim": "exact",
+    "current": "exact"
+  },
+  {
+    "template": 5,
+    "x": -19,
+    "expr": "sum(range(x,0,-1))",
+    "key": 0,
+    "old": "general",
+    "interim": "general",
+    "current": "general"
+  },
+  {
+    "template": 6,
+    "x": -19,
+    "expr": "sum(range(x,0,-1))",
+    "key": 0,
+    "old": "exact",
+    "interim": "exact",
+    "current": "exact"
+  },
+  {
+    "template": 7,
+    "x": -19,
+    "expr": "sum(range(x,0,-1))",
+    "key": 0,
+    "old": "general",
+    "interim": "exact",
+    "current": "exact"
+  },
+  {
+    "template": 8,
+    "x": -19,
+    "expr": "sum(range(x,0,-1))",
+    "key": 0,
+    "old": "general",
+    "interim": "general",
+    "current": "general"
+  },
+  {
+    "template": 1,
+    "x": -19,
+    "expr": "[3,8,13][x % 3]",
+    "key": 13,
+    "old": "general",
+    "interim": "exact",
+    "current": "exact"
+  },
+  {
+    "template": 2,
+    "x": -19,
+    "expr": "[3,8,13][x % 3]",
+    "key": 13,
+    "old": "general",
+    "interim": "general",
+    "current": "general"
+  },
+  {
+    "template": 3,
+    "x": -19,
+    "expr": "[3,8,13][x % 3]",
+    "key": 13,
+    "old": "general",
+    "interim": "general",
+    "current": "exact"
+  },
+  {
+    "template": 4,
+    "x": -19,
+    "expr": "[3,8,13][x % 3]",
+    "key": 13,
+    "old": "exact",
+    "interim": "exact",
+    "current": "exact"
+  },
+  {
+    "template": 5,
+    "x": -19,
+    "expr": "[3,8,13][x % 3]",
+    "key": 13,
+    "old": "general",
+    "interim": "general",
+    "current": "general"
+  },
+  {
+    "template": 6,
+    "x": -19,
+    "expr": "[3,8,13][x % 3]",
+    "key": 13,
+    "old": "exact",
+    "interim": "exact",
+    "current": "exact"
+  },
+  {
+    "template": 7,
+    "x": -19,
+    "expr": "[3,8,13][x % 3]",
+    "key": 13,
+    "old": "general",
+    "interim": "exact",
+    "current": "exact"
+  },
+  {
+    "template": 8,
+    "x": -19,
+    "expr": "[3,8,13][x % 3]",
+    "key": 13,
+    "old": "general",
+    "interim": "general",
+    "current": "general"
+  },
+  {
+    "template": 1,
+    "x": -19,
+    "expr": "[x+1,x-1][-1]",
+    "key": -20,
+    "old": "general",
+    "interim": "exact",
+    "current": "exact"
+  },
+  {
+    "template": 2,
+    "x": -19,
+    "expr": "[x+1,x-1][-1]",
+    "key": -20,
+    "old": "general",
+    "interim": "general",
+    "current": "general"
+  },
+  {
+    "template": 3,
+    "x": -19,
+    "expr": "[x+1,x-1][-1]",
+    "key": -20,
+    "old": "general",
+    "interim": "general",
+    "current": "exact"
+  },
+  {
+    "template": 4,
+    "x": -19,
+    "expr": "[x+1,x-1][-1]",
+    "key": -20,
+    "old": "exact",
+    "interim": "exact",
+    "current": "exact"
+  },
+  {
+    "template": 5,
+    "x": -19,
+    "expr": "[x+1,x-1][-1]",
+    "key": -20,
+    "old": "general",
+    "interim": "general",
+    "current": "general"
+  },
+  {
+    "template": 6,
+    "x": -19,
+    "expr": "[x+1,x-1][-1]",
+    "key": -20,
+    "old": "exact",
+    "interim": "exact",
+    "current": "exact"
+  },
+  {
+    "template": 7,
+    "x": -19,
+    "expr": "[x+1,x-1][-1]",
+    "key": -20,
+    "old": "general",
+    "interim": "exact",
+    "current": "exact"
+  },
+  {
+    "template": 8,
+    "x": -19,
+    "expr": "[x+1,x-1][-1]",
+    "key": -20,
+    "old": "general",
+    "interim": "general",
+    "current": "general"
+  },
+  {
+    "template": 1,
+    "x": -15,
+    "expr": "(x - 3) * 2",
+    "key": -36,
+    "old": "general",
+    "interim": "exact",
+    "current": "exact"
+  },
+  {
+    "template": 2,
+    "x": -15,
+    "expr": "(x - 3) * 2",
+    "key": -36,
+    "old": "general",
+    "interim": "general",
+    "current": "general"
+  },
+  {
+    "template": 3,
+    "x": -15,
+    "expr": "(x - 3) * 2",
+    "key": -36,
+    "old": "general",
+    "interim": "general",
+    "current": "exact"
+  },
+  {
+    "template": 4,
+    "x": -15,
+    "expr": "(x - 3) * 2",
+    "key": -36,
+    "old": "exact",
+    "interim": "exact",
+    "current": "exact"
+  },
+  {
+    "template": 5,
+    "x": -15,
+    "expr": "(x - 3) * 2",
+    "key": -36,
+    "old": "general",
+    "interim": "general",
+    "current": "general"
+  },
+  {
+    "template": 6,
+    "x": -15,
+    "expr": "(x - 3) * 2",
+    "key": -36,
+    "old": "exact",
+    "interim": "exact",
+    "current": "exact"
+  },
+  {
+    "template": 7,
+    "x": -15,
+    "expr": "(x - 3) * 2",
+    "key": -36,
+    "old": "general",
+    "interim": "exact",
+    "current": "exact"
+  },
+  {
+    "template": 8,
+    "x": -15,
+    "expr": "(x - 3) * 2",
+    "key": -36,
+    "old": "general",
+    "interim": "general",
+    "current": "general"
+  },
+  {
+    "template": 1,
+    "x": -15,
+    "expr": "x // 4",
+    "key": -4,
+    "old": "general",
+    "interim": "exact",
+    "current": "exact"
+  },
+  {
+    "template": 2,
+    "x": -15,
+    "expr": "x // 4",
+    "key": -4,
+    "old": "general",
+    "interim": "general",
+    "current": "general"
+  },
+  {
+    "template": 3,
+    "x": -15,
+    "expr": "x // 4",
+    "key": -4,
+    "old": "general",
+    "interim": "general",
+    "current": "exact"
+  },
+  {
+    "template": 4,
+    "x": -15,
+    "expr": "x // 4",
+    "key": -4,
+    "old": "exact",
+    "interim": "exact",
+    "current": "exact"
+  },
+  {
+    "template": 5,
+    "x": -15,
+    "expr": "x // 4",
+    "key": -4,
+    "old": "general",
+    "interim": "general",
+    "current": "general"
+  },
+  {
+    "template": 6,
+    "x": -15,
+    "expr": "x // 4",
+    "key": -4,
+    "old": "exact",
+    "interim": "exact",
+    "current": "exact"
+  },
+  {
+    "template": 7,
+    "x": -15,
+    "expr": "x // 4",
+    "key": -4,
+    "old": "general",
+    "interim": "exact",
+    "current": "exact"
+  },
+  {
+    "template": 8,
+    "x": -15,
+    "expr": "x // 4",
+    "key": -4,
+    "old": "general",
+    "interim": "general",
+    "current": "general"
+  },
+  {
+    "template": 1,
+    "x": -15,
+    "expr": "x % 5",
+    "key": 0,
+    "old": "general",
+    "interim": "exact",
+    "current": "exact"
+  },
+  {
+    "template": 2,
+    "x": -15,
+    "expr": "x % 5",
+    "key": 0,
+    "old": "general",
+    "interim": "general",
+    "current": "general"
+  },
+  {
+    "template": 3,
+    "x": -15,
+    "expr": "x % 5",
+    "key": 0,
+    "old": "general",
+    "interim": "general",
+    "current": "exact"
+  },
+  {
+    "template": 4,
+    "x": -15,
+    "expr": "x % 5",
+    "key": 0,
+    "old": "exact",
+    "interim": "exact",
+    "current": "exact"
+  },
+  {
+    "template": 5,
+    "x": -15,
+    "expr": "x % 5",
+    "key": 0,
+    "old": "general",
+    "interim": "general",
+    "current": "general"
+  },
+  {
+    "template": 6,
+    "x": -15,
+    "expr": "x % 5",
+    "key": 0,
+    "old": "exact",
+    "interim": "exact",
+    "current": "exact"
+  },
+  {
+    "template": 7,
+    "x": -15,
+    "expr": "x % 5",
+    "key": 0,
+    "old": "general",
+    "interim": "exact",
+    "current": "exact"
+  },
+  {
+    "template": 8,
+    "x": -15,
+    "expr": "x % 5",
+    "key": 0,
+    "old": "general",
+    "interim": "general",
+    "current": "general"
+  },
+  {
+    "template": 1,
+    "x": -15,
+    "expr": "-x if x < 0 else x",
+    "key": 15,
+    "old": "general",
+    "interim": "exact",
+    "current": "exact"
+  },
+  {
+    "template": 2,
+    "x": -15,
+    "expr": "-x if x < 0 else x",
+    "key": 15,
+    "old": "general",
+    "interim": "general",
+    "current": "general"
+  },
+  {
+    "template": 3,
+    "x": -15,
+    "expr": "-x if x < 0 else x",
+    "key": 15,
+    "old": "general",
+    "interim": "general",
+    "current": "exact"
+  },
+  {
+    "template": 4,
+    "x": -15,
+    "expr": "-x if x < 0 else x",
+    "key": 15,
+    "old": "exact",
+    "interim": "exact",
+    "current": "exact"
+  },
+  {
+    "template": 5,
+    "x": -15,
+    "expr": "-x if x < 0 else x",
+    "key": 15,
+    "old": "general",
+    "interim": "general",
+    "current": "general"
+  },
+  {
+    "template": 6,
+    "x": -15,
+    "expr": "-x if x < 0 else x",
+    "key": 15,
+    "old": "exact",
+    "interim": "exact",
+    "current": "exact"
+  },
+  {
+    "template": 7,
+    "x": -15,
+    "expr": "-x if x < 0 else x",
+    "key": 15,
+    "old": "general",
+    "interim": "exact",
+    "current": "exact"
+  },
+  {
+    "template": 8,
+    "x": -15,
+    "expr": "-x if x < 0 else x",
+    "key": 15,
+    "old": "general",
+    "interim": "general",
+    "current": "general"
+  },
+  {
+    "template": 1,
+    "x": -15,
+    "expr": "len(range(-5,x,2))",
+    "key": 0,
+    "old": "general",
+    "interim": "exact",
+    "current": "exact"
+  },
+  {
+    "template": 2,
+    "x": -15,
+    "expr": "len(range(-5,x,2))",
+    "key": 0,
+    "old": "general",
+    "interim": "general",
+    "current": "general"
+  },
+  {
+    "template": 3,
+    "x": -15,
+    "expr": "len(range(-5,x,2))",
+    "key": 0,
+    "old": "general",
+    "interim": "general",
+    "current": "exact"
+  },
+  {
+    "template": 4,
+    "x": -15,
+    "expr": "len(range(-5,x,2))",
+    "key": 0,
+    "old": "exact",
+    "interim": "exact",
+    "current": "exact"
+  },
+  {
+    "template": 5,
+    "x": -15,
+    "expr": "len(range(-5,x,2))",
+    "key": 0,
+    "old": "general",
+    "interim": "general",
+    "current": "general"
+  },
+  {
+    "template": 6,
+    "x": -15,
+    "expr": "len(range(-5,x,2))",
+    "key": 0,
+    "old": "exact",
+    "interim": "exact",
+    "current": "exact"
+  },
+  {
+    "template": 7,
+    "x": -15,
+    "expr": "len(range(-5,x,2))",
+    "key": 0,
+    "old": "general",
+    "interim": "exact",
+    "current": "exact"
+  },
+  {
+    "template": 8,
+    "x": -15,
+    "expr": "len(range(-5,x,2))",
+    "key": 0,
+    "old": "general",
+    "interim": "general",
+    "current": "general"
+  },
+  {
+    "template": 1,
+    "x": -15,
+    "expr": "sum(range(x,0,-1))",
+    "key": 0,
+    "old": "general",
+    "interim": "exact",
+    "current": "exact"
+  },
+  {
+    "template": 2,
+    "x": -15,
+    "expr": "sum(range(x,0,-1))",
+    "key": 0,
+    "old": "general",
+    "interim": "general",
+    "current": "general"
+  },
+  {
+    "template": 3,
+    "x": -15,
+    "expr": "sum(range(x,0,-1))",
+    "key": 0,
+    "old": "general",
+    "interim": "general",
+    "current": "exact"
+  },
+  {
+    "template": 4,
+    "x": -15,
+    "expr": "sum(range(x,0,-1))",
+    "key": 0,
+    "old": "exact",
+    "interim": "exact",
+    "current": "exact"
+  },
+  {
+    "template": 5,
+    "x": -15,
+    "expr": "sum(range(x,0,-1))",
+    "key": 0,
+    "old": "general",
+    "interim": "general",
+    "current": "general"
+  },
+  {
+    "template": 6,
+    "x": -15,
+    "expr": "sum(range(x,0,-1))",
+    "key": 0,
+    "old": "exact",
+    "interim": "exact",
+    "current": "exact"
+  },
+  {
+    "template": 7,
+    "x": -15,
+    "expr": "sum(range(x,0,-1))",
+    "key": 0,
+    "old": "general",
+    "interim": "exact",
+    "current": "exact"
+  },
+  {
+    "template": 8,
+    "x": -15,
+    "expr": "sum(range(x,0,-1))",
+    "key": 0,
+    "old": "general",
+    "interim": "general",
+    "current": "general"
+  },
+  {
+    "template": 1,
+    "x": -15,
+    "expr": "[3,8,13][x % 3]",
+    "key": 3,
+    "old": "general",
+    "interim": "exact",
+    "current": "exact"
+  },
+  {
+    "template": 2,
+    "x": -15,
+    "expr": "[3,8,13][x % 3]",
+    "key": 3,
+    "old": "general",
+    "interim": "general",
+    "current": "general"
+  },
+  {
+    "template": 3,
+    "x": -15,
+    "expr": "[3,8,13][x % 3]",
+    "key": 3,
+    "old": "general",
+    "interim": "general",
+    "current": "exact"
+  },
+  {
+    "template": 4,
+    "x": -15,
+    "expr": "[3,8,13][x % 3]",
+    "key": 3,
+    "old": "exact",
+    "interim": "exact",
+    "current": "exact"
+  },
+  {
+    "template": 5,
+    "x": -15,
+    "expr": "[3,8,13][x % 3]",
+    "key": 3,
+    "old": "general",
+    "interim": "general",
+    "current": "general"
+  },
+  {
+    "template": 6,
+    "x": -15,
+    "expr": "[3,8,13][x % 3]",
+    "key": 3,
+    "old": "exact",
+    "interim": "exact",
+    "current": "exact"
+  },
+  {
+    "template": 7,
+    "x": -15,
+    "expr": "[3,8,13][x % 3]",
+    "key": 3,
+    "old": "general",
+    "interim": "exact",
+    "current": "exact"
+  },
+  {
+    "template": 8,
+    "x": -15,
+    "expr": "[3,8,13][x % 3]",
+    "key": 3,
+    "old": "general",
+    "interim": "general",
+    "current": "general"
+  },
+  {
+    "template": 1,
+    "x": -15,
+    "expr": "[x+1,x-1][-1]",
+    "key": -16,
+    "old": "general",
+    "interim": "exact",
+    "current": "exact"
+  },
+  {
+    "template": 2,
+    "x": -15,
+    "expr": "[x+1,x-1][-1]",
+    "key": -16,
+    "old": "general",
+    "interim": "general",
+    "current": "general"
+  },
+  {
+    "template": 3,
+    "x": -15,
+    "expr": "[x+1,x-1][-1]",
+    "key": -16,
+    "old": "general",
+    "interim": "general",
+    "current": "exact"
+  },
+  {
+    "template": 4,
+    "x": -15,
+    "expr": "[x+1,x-1][-1]",
+    "key": -16,
+    "old": "exact",
+    "interim": "exact",
+    "current": "exact"
+  },
+  {
+    "template": 5,
+    "x": -15,
+    "expr": "[x+1,x-1][-1]",
+    "key": -16,
+    "old": "general",
+    "interim": "general",
+    "current": "general"
+  },
+  {
+    "template": 6,
+    "x": -15,
+    "expr": "[x+1,x-1][-1]",
+    "key": -16,
+    "old": "exact",
+    "interim": "exact",
+    "current": "exact"
+  },
+  {
+    "template": 7,
+    "x": -15,
+    "expr": "[x+1,x-1][-1]",
+    "key": -16,
+    "old": "general",
+    "interim": "exact",
+    "current": "exact"
+  },
+  {
+    "template": 8,
+    "x": -15,
+    "expr": "[x+1,x-1][-1]",
+    "key": -16,
+    "old": "general",
+    "interim": "general",
+    "current": "general"
+  },
+  {
+    "template": 1,
+    "x": -12,
+    "expr": "(x - 3) * 2",
+    "key": -30,
+    "old": "general",
+    "interim": "exact",
+    "current": "exact"
+  },
+  {
+    "template": 2,
+    "x": -12,
+    "expr": "(x - 3) * 2",
+    "key": -30,
+    "old": "general",
+    "interim": "general",
+    "current": "general"
+  },
+  {
+    "template": 3,
+    "x": -12,
+    "expr": "(x - 3) * 2",
+    "key": -30,
+    "old": "general",
+    "interim": "general",
+    "current": "exact"
+  },
+  {
+    "template": 4,
+    "x": -12,
+    "expr": "(x - 3) * 2",
+    "key": -30,
+    "old": "exact",
+    "interim": "exact",
+    "current": "exact"
+  },
+  {
+    "template": 5,
+    "x": -12,
+    "expr": "(x - 3) * 2",
+    "key": -30,
+    "old": "general",
+    "interim": "general",
+    "current": "general"
+  },
+  {
+    "template": 6,
+    "x": -12,
+    "expr": "(x - 3) * 2",
+    "key": -30,
+    "old": "exact",
+    "interim": "exact",
+    "current": "exact"
+  },
+  {
+    "template": 7,
+    "x": -12,
+    "expr": "(x - 3) * 2",
+    "key": -30,
+    "old": "general",
+    "interim": "exact",
+    "current": "exact"
+  },
+  {
+    "template": 8,
+    "x": -12,
+    "expr": "(x - 3) * 2",
+    "key": -30,
+    "old": "general",
+    "interim": "general",
+    "current": "general"
+  },
+  {
+    "template": 1,
+    "x": -12,
+    "expr": "x // 4",
+    "key": -3,
+    "old": "general",
+    "interim": "exact",
+    "current": "exact"
+  },
+  {
+    "template": 2,
+    "x": -12,
+    "expr": "x // 4",
+    "key": -3,
+    "old": "general",
+    "interim": "general",
+    "current": "general"
+  },
+  {
+    "template": 3,
+    "x": -12,
+    "expr": "x // 4",
+    "key": -3,
+    "old": "general",
+    "interim": "general",
+    "current": "exact"
+  },
+  {
+    "template": 4,
+    "x": -12,
+    "expr": "x // 4",
+    "key": -3,
+    "old": "exact",
+    "interim": "exact",
+    "current": "exact"
+  },
+  {
+    "template": 5,
+    "x": -12,
+    "expr": "x // 4",
+    "key": -3,
+    "old": "general",
+    "interim": "general",
+    "current": "general"
+  },
+  {
+    "template": 6,
+    "x": -12,
+    "expr": "x // 4",
+    "key": -3,
+    "old": "exact",
+    "interim": "exact",
+    "current": "exact"
+  },
+  {
+    "template": 7,
+    "x": -12,
+    "expr": "x // 4",
+    "key": -3,
+    "old": "general",
+    "interim": "exact",
+    "current": "exact"
+  },
+  {
+    "template": 8,
+    "x": -12,
+    "expr": "x // 4",
+    "key": -3,
+    "old": "general",
+    "interim": "general",
+    "current": "general"
+  },
+  {
+    "template": 1,
+    "x": -12,
+    "expr": "x % 5",
+    "key": 3,
+    "old": "general",
+    "interim": "exact",
+    "current": "exact"
+  },
+  {
+    "template": 2,
+    "x": -12,
+    "expr": "x % 5",
+    "key": 3,
+    "old": "general",
+    "interim": "general",
+    "current": "general"
+  },
+  {
+    "template": 3,
+    "x": -12,
+    "expr": "x % 5",
+    "key": 3,
+    "old": "general",
+    "interim": "general",
+    "current": "exact"
+  },
+  {
+    "template": 4,
+    "x": -12,
+    "expr": "x % 5",
+    "key": 3,
+    "old": "exact",
+    "interim": "exact",
+    "current": "exact"
+  },
+  {
+    "template": 5,
+    "x": -12,
+    "expr": "x % 5",
+    "key": 3,
+    "old": "general",
+    "interim": "general",
+    "current": "general"
+  },
+  {
+    "template": 6,
+    "x": -12,
+    "expr": "x % 5",
+    "key": 3,
+    "old": "exact",
+    "interim": "exact",
+    "current": "exact"
+  },
+  {
+    "template": 7,
+    "x": -12,
+    "expr": "x % 5",
+    "key": 3,
+    "old": "general",
+    "interim": "exact",
+    "current": "exact"
+  },
+  {
+    "template": 8,
+    "x": -12,
+    "expr": "x % 5",
+    "key": 3,
+    "old": "general",
+    "interim": "general",
+    "current": "general"
+  },
+  {
+    "template": 1,
+    "x": -12,
+    "expr": "-x if x < 0 else x",
+    "key": 12,
+    "old": "general",
+    "interim": "exact",
+    "current": "exact"
+  },
+  {
+    "template": 2,
+    "x": -12,
+    "expr": "-x if x < 0 else x",
+    "key": 12,
+    "old": "general",
+    "interim": "general",
+    "current": "general"
+  },
+  {
+    "template": 3,
+    "x": -12,
+    "expr": "-x if x < 0 else x",
+    "key": 12,
+    "old": "general",
+    "interim": "general",
+    "current": "exact"
+  },
+  {
+    "template": 4,
+    "x": -12,
+    "expr": "-x if x < 0 else x",
+    "key": 12,
+    "old": "exact",
+    "interim": "exact",
+    "current": "exact"
+  },
+  {
+    "template": 5,
+    "x": -12,
+    "expr": "-x if x < 0 else x",
+    "key": 12,
+    "old": "general",
+    "interim": "general",
+    "current": "general"
+  },
+  {
+    "template": 6,
+    "x": -12,
+    "expr": "-x if x < 0 else x",
+    "key": 12,
+    "old": "exact",
+    "interim": "exact",
+    "current": "exact"
+  },
+  {
+    "template": 7,
+    "x": -12,
+    "expr": "-x if x < 0 else x",
+    "key": 12,
+    "old": "general",
+    "interim": "exact",
+    "current": "exact"
+  },
+  {
+    "template": 8,
+    "x": -12,
+    "expr": "-x if x < 0 else x",
+    "key": 12,
+    "old": "general",
+    "interim": "general",
+    "current": "general"
+  },
+  {
+    "template": 1,
+    "x": -12,
+    "expr": "len(range(-5,x,2))",
+    "key": 0,
+    "old": "general",
+    "interim": "exact",
+    "current": "exact"
+  },
+  {
+    "template": 2,
+    "x": -12,
+    "expr": "len(range(-5,x,2))",
+    "key": 0,
+    "old": "general",
+    "interim": "general",
+    "current": "general"
+  },
+  {
+    "template": 3,
+    "x": -12,
+    "expr": "len(range(-5,x,2))",
+    "key": 0,
+    "old": "general",
+    "interim": "general",
+    "current": "exact"
+  },
+  {
+    "template": 4,
+    "x": -12,
+    "expr": "len(range(-5,x,2))",
+    "key": 0,
+    "old": "exact",
+    "interim": "exact",
+    "current": "exact"
+  },
+  {
+    "template": 5,
+    "x": -12,
+    "expr": "len(range(-5,x,2))",
+    "key": 0,
+    "old": "general",
+    "interim": "general",
+    "current": "general"
+  },
+  {
+    "template": 6,
+    "x": -12,
+    "expr": "len(range(-5,x,2))",
+    "key": 0,
+    "old": "exact",
+    "interim": "exact",
+    "current": "exact"
+  },
+  {
+    "template": 7,
+    "x": -12,
+    "expr": "len(range(-5,x,2))",
+    "key": 0,
+    "old": "general",
+    "interim": "exact",
+    "current": "exact"
+  },
+  {
+    "template": 8,
+    "x": -12,
+    "expr": "len(range(-5,x,2))",
+    "key": 0,
+    "old": "general",
+    "interim": "general",
+    "current": "general"
+  },
+  {
+    "template": 1,
+    "x": -12,
+    "expr": "sum(range(x,0,-1))",
+    "key": 0,
+    "old": "general",
+    "interim": "exact",
+    "current": "exact"
+  },
+  {
+    "template": 2,
+    "x": -12,
+    "expr": "sum(range(x,0,-1))",
+    "key": 0,
+    "old": "general",
+    "interim": "general",
+    "current": "general"
+  },
+  {
+    "template": 3,
+    "x": -12,
+    "expr": "sum(range(x,0,-1))",
+    "key": 0,
+    "old": "general",
+    "interim": "general",
+    "current": "exact"
+  },
+  {
+    "template": 4,
+    "x": -12,
+    "expr": "sum(range(x,0,-1))",
+    "key": 0,
+    "old": "exact",
+    "interim": "exact",
+    "current": "exact"
+  },
+  {
+    "template": 5,
+    "x": -12,
+    "expr": "sum(range(x,0,-1))",
+    "key": 0,
+    "old": "general",
+    "interim": "general",
+    "current": "general"
+  },
+  {
+    "template": 6,
+    "x": -12,
+    "expr": "sum(range(x,0,-1))",
+    "key": 0,
+    "old": "exact",
+    "interim": "exact",
+    "current": "exact"
+  },
+  {
+    "template": 7,
+    "x": -12,
+    "expr": "sum(range(x,0,-1))",
+    "key": 0,
+    "old": "general",
+    "interim": "exact",
+    "current": "exact"
+  },
+  {
+    "template": 8,
+    "x": -12,
+    "expr": "sum(range(x,0,-1))",
+    "key": 0,
+    "old": "general",
+    "interim": "general",
+    "current": "general"
+  },
+  {
+    "template": 1,
+    "x": -12,
+    "expr": "[3,8,13][x % 3]",
+    "key": 3,
+    "old": "general",
+    "interim": "exact",
+    "current": "exact"
+  },
+  {
+    "template": 2,
+    "x": -12,
+    "expr": "[3,8,13][x % 3]",
+    "key": 3,
+    "old": "general",
+    "interim": "general",
+    "current": "general"
+  },
+  {
+    "template": 3,
+    "x": -12,
+    "expr": "[3,8,13][x % 3]",
+    "key": 3,
+    "old": "general",
+    "interim": "general",
+    "current": "exact"
+  },
+  {
+    "template": 4,
+    "x": -12,
+    "expr": "[3,8,13][x % 3]",
+    "key": 3,
+    "old": "exact",
+    "interim": "exact",
+    "current": "exact"
+  },
+  {
+    "template": 5,
+    "x": -12,
+    "expr": "[3,8,13][x % 3]",
+    "key": 3,
+    "old": "general",
+    "interim": "general",
+    "current": "general"
+  },
+  {
+    "template": 6,
+    "x": -12,
+    "expr": "[3,8,13][x % 3]",
+    "key": 3,
+    "old": "exact",
+    "interim": "exact",
+    "current": "exact"
+  },
+  {
+    "template": 7,
+    "x": -12,
+    "expr": "[3,8,13][x % 3]",
+    "key": 3,
+    "old": "general",
+    "interim": "exact",
+    "current": "exact"
+  },
+  {
+    "template": 8,
+    "x": -12,
+    "expr": "[3,8,13][x % 3]",
+    "key": 3,
+    "old": "general",
+    "interim": "general",
+    "current": "general"
+  },
+  {
+    "template": 1,
+    "x": -12,
+    "expr": "[x+1,x-1][-1]",
+    "key": -13,
+    "old": "general",
+    "interim": "exact",
+    "current": "exact"
+  },
+  {
+    "template": 2,
+    "x": -12,
+    "expr": "[x+1,x-1][-1]",
+    "key": -13,
+    "old": "general",
+    "interim": "general",
+    "current": "general"
+  },
+  {
+    "template": 3,
+    "x": -12,
+    "expr": "[x+1,x-1][-1]",
+    "key": -13,
+    "old": "general",
+    "interim": "general",
+    "current": "exact"
+  },
+  {
+    "template": 4,
+    "x": -12,
+    "expr": "[x+1,x-1][-1]",
+    "key": -13,
+    "old": "exact",
+    "interim": "exact",
+    "current": "exact"
+  },
+  {
+    "template": 5,
+    "x": -12,
+    "expr": "[x+1,x-1][-1]",
+    "key": -13,
+    "old": "general",
+    "interim": "general",
+    "current": "general"
+  },
+  {
+    "template": 6,
+    "x": -12,
+    "expr": "[x+1,x-1][-1]",
+    "key": -13,
+    "old": "exact",
+    "interim": "exact",
+    "current": "exact"
+  },
+  {
+    "template": 7,
+    "x": -12,
+    "expr": "[x+1,x-1][-1]",
+    "key": -13,
+    "old": "general",
+    "interim": "exact",
+    "current": "exact"
+  },
+  {
+    "template": 8,
+    "x": -12,
+    "expr": "[x+1,x-1][-1]",
+    "key": -13,
+    "old": "general",
+    "interim": "general",
+    "current": "general"
+  },
+  {
+    "template": 1,
+    "x": -10,
+    "expr": "(x - 3) * 2",
+    "key": -26,
+    "old": "general",
+    "interim": "exact",
+    "current": "exact"
+  },
+  {
+    "template": 2,
+    "x": -10,
+    "expr": "(x - 3) * 2",
+    "key": -26,
+    "old": "general",
+    "interim": "general",
+    "current": "general"
+  },
+  {
+    "template": 3,
+    "x": -10,
+    "expr": "(x - 3) * 2",
+    "key": -26,
+    "old": "general",
+    "interim": "general",
+    "current": "exact"
+  },
+  {
+    "template": 4,
+    "x": -10,
+    "expr": "(x - 3) * 2",
+    "key": -26,
+    "old": "exact",
+    "interim": "exact",
+    "current": "exact"
+  },
+  {
+    "template": 5,
+    "x": -10,
+    "expr": "(x - 3) * 2",
+    "key": -26,
+    "old": "general",
+    "interim": "general",
+    "current": "general"
+  },
+  {
+    "template": 6,
+    "x": -10,
+    "expr": "(x - 3) * 2",
+    "key": -26,
+    "old": "exact",
+    "interim": "exact",
+    "current": "exact"
+  },
+  {
+    "template": 7,
+    "x": -10,
+    "expr": "(x - 3) * 2",
+    "key": -26,
+    "old": "general",
+    "interim": "exact",
+    "current": "exact"
+  },
+  {
+    "template": 8,
+    "x": -10,
+    "expr": "(x - 3) * 2",
+    "key": -26,
+    "old": "general",
+    "interim": "general",
+    "current": "general"
+  },
+  {
+    "template": 1,
+    "x": -10,
+    "expr": "x // 4",
+    "key": -3,
+    "old": "general",
+    "interim": "exact",
+    "current": "exact"
+  },
+  {
+    "template": 2,
+    "x": -10,
+    "expr": "x // 4",
+    "key": -3,
+    "old": "general",
+    "interim": "general",
+    "current": "general"
+  },
+  {
+    "template": 3,
+    "x": -10,
+    "expr": "x // 4",
+    "key": -3,
+    "old": "general",
+    "interim": "general",
+    "current": "exact"
+  },
+  {
+    "template": 4,
+    "x": -10,
+    "expr": "x // 4",
+    "key": -3,
+    "old": "exact",
+    "interim": "exact",
+    "current": "exact"
+  },
+  {
+    "template": 5,
+    "x": -10,
+    "expr": "x // 4",
+    "key": -3,
+    "old": "general",
+    "interim": "general",
+    "current": "general"
+  },
+  {
+    "template": 6,
+    "x": -10,
+    "expr": "x // 4",
+    "key": -3,
+    "old": "exact",
+    "interim": "exact",
+    "current": "exact"
+  },
+  {
+    "template": 7,
+    "x": -10,
+    "expr": "x // 4",
+    "key": -3,
+    "old": "general",
+    "interim": "exact",
+    "current": "exact"
+  },
+  {
+    "template": 8,
+    "x": -10,
+    "expr": "x // 4",
+    "key": -3,
+    "old": "general",
+    "interim": "general",
+    "current": "general"
+  },
+  {
+    "template": 1,
+    "x": -10,
+    "expr": "x % 5",
+    "key": 0,
+    "old": "general",
+    "interim": "exact",
+    "current": "exact"
+  },
+  {
+    "template": 2,
+    "x": -10,
+    "expr": "x % 5",
+    "key": 0,
+    "old": "general",
+    "interim": "general",
+    "current": "general"
+  },
+  {
+    "template": 3,
+    "x": -10,
+    "expr": "x % 5",
+    "key": 0,
+    "old": "general",
+    "interim": "general",
+    "current": "exact"
+  },
+  {
+    "template": 4,
+    "x": -10,
+    "expr": "x % 5",
+    "key": 0,
+    "old": "exact",
+    "interim": "exact",
+    "current": "exact"
+  },
+  {
+    "template": 5,
+    "x": -10,
+    "expr": "x % 5",
+    "key": 0,
+    "old": "general",
+    "interim": "general",
+    "current": "general"
+  },
+  {
+    "template": 6,
+    "x": -10,
+    "expr": "x % 5",
+    "key": 0,
+    "old": "exact",
+    "interim": "exact",
+    "current": "exact"
+  },
+  {
+    "template": 7,
+    "x": -10,
+    "expr": "x % 5",
+    "key": 0,
+    "old": "general",
+    "interim": "exact",
+    "current": "exact"
+  },
+  {
+    "template": 8,
+    "x": -10,
+    "expr": "x % 5",
+    "key": 0,
+    "old": "general",
+    "interim": "general",
+    "current": "general"
+  },
+  {
+    "template": 1,
+    "x": -10,
+    "expr": "-x if x < 0 else x",
+    "key": 10,
+    "old": "general",
+    "interim": "exact",
+    "current": "exact"
+  },
+  {
+    "template": 2,
+    "x": -10,
+    "expr": "-x if x < 0 else x",
+    "key": 10,
+    "old": "general",
+    "interim": "general",
+    "current": "general"
+  },
+  {
+    "template": 3,
+    "x": -10,
+    "expr": "-x if x < 0 else x",
+    "key": 10,
+    "old": "general",
+    "interim": "general",
+    "current": "exact"
+  },
+  {
+    "template": 4,
+    "x": -10,
+    "expr": "-x if x < 0 else x",
+    "key": 10,
+    "old": "exact",
+    "interim": "exact",
+    "current": "exact"
+  },
+  {
+    "template": 5,
+    "x": -10,
+    "expr": "-x if x < 0 else x",
+    "key": 10,
+    "old": "general",
+    "interim": "general",
+    "current": "general"
+  },
+  {
+    "template": 6,
+    "x": -10,
+    "expr": "-x if x < 0 else x",
+    "key": 10,
+    "old": "exact",
+    "interim": "exact",
+    "current": "exact"
+  },
+  {
+    "template": 7,
+    "x": -10,
+    "expr": "-x if x < 0 else x",
+    "key": 10,
+    "old": "general",
+    "interim": "exact",
+    "current": "exact"
+  },
+  {
+    "template": 8,
+    "x": -10,
+    "expr": "-x if x < 0 else x",
+    "key": 10,
+    "old": "general",
+    "interim": "general",
+    "current": "general"
+  },
+  {
+    "template": 1,
+    "x": -10,
+    "expr": "len(range(-5,x,2))",
+    "key": 0,
+    "old": "general",
+    "interim": "exact",
+    "current": "exact"
+  },
+  {
+    "template": 2,
+    "x": -10,
+    "expr": "len(range(-5,x,2))",
+    "key": 0,
+    "old": "general",
+    "interim": "general",
+    "current": "general"
+  },
+  {
+    "template": 3,
+    "x": -10,
+    "expr": "len(range(-5,x,2))",
+    "key": 0,
+    "old": "general",
+    "interim": "general",
+    "current": "exact"
+  },
+  {
+    "template": 4,
+    "x": -10,
+    "expr": "len(range(-5,x,2))",
+    "key": 0,
+    "old": "exact",
+    "interim": "exact",
+    "current": "exact"
+  },
+  {
+    "template": 5,
+    "x": -10,
+    "expr": "len(range(-5,x,2))",
+    "key": 0,
+    "old": "general",
+    "interim": "general",
+    "current": "general"
+  },
+  {
+    "template": 6,
+    "x": -10,
+    "expr": "len(range(-5,x,2))",
+    "key": 0,
+    "old": "exact",
+    "interim": "exact",
+    "current": "exact"
+  },
+  {
+    "template": 7,
+    "x": -10,
+    "expr": "len(range(-5,x,2))",
+    "key": 0,
+    "old": "general",
+    "interim": "exact",
+    "current": "exact"
+  },
+  {
+    "template": 8,
+    "x": -10,
+    "expr": "len(range(-5,x,2))",
+    "key": 0,
+    "old": "general",
+    "interim": "general",
+    "current": "general"
+  },
+  {
+    "template": 1,
+    "x": -10,
+    "expr": "sum(range(x,0,-1))",
+    "key": 0,
+    "old": "general",
+    "interim": "exact",
+    "current": "exact"
+  },
+  {
+    "template": 2,
+    "x": -10,
+    "expr": "sum(range(x,0,-1))",
+    "key": 0,
+    "old": "general",
+    "interim": "general",
+    "current": "general"
+  },
+  {
+    "template": 3,
+    "x": -10,
+    "expr": "sum(range(x,0,-1))",
+    "key": 0,
+    "old": "general",
+    "interim": "general",
+    "current": "exact"
+  },
+  {
+    "template": 4,
+    "x": -10,
+    "expr": "sum(range(x,0,-1))",
+    "key": 0,
+    "old": "exact",
+    "interim": "exact",
+    "current": "exact"
+  },
+  {
+    "template": 5,
+    "x": -10,
+    "expr": "sum(range(x,0,-1))",
+    "key": 0,
+    "old": "general",
+    "interim": "general",
+    "current": "general"
+  },
+  {
+    "template": 6,
+    "x": -10,
+    "expr": "sum(range(x,0,-1))",
+    "key": 0,
+    "old": "exact",
+    "interim": "exact",
+    "current": "exact"
+  },
+  {
+    "template": 7,
+    "x": -10,
+    "expr": "sum(range(x,0,-1))",
+    "key": 0,
+    "old": "general",
+    "interim": "exact",
+    "current": "exact"
+  },
+  {
+    "template": 8,
+    "x": -10,
+    "expr": "sum(range(x,0,-1))",
+    "key": 0,
+    "old": "general",
+    "interim": "general",
+    "current": "general"
+  },
+  {
+    "template": 1,
+    "x": -10,
+    "expr": "[3,8,13][x % 3]",
+    "key": 13,
+    "old": "general",
+    "interim": "exact",
+    "current": "exact"
+  },
+  {
+    "template": 2,
+    "x": -10,
+    "expr": "[3,8,13][x % 3]",
+    "key": 13,
+    "old": "general",
+    "interim": "general",
+    "current": "general"
+  },
+  {
+    "template": 3,
+    "x": -10,
+    "expr": "[3,8,13][x % 3]",
+    "key": 13,
+    "old": "general",
+    "interim": "general",
+    "current": "exact"
+  },
+  {
+    "template": 4,
+    "x": -10,
+    "expr": "[3,8,13][x % 3]",
+    "key": 13,
+    "old": "exact",
+    "interim": "exact",
+    "current": "exact"
+  },
+  {
+    "template": 5,
+    "x": -10,
+    "expr": "[3,8,13][x % 3]",
+    "key": 13,
+    "old": "general",
+    "interim": "general",
+    "current": "general"
+  },
+  {
+    "template": 6,
+    "x": -10,
+    "expr": "[3,8,13][x % 3]",
+    "key": 13,
+    "old": "exact",
+    "interim": "exact",
+    "current": "exact"
+  },
+  {
+    "template": 7,
+    "x": -10,
+    "expr": "[3,8,13][x % 3]",
+    "key": 13,
+    "old": "general",
+    "interim": "exact",
+    "current": "exact"
+  },
+  {
+    "template": 8,
+    "x": -10,
+    "expr": "[3,8,13][x % 3]",
+    "key": 13,
+    "old": "general",
+    "interim": "general",
+    "current": "general"
+  },
+  {
+    "template": 1,
+    "x": -10,
+    "expr": "[x+1,x-1][-1]",
+    "key": -11,
+    "old": "general",
+    "interim": "exact",
+    "current": "exact"
+  },
+  {
+    "template": 2,
+    "x": -10,
+    "expr": "[x+1,x-1][-1]",
+    "key": -11,
+    "old": "general",
+    "interim": "general",
+    "current": "general"
+  },
+  {
+    "template": 3,
+    "x": -10,
+    "expr": "[x+1,x-1][-1]",
+    "key": -11,
+    "old": "general",
+    "interim": "general",
+    "current": "exact"
+  },
+  {
+    "template": 4,
+    "x": -10,
+    "expr": "[x+1,x-1][-1]",
+    "key": -11,
+    "old": "exact",
+    "interim": "exact",
+    "current": "exact"
+  },
+  {
+    "template": 5,
+    "x": -10,
+    "expr": "[x+1,x-1][-1]",
+    "key": -11,
+    "old": "general",
+    "interim": "general",
+    "current": "general"
+  },
+  {
+    "template": 6,
+    "x": -10,
+    "expr": "[x+1,x-1][-1]",
+    "key": -11,
+    "old": "exact",
+    "interim": "exact",
+    "current": "exact"
+  },
+  {
+    "template": 7,
+    "x": -10,
+    "expr": "[x+1,x-1][-1]",
+    "key": -11,
+    "old": "general",
+    "interim": "exact",
+    "current": "exact"
+  },
+  {
+    "template": 8,
+    "x": -10,
+    "expr": "[x+1,x-1][-1]",
+    "key": -11,
+    "old": "general",
+    "interim": "general",
+    "current": "general"
+  },
+  {
+    "template": 1,
+    "x": 6,
+    "expr": "(x - 3) * 2",
+    "key": 6,
+    "old": "general",
+    "interim": "exact",
+    "current": "exact"
+  },
+  {
+    "template": 2,
+    "x": 6,
+    "expr": "(x - 3) * 2",
+    "key": 6,
+    "old": "general",
+    "interim": "general",
+    "current": "general"
+  },
+  {
+    "template": 3,
+    "x": 6,
+    "expr": "(x - 3) * 2",
+    "key": 6,
+    "old": "general",
+    "interim": "general",
+    "current": "exact"
+  },
+  {
+    "template": 4,
+    "x": 6,
+    "expr": "(x - 3) * 2",
+    "key": 6,
+    "old": "exact",
+    "interim": "exact",
+    "current": "exact"
+  },
+  {
+    "template": 5,
+    "x": 6,
+    "expr": "(x - 3) * 2",
+    "key": 6,
+    "old": "general",
+    "interim": "general",
+    "current": "general"
+  },
+  {
+    "template": 6,
+    "x": 6,
+    "expr": "(x - 3) * 2",
+    "key": 6,
+    "old": "exact",
+    "interim": "exact",
+    "current": "exact"
+  },
+  {
+    "template": 7,
+    "x": 6,
+    "expr": "(x - 3) * 2",
+    "key": 6,
+    "old": "general",
+    "interim": "exact",
+    "current": "exact"
+  },
+  {
+    "template": 8,
+    "x": 6,
+    "expr": "(x - 3) * 2",
+    "key": 6,
+    "old": "general",
+    "interim": "general",
+    "current": "general"
+  },
+  {
+    "template": 1,
+    "x": 6,
+    "expr": "x // 4",
+    "key": 1,
+    "old": "general",
+    "interim": "exact",
+    "current": "exact"
+  },
+  {
+    "template": 2,
+    "x": 6,
+    "expr": "x // 4",
+    "key": 1,
+    "old": "general",
+    "interim": "general",
+    "current": "general"
+  },
+  {
+    "template": 3,
+    "x": 6,
+    "expr": "x // 4",
+    "key": 1,
+    "old": "general",
+    "interim": "general",
+    "current": "exact"
+  },
+  {
+    "template": 4,
+    "x": 6,
+    "expr": "x // 4",
+    "key": 1,
+    "old": "exact",
+    "interim": "exact",
+    "current": "exact"
+  },
+  {
+    "template": 5,
+    "x": 6,
+    "expr": "x // 4",
+    "key": 1,
+    "old": "general",
+    "interim": "general",
+    "current": "general"
+  },
+  {
+    "template": 6,
+    "x": 6,
+    "expr": "x // 4",
+    "key": 1,
+    "old": "exact",
+    "interim": "exact",
+    "current": "exact"
+  },
+  {
+    "template": 7,
+    "x": 6,
+    "expr": "x // 4",
+    "key": 1,
+    "old": "general",
+    "interim": "exact",
+    "current": "exact"
+  },
+  {
+    "template": 8,
+    "x": 6,
+    "expr": "x // 4",
+    "key": 1,
+    "old": "general",
+    "interim": "general",
+    "current": "general"
+  },
+  {
+    "template": 1,
+    "x": 6,
+    "expr": "x % 5",
+    "key": 1,
+    "old": "general",
+    "interim": "exact",
+    "current": "exact"
+  },
+  {
+    "template": 2,
+    "x": 6,
+    "expr": "x % 5",
+    "key": 1,
+    "old": "general",
+    "interim": "general",
+    "current": "general"
+  },
+  {
+    "template": 3,
+    "x": 6,
+    "expr": "x % 5",
+    "key": 1,
+    "old": "general",
+    "interim": "general",
+    "current": "exact"
+  },
+  {
+    "template": 4,
+    "x": 6,
+    "expr": "x % 5",
+    "key": 1,
+    "old": "exact",
+    "interim": "exact",
+    "current": "exact"
+  },
+  {
+    "template": 5,
+    "x": 6,
+    "expr": "x % 5",
+    "key": 1,
+    "old": "general",
+    "interim": "general",
+    "current": "general"
+  },
+  {
+    "template": 6,
+    "x": 6,
+    "expr": "x % 5",
+    "key": 1,
+    "old": "exact",
+    "interim": "exact",
+    "current": "exact"
+  },
+  {
+    "template": 7,
+    "x": 6,
+    "expr": "x % 5",
+    "key": 1,
+    "old": "general",
+    "interim": "exact",
+    "current": "exact"
+  },
+  {
+    "template": 8,
+    "x": 6,
+    "expr": "x % 5",
+    "key": 1,
+    "old": "general",
+    "interim": "general",
+    "current": "general"
+  },
+  {
+    "template": 1,
+    "x": 6,
+    "expr": "-x if x < 0 else x",
+    "key": 6,
+    "old": "general",
+    "interim": "exact",
+    "current": "exact"
+  },
+  {
+    "template": 2,
+    "x": 6,
+    "expr": "-x if x < 0 else x",
+    "key": 6,
+    "old": "general",
+    "interim": "general",
+    "current": "general"
+  },
+  {
+    "template": 3,
+    "x": 6,
+    "expr": "-x if x < 0 else x",
+    "key": 6,
+    "old": "general",
+    "interim": "general",
+    "current": "exact"
+  },
+  {
+    "template": 4,
+    "x": 6,
+    "expr": "-x if x < 0 else x",
+    "key": 6,
+    "old": "exact",
+    "interim": "exact",
+    "current": "exact"
+  },
+  {
+    "template": 5,
+    "x": 6,
+    "expr": "-x if x < 0 else x",
+    "key": 6,
+    "old": "general",
+    "interim": "general",
+    "current": "general"
+  },
+  {
+    "template": 6,
+    "x": 6,
+    "expr": "-x if x < 0 else x",
+    "key": 6,
+    "old": "exact",
+    "interim": "exact",
+    "current": "exact"
+  },
+  {
+    "template": 7,
+    "x": 6,
+    "expr": "-x if x < 0 else x",
+    "key": 6,
+    "old": "general",
+    "interim": "exact",
+    "current": "exact"
+  },
+  {
+    "template": 8,
+    "x": 6,
+    "expr": "-x if x < 0 else x",
+    "key": 6,
+    "old": "general",
+    "interim": "general",
+    "current": "general"
+  },
+  {
+    "template": 1,
+    "x": 6,
+    "expr": "len(range(-5,x,2))",
+    "key": 6,
+    "old": "general",
+    "interim": "exact",
+    "current": "exact"
+  },
+  {
+    "template": 2,
+    "x": 6,
+    "expr": "len(range(-5,x,2))",
+    "key": 6,
+    "old": "general",
+    "interim": "general",
+    "current": "general"
+  },
+  {
+    "template": 3,
+    "x": 6,
+    "expr": "len(range(-5,x,2))",
+    "key": 6,
+    "old": "general",
+    "interim": "general",
+    "current": "exact"
+  },
+  {
+    "template": 4,
+    "x": 6,
+    "expr": "len(range(-5,x,2))",
+    "key": 6,
+    "old": "exact",
+    "interim": "exact",
+    "current": "exact"
+  },
+  {
+    "template": 5,
+    "x": 6,
+    "expr": "len(range(-5,x,2))",
+    "key": 6,
+    "old": "general",
+    "interim": "general",
+    "current": "general"
+  },
+  {
+    "template": 6,
+    "x": 6,
+    "expr": "len(range(-5,x,2))",
+    "key": 6,
+    "old": "exact",
+    "interim": "exact",
+    "current": "exact"
+  },
+  {
+    "template": 7,
+    "x": 6,
+    "expr": "len(range(-5,x,2))",
+    "key": 6,
+    "old": "general",
+    "interim": "exact",
+    "current": "exact"
+  },
+  {
+    "template": 8,
+    "x": 6,
+    "expr": "len(range(-5,x,2))",
+    "key": 6,
+    "old": "general",
+    "interim": "general",
+    "current": "general"
+  },
+  {
+    "template": 1,
+    "x": 6,
+    "expr": "sum(range(x,0,-1))",
+    "key": 21,
+    "old": "general",
+    "interim": "exact",
+    "current": "exact"
+  },
+  {
+    "template": 2,
+    "x": 6,
+    "expr": "sum(range(x,0,-1))",
+    "key": 21,
+    "old": "general",
+    "interim": "general",
+    "current": "general"
+  },
+  {
+    "template": 3,
+    "x": 6,
+    "expr": "sum(range(x,0,-1))",
+    "key": 21,
+    "old": "general",
+    "interim": "general",
+    "current": "exact"
+  },
+  {
+    "template": 4,
+    "x": 6,
+    "expr": "sum(range(x,0,-1))",
+    "key": 21,
+    "old": "exact",
+    "interim": "exact",
+    "current": "exact"
+  },
+  {
+    "template": 5,
+    "x": 6,
+    "expr": "sum(range(x,0,-1))",
+    "key": 21,
+    "old": "general",
+    "interim": "general",
+    "current": "general"
+  },
+  {
+    "template": 6,
+    "x": 6,
+    "expr": "sum(range(x,0,-1))",
+    "key": 21,
+    "old": "exact",
+    "interim": "exact",
+    "current": "exact"
+  },
+  {
+    "template": 7,
+    "x": 6,
+    "expr": "sum(range(x,0,-1))",
+    "key": 21,
+    "old": "general",
+    "interim": "exact",
+    "current": "exact"
+  },
+  {
+    "template": 8,
+    "x": 6,
+    "expr": "sum(range(x,0,-1))",
+    "key": 21,
+    "old": "general",
+    "interim": "general",
+    "current": "general"
+  },
+  {
+    "template": 1,
+    "x": 6,
+    "expr": "[3,8,13][x % 3]",
+    "key": 3,
+    "old": "general",
+    "interim": "exact",
+    "current": "exact"
+  },
+  {
+    "template": 2,
+    "x": 6,
+    "expr": "[3,8,13][x % 3]",
+    "key": 3,
+    "old": "general",
+    "interim": "general",
+    "current": "general"
+  },
+  {
+    "template": 3,
+    "x": 6,
+    "expr": "[3,8,13][x % 3]",
+    "key": 3,
+    "old": "general",
+    "interim": "general",
+    "current": "exact"
+  },
+  {
+    "template": 4,
+    "x": 6,
+    "expr": "[3,8,13][x % 3]",
+    "key": 3,
+    "old": "exact",
+    "interim": "exact",
+    "current": "exact"
+  },
+  {
+    "template": 5,
+    "x": 6,
+    "expr": "[3,8,13][x % 3]",
+    "key": 3,
+    "old": "general",
+    "interim": "general",
+    "current": "general"
+  },
+  {
+    "template": 6,
+    "x": 6,
+    "expr": "[3,8,13][x % 3]",
+    "key": 3,
+    "old": "exact",
+    "interim": "exact",
+    "current": "exact"
+  },
+  {
+    "template": 7,
+    "x": 6,
+    "expr": "[3,8,13][x % 3]",
+    "key": 3,
+    "old": "general",
+    "interim": "exact",
+    "current": "exact"
+  },
+  {
+    "template": 8,
+    "x": 6,
+    "expr": "[3,8,13][x % 3]",
+    "key": 3,
+    "old": "general",
+    "interim": "general",
+    "current": "general"
+  },
+  {
+    "template": 1,
+    "x": 6,
+    "expr": "[x+1,x-1][-1]",
+    "key": 5,
+    "old": "general",
+    "interim": "exact",
+    "current": "exact"
+  },
+  {
+    "template": 2,
+    "x": 6,
+    "expr": "[x+1,x-1][-1]",
+    "key": 5,
+    "old": "general",
+    "interim": "general",
+    "current": "general"
+  },
+  {
+    "template": 3,
+    "x": 6,
+    "expr": "[x+1,x-1][-1]",
+    "key": 5,
+    "old": "general",
+    "interim": "general",
+    "current": "exact"
+  },
+  {
+    "template": 4,
+    "x": 6,
+    "expr": "[x+1,x-1][-1]",
+    "key": 5,
+    "old": "exact",
+    "interim": "exact",
+    "current": "exact"
+  },
+  {
+    "template": 5,
+    "x": 6,
+    "expr": "[x+1,x-1][-1]",
+    "key": 5,
+    "old": "general",
+    "interim": "general",
+    "current": "general"
+  },
+  {
+    "template": 6,
+    "x": 6,
+    "expr": "[x+1,x-1][-1]",
+    "key": 5,
+    "old": "exact",
+    "interim": "exact",
+    "current": "exact"
+  },
+  {
+    "template": 7,
+    "x": 6,
+    "expr": "[x+1,x-1][-1]",
+    "key": 5,
+    "old": "general",
+    "interim": "exact",
+    "current": "exact"
+  },
+  {
+    "template": 8,
+    "x": 6,
+    "expr": "[x+1,x-1][-1]",
+    "key": 5,
+    "old": "general",
+    "interim": "general",
+    "current": "general"
+  },
+  {
+    "template": 1,
+    "x": 11,
+    "expr": "(x - 3) * 2",
+    "key": 16,
+    "old": "general",
+    "interim": "exact",
+    "current": "exact"
+  },
+  {
+    "template": 2,
+    "x": 11,
+    "expr": "(x - 3) * 2",
+    "key": 16,
+    "old": "general",
+    "interim": "general",
+    "current": "general"
+  },
+  {
+    "template": 3,
+    "x": 11,
+    "expr": "(x - 3) * 2",
+    "key": 16,
+    "old": "general",
+    "interim": "general",
+    "current": "exact"
+  },
+  {
+    "template": 4,
+    "x": 11,
+    "expr": "(x - 3) * 2",
+    "key": 16,
+    "old": "exact",
+    "interim": "exact",
+    "current": "exact"
+  },
+  {
+    "template": 5,
+    "x": 11,
+    "expr": "(x - 3) * 2",
+    "key": 16,
+    "old": "general",
+    "interim": "general",
+    "current": "general"
+  },
+  {
+    "template": 6,
+    "x": 11,
+    "expr": "(x - 3) * 2",
+    "key": 16,
+    "old": "exact",
+    "interim": "exact",
+    "current": "exact"
+  },
+  {
+    "template": 7,
+    "x": 11,
+    "expr": "(x - 3) * 2",
+    "key": 16,
+    "old": "general",
+    "interim": "exact",
+    "current": "exact"
+  },
+  {
+    "template": 8,
+    "x": 11,
+    "expr": "(x - 3) * 2",
+    "key": 16,
+    "old": "general",
+    "interim": "general",
+    "current": "general"
+  },
+  {
+    "template": 1,
+    "x": 11,
+    "expr": "x // 4",
+    "key": 2,
+    "old": "general",
+    "interim": "exact",
+    "current": "exact"
+  },
+  {
+    "template": 2,
+    "x": 11,
+    "expr": "x // 4",
+    "key": 2,
+    "old": "general",
+    "interim": "general",
+    "current": "general"
+  },
+  {
+    "template": 3,
+    "x": 11,
+    "expr": "x // 4",
+    "key": 2,
+    "old": "general",
+    "interim": "general",
+    "current": "exact"
+  },
+  {
+    "template": 4,
+    "x": 11,
+    "expr": "x // 4",
+    "key": 2,
+    "old": "exact",
+    "interim": "exact",
+    "current": "exact"
+  },
+  {
+    "template": 5,
+    "x": 11,
+    "expr": "x // 4",
+    "key": 2,
+    "old": "general",
+    "interim": "general",
+    "current": "general"
+  },
+  {
+    "template": 6,
+    "x": 11,
+    "expr": "x // 4",
+    "key": 2,
+    "old": "exact",
+    "interim": "exact",
+    "current": "exact"
+  },
+  {
+    "template": 7,
+    "x": 11,
+    "expr": "x // 4",
+    "key": 2,
+    "old": "general",
+    "interim": "exact",
+    "current": "exact"
+  },
+  {
+    "template": 8,
+    "x": 11,
+    "expr": "x // 4",
+    "key": 2,
+    "old": "general",
+    "interim": "general",
+    "current": "general"
+  },
+  {
+    "template": 1,
+    "x": 11,
+    "expr": "x % 5",
+    "key": 1,
+    "old": "general",
+    "interim": "exact",
+    "current": "exact"
+  },
+  {
+    "template": 2,
+    "x": 11,
+    "expr": "x % 5",
+    "key": 1,
+    "old": "general",
+    "interim": "general",
+    "current": "general"
+  },
+  {
+    "template": 3,
+    "x": 11,
+    "expr": "x % 5",
+    "key": 1,
+    "old": "general",
+    "interim": "general",
+    "current": "exact"
+  },
+  {
+    "template": 4,
+    "x": 11,
+    "expr": "x % 5",
+    "key": 1,
+    "old": "exact",
+    "interim": "exact",
+    "current": "exact"
+  },
+  {
+    "template": 5,
+    "x": 11,
+    "expr": "x % 5",
+    "key": 1,
+    "old": "general",
+    "interim": "general",
+    "current": "general"
+  },
+  {
+    "template": 6,
+    "x": 11,
+    "expr": "x % 5",
+    "key": 1,
+    "old": "exact",
+    "interim": "exact",
+    "current": "exact"
+  },
+  {
+    "template": 7,
+    "x": 11,
+    "expr": "x % 5",
+    "key": 1,
+    "old": "general",
+    "interim": "exact",
+    "current": "exact"
+  },
+  {
+    "template": 8,
+    "x": 11,
+    "expr": "x % 5",
+    "key": 1,
+    "old": "general",
+    "interim": "general",
+    "current": "general"
+  },
+  {
+    "template": 1,
+    "x": 11,
+    "expr": "-x if x < 0 else x",
+    "key": 11,
+    "old": "general",
+    "interim": "exact",
+    "current": "exact"
+  },
+  {
+    "template": 2,
+    "x": 11,
+    "expr": "-x if x < 0 else x",
+    "key": 11,
+    "old": "general",
+    "interim": "general",
+    "current": "general"
+  },
+  {
+    "template": 3,
+    "x": 11,
+    "expr": "-x if x < 0 else x",
+    "key": 11,
+    "old": "general",
+    "interim": "general",
+    "current": "exact"
+  },
+  {
+    "template": 4,
+    "x": 11,
+    "expr": "-x if x < 0 else x",
+    "key": 11,
+    "old": "exact",
+    "interim": "exact",
+    "current": "exact"
+  },
+  {
+    "template": 5,
+    "x": 11,
+    "expr": "-x if x < 0 else x",
+    "key": 11,
+    "old": "general",
+    "interim": "general",
+    "current": "general"
+  },
+  {
+    "template": 6,
+    "x": 11,
+    "expr": "-x if x < 0 else x",
+    "key": 11,
+    "old": "exact",
+    "interim": "exact",
+    "current": "exact"
+  },
+  {
+    "template": 7,
+    "x": 11,
+    "expr": "-x if x < 0 else x",
+    "key": 11,
+    "old": "general",
+    "interim": "exact",
+    "current": "exact"
+  },
+  {
+    "template": 8,
+    "x": 11,
+    "expr": "-x if x < 0 else x",
+    "key": 11,
+    "old": "general",
+    "interim": "general",
+    "current": "general"
+  },
+  {
+    "template": 1,
+    "x": 11,
+    "expr": "len(range(-5,x,2))",
+    "key": 8,
+    "old": "general",
+    "interim": "exact",
+    "current": "exact"
+  },
+  {
+    "template": 2,
+    "x": 11,
+    "expr": "len(range(-5,x,2))",
+    "key": 8,
+    "old": "general",
+    "interim": "general",
+    "current": "general"
+  },
+  {
+    "template": 3,
+    "x": 11,
+    "expr": "len(range(-5,x,2))",
+    "key": 8,
+    "old": "general",
+    "interim": "general",
+    "current": "exact"
+  },
+  {
+    "template": 4,
+    "x": 11,
+    "expr": "len(range(-5,x,2))",
+    "key": 8,
+    "old": "exact",
+    "interim": "exact",
+    "current": "exact"
+  },
+  {
+    "template": 5,
+    "x": 11,
+    "expr": "len(range(-5,x,2))",
+    "key": 8,
+    "old": "general",
+    "interim": "general",
+    "current": "general"
+  },
+  {
+    "template": 6,
+    "x": 11,
+    "expr": "len(range(-5,x,2))",
+    "key": 8,
+    "old": "exact",
+    "interim": "exact",
+    "current": "exact"
+  },
+  {
+    "template": 7,
+    "x": 11,
+    "expr": "len(range(-5,x,2))",
+    "key": 8,
+    "old": "general",
+    "interim": "exact",
+    "current": "exact"
+  },
+  {
+    "template": 8,
+    "x": 11,
+    "expr": "len(range(-5,x,2))",
+    "key": 8,
+    "old": "general",
+    "interim": "general",
+    "current": "general"
+  },
+  {
+    "template": 1,
+    "x": 11,
+    "expr": "sum(range(x,0,-1))",
+    "key": 66,
+    "old": "general",
+    "interim": "exact",
+    "current": "exact"
+  },
+  {
+    "template": 2,
+    "x": 11,
+    "expr": "sum(range(x,0,-1))",
+    "key": 66,
+    "old": "general",
+    "interim": "general",
+    "current": "general"
+  },
+  {
+    "template": 3,
+    "x": 11,
+    "expr": "sum(range(x,0,-1))",
+    "key": 66,
+    "old": "general",
+    "interim": "general",
+    "current": "exact"
+  },
+  {
+    "template": 4,
+    "x": 11,
+    "expr": "sum(range(x,0,-1))",
+    "key": 66,
+    "old": "exact",
+    "interim": "exact",
+    "current": "exact"
+  },
+  {
+    "template": 5,
+    "x": 11,
+    "expr": "sum(range(x,0,-1))",
+    "key": 66,
+    "old": "general",
+    "interim": "general",
+    "current": "general"
+  },
+  {
+    "template": 6,
+    "x": 11,
+    "expr": "sum(range(x,0,-1))",
+    "key": 66,
+    "old": "exact",
+    "interim": "exact",
+    "current": "exact"
+  },
+  {
+    "template": 7,
+    "x": 11,
+    "expr": "sum(range(x,0,-1))",
+    "key": 66,
+    "old": "general",
+    "interim": "exact",
+    "current": "exact"
+  },
+  {
+    "template": 8,
+    "x": 11,
+    "expr": "sum(range(x,0,-1))",
+    "key": 66,
+    "old": "general",
+    "interim": "general",
+    "current": "general"
+  },
+  {
+    "template": 1,
+    "x": 11,
+    "expr": "[3,8,13][x % 3]",
+    "key": 13,
+    "old": "general",
+    "interim": "exact",
+    "current": "exact"
+  },
+  {
+    "template": 2,
+    "x": 11,
+    "expr": "[3,8,13][x % 3]",
+    "key": 13,
+    "old": "general",
+    "interim": "general",
+    "current": "general"
+  },
+  {
+    "template": 3,
+    "x": 11,
+    "expr": "[3,8,13][x % 3]",
+    "key": 13,
+    "old": "general",
+    "interim": "general",
+    "current": "exact"
+  },
+  {
+    "template": 4,
+    "x": 11,
+    "expr": "[3,8,13][x % 3]",
+    "key": 13,
+    "old": "exact",
+    "interim": "exact",
+    "current": "exact"
+  },
+  {
+    "template": 5,
+    "x": 11,
+    "expr": "[3,8,13][x % 3]",
+    "key": 13,
+    "old": "general",
+    "interim": "general",
+    "current": "general"
+  },
+  {
+    "template": 6,
+    "x": 11,
+    "expr": "[3,8,13][x % 3]",
+    "key": 13,
+    "old": "exact",
+    "interim": "exact",
+    "current": "exact"
+  },
+  {
+    "template": 7,
+    "x": 11,
+    "expr": "[3,8,13][x % 3]",
+    "key": 13,
+    "old": "general",
+    "interim": "exact",
+    "current": "exact"
+  },
+  {
+    "template": 8,
+    "x": 11,
+    "expr": "[3,8,13][x % 3]",
+    "key": 13,
+    "old": "general",
+    "interim": "general",
+    "current": "general"
+  },
+  {
+    "template": 1,
+    "x": 11,
+    "expr": "[x+1,x-1][-1]",
+    "key": 10,
+    "old": "general",
+    "interim": "exact",
+    "current": "exact"
+  },
+  {
+    "template": 2,
+    "x": 11,
+    "expr": "[x+1,x-1][-1]",
+    "key": 10,
+    "old": "general",
+    "interim": "general",
+    "current": "general"
+  },
+  {
+    "template": 3,
+    "x": 11,
+    "expr": "[x+1,x-1][-1]",
+    "key": 10,
+    "old": "general",
+    "interim": "general",
+    "current": "exact"
+  },
+  {
+    "template": 4,
+    "x": 11,
+    "expr": "[x+1,x-1][-1]",
+    "key": 10,
+    "old": "exact",
+    "interim": "exact",
+    "current": "exact"
+  },
+  {
+    "template": 5,
+    "x": 11,
+    "expr": "[x+1,x-1][-1]",
+    "key": 10,
+    "old": "general",
+    "interim": "general",
+    "current": "general"
+  },
+  {
+    "template": 6,
+    "x": 11,
+    "expr": "[x+1,x-1][-1]",
+    "key": 10,
+    "old": "exact",
+    "interim": "exact",
+    "current": "exact"
+  },
+  {
+    "template": 7,
+    "x": 11,
+    "expr": "[x+1,x-1][-1]",
+    "key": 10,
+    "old": "general",
+    "interim": "exact",
+    "current": "exact"
+  },
+  {
+    "template": 8,
+    "x": 11,
+    "expr": "[x+1,x-1][-1]",
+    "key": 10,
+    "old": "general",
+    "interim": "general",
+    "current": "general"
+  },
+  {
+    "template": 1,
+    "x": 14,
+    "expr": "(x - 3) * 2",
+    "key": 22,
+    "old": "general",
+    "interim": "exact",
+    "current": "exact"
+  },
+  {
+    "template": 2,
+    "x": 14,
+    "expr": "(x - 3) * 2",
+    "key": 22,
+    "old": "general",
+    "interim": "general",
+    "current": "general"
+  },
+  {
+    "template": 3,
+    "x": 14,
+    "expr": "(x - 3) * 2",
+    "key": 22,
+    "old": "general",
+    "interim": "general",
+    "current": "exact"
+  },
+  {
+    "template": 4,
+    "x": 14,
+    "expr": "(x - 3) * 2",
+    "key": 22,
+    "old": "exact",
+    "interim": "exact",
+    "current": "exact"
+  },
+  {
+    "template": 5,
+    "x": 14,
+    "expr": "(x - 3) * 2",
+    "key": 22,
+    "old": "general",
+    "interim": "general",
+    "current": "general"
+  },
+  {
+    "template": 6,
+    "x": 14,
+    "expr": "(x - 3) * 2",
+    "key": 22,
+    "old": "exact",
+    "interim": "exact",
+    "current": "exact"
+  },
+  {
+    "template": 7,
+    "x": 14,
+    "expr": "(x - 3) * 2",
+    "key": 22,
+    "old": "general",
+    "interim": "exact",
+    "current": "exact"
+  },
+  {
+    "template": 8,
+    "x": 14,
+    "expr": "(x - 3) * 2",
+    "key": 22,
+    "old": "general",
+    "interim": "general",
+    "current": "general"
+  },
+  {
+    "template": 1,
+    "x": 14,
+    "expr": "x // 4",
+    "key": 3,
+    "old": "general",
+    "interim": "exact",
+    "current": "exact"
+  },
+  {
+    "template": 2,
+    "x": 14,
+    "expr": "x // 4",
+    "key": 3,
+    "old": "general",
+    "interim": "general",
+    "current": "general"
+  },
+  {
+    "template": 3,
+    "x": 14,
+    "expr": "x // 4",
+    "key": 3,
+    "old": "general",
+    "interim": "general",
+    "current": "exact"
+  },
+  {
+    "template": 4,
+    "x": 14,
+    "expr": "x // 4",
+    "key": 3,
+    "old": "exact",
+    "interim": "exact",
+    "current": "exact"
+  },
+  {
+    "template": 5,
+    "x": 14,
+    "expr": "x // 4",
+    "key": 3,
+    "old": "general",
+    "interim": "general",
+    "current": "general"
+  },
+  {
+    "template": 6,
+    "x": 14,
+    "expr": "x // 4",
+    "key": 3,
+    "old": "exact",
+    "interim": "exact",
+    "current": "exact"
+  },
+  {
+    "template": 7,
+    "x": 14,
+    "expr": "x // 4",
+    "key": 3,
+    "old": "general",
+    "interim": "exact",
+    "current": "exact"
+  },
+  {
+    "template": 8,
+    "x": 14,
+    "expr": "x // 4",
+    "key": 3,
+    "old": "general",
+    "interim": "general",
+    "current": "general"
+  },
+  {
+    "template": 1,
+    "x": 14,
+    "expr": "x % 5",
+    "key": 4,
+    "old": "general",
+    "interim": "exact",
+    "current": "exact"
+  },
+  {
+    "template": 2,
+    "x": 14,
+    "expr": "x % 5",
+    "key": 4,
+    "old": "general",
+    "interim": "general",
+    "current": "general"
+  },
+  {
+    "template": 3,
+    "x": 14,
+    "expr": "x % 5",
+    "key": 4,
+    "old": "general",
+    "interim": "general",
+    "current": "exact"
+  },
+  {
+    "template": 4,
+    "x": 14,
+    "expr": "x % 5",
+    "key": 4,
+    "old": "exact",
+    "interim": "exact",
+    "current": "exact"
+  },
+  {
+    "template": 5,
+    "x": 14,
+    "expr": "x % 5",
+    "key": 4,
+    "old": "general",
+    "interim": "general",
+    "current": "general"
+  },
+  {
+    "template": 6,
+    "x": 14,
+    "expr": "x % 5",
+    "key": 4,
+    "old": "exact",
+    "interim": "exact",
+    "current": "exact"
+  },
+  {
+    "template": 7,
+    "x": 14,
+    "expr": "x % 5",
+    "key": 4,
+    "old": "general",
+    "interim": "exact",
+    "current": "exact"
+  },
+  {
+    "template": 8,
+    "x": 14,
+    "expr": "x % 5",
+    "key": 4,
+    "old": "general",
+    "interim": "general",
+    "current": "general"
+  },
+  {
+    "template": 1,
+    "x": 14,
+    "expr": "-x if x < 0 else x",
+    "key": 14,
+    "old": "general",
+    "interim": "exact",
+    "current": "exact"
+  },
+  {
+    "template": 2,
+    "x": 14,
+    "expr": "-x if x < 0 else x",
+    "key": 14,
+    "old": "general",
+    "interim": "general",
+    "current": "general"
+  },
+  {
+    "template": 3,
+    "x": 14,
+    "expr": "-x if x < 0 else x",
+    "key": 14,
+    "old": "general",
+    "interim": "general",
+    "current": "exact"
+  },
+  {
+    "template": 4,
+    "x": 14,
+    "expr": "-x if x < 0 else x",
+    "key": 14,
+    "old": "exact",
+    "interim": "exact",
+    "current": "exact"
+  },
+  {
+    "template": 5,
+    "x": 14,
+    "expr": "-x if x < 0 else x",
+    "key": 14,
+    "old": "general",
+    "interim": "general",
+    "current": "general"
+  },
+  {
+    "template": 6,
+    "x": 14,
+    "expr": "-x if x < 0 else x",
+    "key": 14,
+    "old": "exact",
+    "interim": "exact",
+    "current": "exact"
+  },
+  {
+    "template": 7,
+    "x": 14,
+    "expr": "-x if x < 0 else x",
+    "key": 14,
+    "old": "general",
+    "interim": "exact",
+    "current": "exact"
+  },
+  {
+    "template": 8,
+    "x": 14,
+    "expr": "-x if x < 0 else x",
+    "key": 14,
+    "old": "general",
+    "interim": "general",
+    "current": "general"
+  },
+  {
+    "template": 1,
+    "x": 14,
+    "expr": "len(range(-5,x,2))",
+    "key": 10,
+    "old": "general",
+    "interim": "exact",
+    "current": "exact"
+  },
+  {
+    "template": 2,
+    "x": 14,
+    "expr": "len(range(-5,x,2))",
+    "key": 10,
+    "old": "general",
+    "interim": "general",
+    "current": "general"
+  },
+  {
+    "template": 3,
+    "x": 14,
+    "expr": "len(range(-5,x,2))",
+    "key": 10,
+    "old": "general",
+    "interim": "general",
+    "current": "exact"
+  },
+  {
+    "template": 4,
+    "x": 14,
+    "expr": "len(range(-5,x,2))",
+    "key": 10,
+    "old": "exact",
+    "interim": "exact",
+    "current": "exact"
+  },
+  {
+    "template": 5,
+    "x": 14,
+    "expr": "len(range(-5,x,2))",
+    "key": 10,
+    "old": "general",
+    "interim": "general",
+    "current": "general"
+  },
+  {
+    "template": 6,
+    "x": 14,
+    "expr": "len(range(-5,x,2))",
+    "key": 10,
+    "old": "exact",
+    "interim": "exact",
+    "current": "exact"
+  },
+  {
+    "template": 7,
+    "x": 14,
+    "expr": "len(range(-5,x,2))",
+    "key": 10,
+    "old": "general",
+    "interim": "exact",
+    "current": "exact"
+  },
+  {
+    "template": 8,
+    "x": 14,
+    "expr": "len(range(-5,x,2))",
+    "key": 10,
+    "old": "general",
+    "interim": "general",
+    "current": "general"
+  },
+  {
+    "template": 1,
+    "x": 14,
+    "expr": "sum(range(x,0,-1))",
+    "key": 105,
+    "old": "general",
+    "interim": "exact",
+    "current": "exact"
+  },
+  {
+    "template": 2,
+    "x": 14,
+    "expr": "sum(range(x,0,-1))",
+    "key": 105,
+    "old": "general",
+    "interim": "general",
+    "current": "general"
+  },
+  {
+    "template": 3,
+    "x": 14,
+    "expr": "sum(range(x,0,-1))",
+    "key": 105,
+    "old": "general",
+    "interim": "general",
+    "current": "exact"
+  },
+  {
+    "template": 4,
+    "x": 14,
+    "expr": "sum(range(x,0,-1))",
+    "key": 105,
+    "old": "exact",
+    "interim": "exact",
+    "current": "exact"
+  },
+  {
+    "template": 5,
+    "x": 14,
+    "expr": "sum(range(x,0,-1))",
+    "key": 105,
+    "old": "general",
+    "interim": "general",
+    "current": "general"
+  },
+  {
+    "template": 6,
+    "x": 14,
+    "expr": "sum(range(x,0,-1))",
+    "key": 105,
+    "old": "exact",
+    "interim": "exact",
+    "current": "exact"
+  },
+  {
+    "template": 7,
+    "x": 14,
+    "expr": "sum(range(x,0,-1))",
+    "key": 105,
+    "old": "general",
+    "interim": "exact",
+    "current": "exact"
+  },
+  {
+    "template": 8,
+    "x": 14,
+    "expr": "sum(range(x,0,-1))",
+    "key": 105,
+    "old": "general",
+    "interim": "general",
+    "current": "general"
+  },
+  {
+    "template": 1,
+    "x": 14,
+    "expr": "[3,8,13][x % 3]",
+    "key": 13,
+    "old": "general",
+    "interim": "exact",
+    "current": "exact"
+  },
+  {
+    "template": 2,
+    "x": 14,
+    "expr": "[3,8,13][x % 3]",
+    "key": 13,
+    "old": "general",
+    "interim": "general",
+    "current": "general"
+  },
+  {
+    "template": 3,
+    "x": 14,
+    "expr": "[3,8,13][x % 3]",
+    "key": 13,
+    "old": "general",
+    "interim": "general",
+    "current": "exact"
+  },
+  {
+    "template": 4,
+    "x": 14,
+    "expr": "[3,8,13][x % 3]",
+    "key": 13,
+    "old": "exact",
+    "interim": "exact",
+    "current": "exact"
+  },
+  {
+    "template": 5,
+    "x": 14,
+    "expr": "[3,8,13][x % 3]",
+    "key": 13,
+    "old": "general",
+    "interim": "general",
+    "current": "general"
+  },
+  {
+    "template": 6,
+    "x": 14,
+    "expr": "[3,8,13][x % 3]",
+    "key": 13,
+    "old": "exact",
+    "interim": "exact",
+    "current": "exact"
+  },
+  {
+    "template": 7,
+    "x": 14,
+    "expr": "[3,8,13][x % 3]",
+    "key": 13,
+    "old": "general",
+    "interim": "exact",
+    "current": "exact"
+  },
+  {
+    "template": 8,
+    "x": 14,
+    "expr": "[3,8,13][x % 3]",
+    "key": 13,
+    "old": "general",
+    "interim": "general",
+    "current": "general"
+  },
+  {
+    "template": 1,
+    "x": 14,
+    "expr": "[x+1,x-1][-1]",
+    "key": 13,
+    "old": "general",
+    "interim": "exact",
+    "current": "exact"
+  },
+  {
+    "template": 2,
+    "x": 14,
+    "expr": "[x+1,x-1][-1]",
+    "key": 13,
+    "old": "general",
+    "interim": "general",
+    "current": "general"
+  },
+  {
+    "template": 3,
+    "x": 14,
+    "expr": "[x+1,x-1][-1]",
+    "key": 13,
+    "old": "general",
+    "interim": "general",
+    "current": "exact"
+  },
+  {
+    "template": 4,
+    "x": 14,
+    "expr": "[x+1,x-1][-1]",
+    "key": 13,
+    "old": "exact",
+    "interim": "exact",
+    "current": "exact"
+  },
+  {
+    "template": 5,
+    "x": 14,
+    "expr": "[x+1,x-1][-1]",
+    "key": 13,
+    "old": "general",
+    "interim": "general",
+    "current": "general"
+  },
+  {
+    "template": 6,
+    "x": 14,
+    "expr": "[x+1,x-1][-1]",
+    "key": 13,
+    "old": "exact",
+    "interim": "exact",
+    "current": "exact"
+  },
+  {
+    "template": 7,
+    "x": 14,
+    "expr": "[x+1,x-1][-1]",
+    "key": 13,
+    "old": "general",
+    "interim": "exact",
+    "current": "exact"
+  },
+  {
+    "template": 8,
+    "x": 14,
+    "expr": "[x+1,x-1][-1]",
+    "key": 13,
+    "old": "general",
+    "interim": "general",
+    "current": "general"
+  },
+  {
+    "template": 1,
+    "x": 17,
+    "expr": "(x - 3) * 2",
+    "key": 28,
+    "old": "general",
+    "interim": "exact",
+    "current": "exact"
+  },
+  {
+    "template": 2,
+    "x": 17,
+    "expr": "(x - 3) * 2",
+    "key": 28,
+    "old": "general",
+    "interim": "general",
+    "current": "general"
+  },
+  {
+    "template": 3,
+    "x": 17,
+    "expr": "(x - 3) * 2",
+    "key": 28,
+    "old": "general",
+    "interim": "general",
+    "current": "exact"
+  },
+  {
+    "template": 4,
+    "x": 17,
+    "expr": "(x - 3) * 2",
+    "key": 28,
+    "old": "exact",
+    "interim": "exact",
+    "current": "exact"
+  },
+  {
+    "template": 5,
+    "x": 17,
+    "expr": "(x - 3) * 2",
+    "key": 28,
+    "old": "general",
+    "interim": "general",
+    "current": "general"
+  },
+  {
+    "template": 6,
+    "x": 17,
+    "expr": "(x - 3) * 2",
+    "key": 28,
+    "old": "exact",
+    "interim": "exact",
+    "current": "exact"
+  },
+  {
+    "template": 7,
+    "x": 17,
+    "expr": "(x - 3) * 2",
+    "key": 28,
+    "old": "general",
+    "interim": "exact",
+    "current": "exact"
+  },
+  {
+    "template": 8,
+    "x": 17,
+    "expr": "(x - 3) * 2",
+    "key": 28,
+    "old": "general",
+    "interim": "general",
+    "current": "general"
+  },
+  {
+    "template": 1,
+    "x": 17,
+    "expr": "x // 4",
+    "key": 4,
+    "old": "general",
+    "interim": "exact",
+    "current": "exact"
+  },
+  {
+    "template": 2,
+    "x": 17,
+    "expr": "x // 4",
+    "key": 4,
+    "old": "general",
+    "interim": "general",
+    "current": "general"
+  },
+  {
+    "template": 3,
+    "x": 17,
+    "expr": "x // 4",
+    "key": 4,
+    "old": "general",
+    "interim": "general",
+    "current": "exact"
+  },
+  {
+    "template": 4,
+    "x": 17,
+    "expr": "x // 4",
+    "key": 4,
+    "old": "exact",
+    "interim": "exact",
+    "current": "exact"
+  },
+  {
+    "template": 5,
+    "x": 17,
+    "expr": "x // 4",
+    "key": 4,
+    "old": "general",
+    "interim": "general",
+    "current": "general"
+  },
+  {
+    "template": 6,
+    "x": 17,
+    "expr": "x // 4",
+    "key": 4,
+    "old": "exact",
+    "interim": "exact",
+    "current": "exact"
+  },
+  {
+    "template": 7,
+    "x": 17,
+    "expr": "x // 4",
+    "key": 4,
+    "old": "general",
+    "interim": "exact",
+    "current": "exact"
+  },
+  {
+    "template": 8,
+    "x": 17,
+    "expr": "x // 4",
+    "key": 4,
+    "old": "general",
+    "interim": "general",
+    "current": "general"
+  },
+  {
+    "template": 1,
+    "x": 17,
+    "expr": "x % 5",
+    "key": 2,
+    "old": "general",
+    "interim": "exact",
+    "current": "exact"
+  },
+  {
+    "template": 2,
+    "x": 17,
+    "expr": "x % 5",
+    "key": 2,
+    "old": "general",
+    "interim": "general",
+    "current": "general"
+  },
+  {
+    "template": 3,
+    "x": 17,
+    "expr": "x % 5",
+    "key": 2,
+    "old": "general",
+    "interim": "general",
+    "current": "exact"
+  },
+  {
+    "template": 4,
+    "x": 17,
+    "expr": "x % 5",
+    "key": 2,
+    "old": "exact",
+    "interim": "exact",
+    "current": "exact"
+  },
+  {
+    "template": 5,
+    "x": 17,
+    "expr": "x % 5",
+    "key": 2,
+    "old": "general",
+    "interim": "general",
+    "current": "general"
+  },
+  {
+    "template": 6,
+    "x": 17,
+    "expr": "x % 5",
+    "key": 2,
+    "old": "exact",
+    "interim": "exact",
+    "current": "exact"
+  },
+  {
+    "template": 7,
+    "x": 17,
+    "expr": "x % 5",
+    "key": 2,
+    "old": "general",
+    "interim": "exact",
+    "current": "exact"
+  },
+  {
+    "template": 8,
+    "x": 17,
+    "expr": "x % 5",
+    "key": 2,
+    "old": "general",
+    "interim": "general",
+    "current": "general"
+  },
+  {
+    "template": 1,
+    "x": 17,
+    "expr": "-x if x < 0 else x",
+    "key": 17,
+    "old": "general",
+    "interim": "exact",
+    "current": "exact"
+  },
+  {
+    "template": 2,
+    "x": 17,
+    "expr": "-x if x < 0 else x",
+    "key": 17,
+    "old": "general",
+    "interim": "general",
+    "current": "general"
+  },
+  {
+    "template": 3,
+    "x": 17,
+    "expr": "-x if x < 0 else x",
+    "key": 17,
+    "old": "general",
+    "interim": "general",
+    "current": "exact"
+  },
+  {
+    "template": 4,
+    "x": 17,
+    "expr": "-x if x < 0 else x",
+    "key": 17,
+    "old": "exact",
+    "interim": "exact",
+    "current": "exact"
+  },
+  {
+    "template": 5,
+    "x": 17,
+    "expr": "-x if x < 0 else x",
+    "key": 17,
+    "old": "general",
+    "interim": "general",
+    "current": "general"
+  },
+  {
+    "template": 6,
+    "x": 17,
+    "expr": "-x if x < 0 else x",
+    "key": 17,
+    "old": "exact",
+    "interim": "exact",
+    "current": "exact"
+  },
+  {
+    "template": 7,
+    "x": 17,
+    "expr": "-x if x < 0 else x",
+    "key": 17,
+    "old": "general",
+    "interim": "exact",
+    "current": "exact"
+  },
+  {
+    "template": 8,
+    "x": 17,
+    "expr": "-x if x < 0 else x",
+    "key": 17,
+    "old": "general",
+    "interim": "general",
+    "current": "general"
+  },
+  {
+    "template": 1,
+    "x": 17,
+    "expr": "len(range(-5,x,2))",
+    "key": 11,
+    "old": "general",
+    "interim": "exact",
+    "current": "exact"
+  },
+  {
+    "template": 2,
+    "x": 17,
+    "expr": "len(range(-5,x,2))",
+    "key": 11,
+    "old": "general",
+    "interim": "general",
+    "current": "general"
+  },
+  {
+    "template": 3,
+    "x": 17,
+    "expr": "len(range(-5,x,2))",
+    "key": 11,
+    "old": "general",
+    "interim": "general",
+    "current": "exact"
+  },
+  {
+    "template": 4,
+    "x": 17,
+    "expr": "len(range(-5,x,2))",
+    "key": 11,
+    "old": "exact",
+    "interim": "exact",
+    "current": "exact"
+  },
+  {
+    "template": 5,
+    "x": 17,
+    "expr": "len(range(-5,x,2))",
+    "key": 11,
+    "old": "general",
+    "interim": "general",
+    "current": "general"
+  },
+  {
+    "template": 6,
+    "x": 17,
+    "expr": "len(range(-5,x,2))",
+    "key": 11,
+    "old": "exact",
+    "interim": "exact",
+    "current": "exact"
+  },
+  {
+    "template": 7,
+    "x": 17,
+    "expr": "len(range(-5,x,2))",
+    "key": 11,
+    "old": "general",
+    "interim": "exact",
+    "current": "exact"
+  },
+  {
+    "template": 8,
+    "x": 17,
+    "expr": "len(range(-5,x,2))",
+    "key": 11,
+    "old": "general",
+    "interim": "general",
+    "current": "general"
+  },
+  {
+    "template": 1,
+    "x": 17,
+    "expr": "sum(range(x,0,-1))",
+    "key": 153,
+    "old": "general",
+    "interim": "exact",
+    "current": "exact"
+  },
+  {
+    "template": 2,
+    "x": 17,
+    "expr": "sum(range(x,0,-1))",
+    "key": 153,
+    "old": "general",
+    "interim": "general",
+    "current": "general"
+  },
+  {
+    "template": 3,
+    "x": 17,
+    "expr": "sum(range(x,0,-1))",
+    "key": 153,
+    "old": "general",
+    "interim": "general",
+    "current": "exact"
+  },
+  {
+    "template": 4,
+    "x": 17,
+    "expr": "sum(range(x,0,-1))",
+    "key": 153,
+    "old": "exact",
+    "interim": "exact",
+    "current": "exact"
+  },
+  {
+    "template": 5,
+    "x": 17,
+    "expr": "sum(range(x,0,-1))",
+    "key": 153,
+    "old": "general",
+    "interim": "general",
+    "current": "general"
+  },
+  {
+    "template": 6,
+    "x": 17,
+    "expr": "sum(range(x,0,-1))",
+    "key": 153,
+    "old": "exact",
+    "interim": "exact",
+    "current": "exact"
+  },
+  {
+    "template": 7,
+    "x": 17,
+    "expr": "sum(range(x,0,-1))",
+    "key": 153,
+    "old": "general",
+    "interim": "exact",
+    "current": "exact"
+  },
+  {
+    "template": 8,
+    "x": 17,
+    "expr": "sum(range(x,0,-1))",
+    "key": 153,
+    "old": "general",
+    "interim": "general",
+    "current": "general"
+  },
+  {
+    "template": 1,
+    "x": 17,
+    "expr": "[3,8,13][x % 3]",
+    "key": 13,
+    "old": "general",
+    "interim": "exact",
+    "current": "exact"
+  },
+  {
+    "template": 2,
+    "x": 17,
+    "expr": "[3,8,13][x % 3]",
+    "key": 13,
+    "old": "general",
+    "interim": "general",
+    "current": "general"
+  },
+  {
+    "template": 3,
+    "x": 17,
+    "expr": "[3,8,13][x % 3]",
+    "key": 13,
+    "old": "general",
+    "interim": "general",
+    "current": "exact"
+  },
+  {
+    "template": 4,
+    "x": 17,
+    "expr": "[3,8,13][x % 3]",
+    "key": 13,
+    "old": "exact",
+    "interim": "exact",
+    "current": "exact"
+  },
+  {
+    "template": 5,
+    "x": 17,
+    "expr": "[3,8,13][x % 3]",
+    "key": 13,
+    "old": "general",
+    "interim": "general",
+    "current": "general"
+  },
+  {
+    "template": 6,
+    "x": 17,
+    "expr": "[3,8,13][x % 3]",
+    "key": 13,
+    "old": "exact",
+    "interim": "exact",
+    "current": "exact"
+  },
+  {
+    "template": 7,
+    "x": 17,
+    "expr": "[3,8,13][x % 3]",
+    "key": 13,
+    "old": "general",
+    "interim": "exact",
+    "current": "exact"
+  },
+  {
+    "template": 8,
+    "x": 17,
+    "expr": "[3,8,13][x % 3]",
+    "key": 13,
+    "old": "general",
+    "interim": "general",
+    "current": "general"
+  },
+  {
+    "template": 1,
+    "x": 17,
+    "expr": "[x+1,x-1][-1]",
+    "key": 16,
+    "old": "general",
+    "interim": "exact",
+    "current": "exact"
+  },
+  {
+    "template": 2,
+    "x": 17,
+    "expr": "[x+1,x-1][-1]",
+    "key": 16,
+    "old": "general",
+    "interim": "general",
+    "current": "general"
+  },
+  {
+    "template": 3,
+    "x": 17,
+    "expr": "[x+1,x-1][-1]",
+    "key": 16,
+    "old": "general",
+    "interim": "general",
+    "current": "exact"
+  },
+  {
+    "template": 4,
+    "x": 17,
+    "expr": "[x+1,x-1][-1]",
+    "key": 16,
+    "old": "exact",
+    "interim": "exact",
+    "current": "exact"
+  },
+  {
+    "template": 5,
+    "x": 17,
+    "expr": "[x+1,x-1][-1]",
+    "key": 16,
+    "old": "general",
+    "interim": "general",
+    "current": "general"
+  },
+  {
+    "template": 6,
+    "x": 17,
+    "expr": "[x+1,x-1][-1]",
+    "key": 16,
+    "old": "exact",
+    "interim": "exact",
+    "current": "exact"
+  },
+  {
+    "template": 7,
+    "x": 17,
+    "expr": "[x+1,x-1][-1]",
+    "key": 16,
+    "old": "general",
+    "interim": "exact",
+    "current": "exact"
+  },
+  {
+    "template": 8,
+    "x": 17,
+    "expr": "[x+1,x-1][-1]",
+    "key": 16,
+    "old": "general",
+    "interim": "general",
+    "current": "general"
+  },
+  {
+    "template": 1,
+    "x": 24,
+    "expr": "(x - 3) * 2",
+    "key": 42,
+    "old": "general",
+    "interim": "exact",
+    "current": "exact"
+  },
+  {
+    "template": 2,
+    "x": 24,
+    "expr": "(x - 3) * 2",
+    "key": 42,
+    "old": "general",
+    "interim": "general",
+    "current": "general"
+  },
+  {
+    "template": 3,
+    "x": 24,
+    "expr": "(x - 3) * 2",
+    "key": 42,
+    "old": "general",
+    "interim": "general",
+    "current": "exact"
+  },
+  {
+    "template": 4,
+    "x": 24,
+    "expr": "(x - 3) * 2",
+    "key": 42,
+    "old": "exact",
+    "interim": "exact",
+    "current": "exact"
+  },
+  {
+    "template": 5,
+    "x": 24,
+    "expr": "(x - 3) * 2",
+    "key": 42,
+    "old": "general",
+    "interim": "general",
+    "current": "general"
+  },
+  {
+    "template": 6,
+    "x": 24,
+    "expr": "(x - 3) * 2",
+    "key": 42,
+    "old": "exact",
+    "interim": "exact",
+    "current": "exact"
+  },
+  {
+    "template": 7,
+    "x": 24,
+    "expr": "(x - 3) * 2",
+    "key": 42,
+    "old": "general",
+    "interim": "exact",
+    "current": "exact"
+  },
+  {
+    "template": 8,
+    "x": 24,
+    "expr": "(x - 3) * 2",
+    "key": 42,
+    "old": "general",
+    "interim": "general",
+    "current": "general"
+  },
+  {
+    "template": 1,
+    "x": 24,
+    "expr": "x // 4",
+    "key": 6,
+    "old": "general",
+    "interim": "exact",
+    "current": "exact"
+  },
+  {
+    "template": 2,
+    "x": 24,
+    "expr": "x // 4",
+    "key": 6,
+    "old": "general",
+    "interim": "general",
+    "current": "general"
+  },
+  {
+    "template": 3,
+    "x": 24,
+    "expr": "x // 4",
+    "key": 6,
+    "old": "general",
+    "interim": "general",
+    "current": "exact"
+  },
+  {
+    "template": 4,
+    "x": 24,
+    "expr": "x // 4",
+    "key": 6,
+    "old": "exact",
+    "interim": "exact",
+    "current": "exact"
+  },
+  {
+    "template": 5,
+    "x": 24,
+    "expr": "x // 4",
+    "key": 6,
+    "old": "general",
+    "interim": "general",
+    "current": "general"
+  },
+  {
+    "template": 6,
+    "x": 24,
+    "expr": "x // 4",
+    "key": 6,
+    "old": "exact",
+    "interim": "exact",
+    "current": "exact"
+  },
+  {
+    "template": 7,
+    "x": 24,
+    "expr": "x // 4",
+    "key": 6,
+    "old": "general",
+    "interim": "exact",
+    "current": "exact"
+  },
+  {
+    "template": 8,
+    "x": 24,
+    "expr": "x // 4",
+    "key": 6,
+    "old": "general",
+    "interim": "general",
+    "current": "general"
+  },
+  {
+    "template": 1,
+    "x": 24,
+    "expr": "x % 5",
+    "key": 4,
+    "old": "general",
+    "interim": "exact",
+    "current": "exact"
+  },
+  {
+    "template": 2,
+    "x": 24,
+    "expr": "x % 5",
+    "key": 4,
+    "old": "general",
+    "interim": "general",
+    "current": "general"
+  },
+  {
+    "template": 3,
+    "x": 24,
+    "expr": "x % 5",
+    "key": 4,
+    "old": "general",
+    "interim": "general",
+    "current": "exact"
+  },
+  {
+    "template": 4,
+    "x": 24,
+    "expr": "x % 5",
+    "key": 4,
+    "old": "exact",
+    "interim": "exact",
+    "current": "exact"
+  },
+  {
+    "template": 5,
+    "x": 24,
+    "expr": "x % 5",
+    "key": 4,
+    "old": "general",
+    "interim": "general",
+    "current": "general"
+  },
+  {
+    "template": 6,
+    "x": 24,
+    "expr": "x % 5",
+    "key": 4,
+    "old": "exact",
+    "interim": "exact",
+    "current": "exact"
+  },
+  {
+    "template": 7,
+    "x": 24,
+    "expr": "x % 5",
+    "key": 4,
+    "old": "general",
+    "interim": "exact",
+    "current": "exact"
+  },
+  {
+    "template": 8,
+    "x": 24,
+    "expr": "x % 5",
+    "key": 4,
+    "old": "general",
+    "interim": "general",
+    "current": "general"
+  },
+  {
+    "template": 1,
+    "x": 24,
+    "expr": "-x if x < 0 else x",
+    "key": 24,
+    "old": "general",
+    "interim": "exact",
+    "current": "exact"
+  },
+  {
+    "template": 2,
+    "x": 24,
+    "expr": "-x if x < 0 else x",
+    "key": 24,
+    "old": "general",
+    "interim": "general",
+    "current": "general"
+  },
+  {
+    "template": 3,
+    "x": 24,
+    "expr": "-x if x < 0 else x",
+    "key": 24,
+    "old": "general",
+    "interim": "general",
+    "current": "exact"
+  },
+  {
+    "template": 4,
+    "x": 24,
+    "expr": "-x if x < 0 else x",
+    "key": 24,
+    "old": "exact",
+    "interim": "exact",
+    "current": "exact"
+  },
+  {
+    "template": 5,
+    "x": 24,
+    "expr": "-x if x < 0 else x",
+    "key": 24,
+    "old": "general",
+    "interim": "general",
+    "current": "general"
+  },
+  {
+    "template": 6,
+    "x": 24,
+    "expr": "-x if x < 0 else x",
+    "key": 24,
+    "old": "exact",
+    "interim": "exact",
+    "current": "exact"
+  },
+  {
+    "template": 7,
+    "x": 24,
+    "expr": "-x if x < 0 else x",
+    "key": 24,
+    "old": "general",
+    "interim": "exact",
+    "current": "exact"
+  },
+  {
+    "template": 8,
+    "x": 24,
+    "expr": "-x if x < 0 else x",
+    "key": 24,
+    "old": "general",
+    "interim": "general",
+    "current": "general"
+  },
+  {
+    "template": 1,
+    "x": 24,
+    "expr": "len(range(-5,x,2))",
+    "key": 15,
+    "old": "general",
+    "interim": "exact",
+    "current": "exact"
+  },
+  {
+    "template": 2,
+    "x": 24,
+    "expr": "len(range(-5,x,2))",
+    "key": 15,
+    "old": "general",
+    "interim": "general",
+    "current": "general"
+  },
+  {
+    "template": 3,
+    "x": 24,
+    "expr": "len(range(-5,x,2))",
+    "key": 15,
+    "old": "general",
+    "interim": "general",
+    "current": "exact"
+  },
+  {
+    "template": 4,
+    "x": 24,
+    "expr": "len(range(-5,x,2))",
+    "key": 15,
+    "old": "exact",
+    "interim": "exact",
+    "current": "exact"
+  },
+  {
+    "template": 5,
+    "x": 24,
+    "expr": "len(range(-5,x,2))",
+    "key": 15,
+    "old": "general",
+    "interim": "general",
+    "current": "general"
+  },
+  {
+    "template": 6,
+    "x": 24,
+    "expr": "len(range(-5,x,2))",
+    "key": 15,
+    "old": "exact",
+    "interim": "exact",
+    "current": "exact"
+  },
+  {
+    "template": 7,
+    "x": 24,
+    "expr": "len(range(-5,x,2))",
+    "key": 15,
+    "old": "general",
+    "interim": "exact",
+    "current": "exact"
+  },
+  {
+    "template": 8,
+    "x": 24,
+    "expr": "len(range(-5,x,2))",
+    "key": 15,
+    "old": "general",
+    "interim": "general",
+    "current": "general"
+  },
+  {
+    "template": 1,
+    "x": 24,
+    "expr": "sum(range(x,0,-1))",
+    "key": 300,
+    "old": "general",
+    "interim": "exact",
+    "current": "exact"
+  },
+  {
+    "template": 2,
+    "x": 24,
+    "expr": "sum(range(x,0,-1))",
+    "key": 300,
+    "old": "general",
+    "interim": "general",
+    "current": "general"
+  },
+  {
+    "template": 3,
+    "x": 24,
+    "expr": "sum(range(x,0,-1))",
+    "key": 300,
+    "old": "general",
+    "interim": "general",
+    "current": "exact"
+  },
+  {
+    "template": 4,
+    "x": 24,
+    "expr": "sum(range(x,0,-1))",
+    "key": 300,
+    "old": "exact",
+    "interim": "exact",
+    "current": "exact"
+  },
+  {
+    "template": 5,
+    "x": 24,
+    "expr": "sum(range(x,0,-1))",
+    "key": 300,
+    "old": "general",
+    "interim": "general",
+    "current": "general"
+  },
+  {
+    "template": 6,
+    "x": 24,
+    "expr": "sum(range(x,0,-1))",
+    "key": 300,
+    "old": "exact",
+    "interim": "exact",
+    "current": "exact"
+  },
+  {
+    "template": 7,
+    "x": 24,
+    "expr": "sum(range(x,0,-1))",
+    "key": 300,
+    "old": "general",
+    "interim": "exact",
+    "current": "exact"
+  },
+  {
+    "template": 8,
+    "x": 24,
+    "expr": "sum(range(x,0,-1))",
+    "key": 300,
+    "old": "general",
+    "interim": "general",
+    "current": "general"
+  },
+  {
+    "template": 1,
+    "x": 24,
+    "expr": "[3,8,13][x % 3]",
+    "key": 3,
+    "old": "general",
+    "interim": "exact",
+    "current": "exact"
+  },
+  {
+    "template": 2,
+    "x": 24,
+    "expr": "[3,8,13][x % 3]",
+    "key": 3,
+    "old": "general",
+    "interim": "general",
+    "current": "general"
+  },
+  {
+    "template": 3,
+    "x": 24,
+    "expr": "[3,8,13][x % 3]",
+    "key": 3,
+    "old": "general",
+    "interim": "general",
+    "current": "exact"
+  },
+  {
+    "template": 4,
+    "x": 24,
+    "expr": "[3,8,13][x % 3]",
+    "key": 3,
+    "old": "exact",
+    "interim": "exact",
+    "current": "exact"
+  },
+  {
+    "template": 5,
+    "x": 24,
+    "expr": "[3,8,13][x % 3]",
+    "key": 3,
+    "old": "general",
+    "interim": "general",
+    "current": "general"
+  },
+  {
+    "template": 6,
+    "x": 24,
+    "expr": "[3,8,13][x % 3]",
+    "key": 3,
+    "old": "exact",
+    "interim": "exact",
+    "current": "exact"
+  },
+  {
+    "template": 7,
+    "x": 24,
+    "expr": "[3,8,13][x % 3]",
+    "key": 3,
+    "old": "general",
+    "interim": "exact",
+    "current": "exact"
+  },
+  {
+    "template": 8,
+    "x": 24,
+    "expr": "[3,8,13][x % 3]",
+    "key": 3,
+    "old": "general",
+    "interim": "general",
+    "current": "general"
+  },
+  {
+    "template": 1,
+    "x": 24,
+    "expr": "[x+1,x-1][-1]",
+    "key": 23,
+    "old": "general",
+    "interim": "exact",
+    "current": "exact"
+  },
+  {
+    "template": 2,
+    "x": 24,
+    "expr": "[x+1,x-1][-1]",
+    "key": 23,
+    "old": "general",
+    "interim": "general",
+    "current": "general"
+  },
+  {
+    "template": 3,
+    "x": 24,
+    "expr": "[x+1,x-1][-1]",
+    "key": 23,
+    "old": "general",
+    "interim": "general",
+    "current": "exact"
+  },
+  {
+    "template": 4,
+    "x": 24,
+    "expr": "[x+1,x-1][-1]",
+    "key": 23,
+    "old": "exact",
+    "interim": "exact",
+    "current": "exact"
+  },
+  {
+    "template": 5,
+    "x": 24,
+    "expr": "[x+1,x-1][-1]",
+    "key": 23,
+    "old": "general",
+    "interim": "general",
+    "current": "general"
+  },
+  {
+    "template": 6,
+    "x": 24,
+    "expr": "[x+1,x-1][-1]",
+    "key": 23,
+    "old": "exact",
+    "interim": "exact",
+    "current": "exact"
+  },
+  {
+    "template": 7,
+    "x": 24,
+    "expr": "[x+1,x-1][-1]",
+    "key": 23,
+    "old": "general",
+    "interim": "exact",
+    "current": "exact"
+  },
+  {
+    "template": 8,
+    "x": 24,
+    "expr": "[x+1,x-1][-1]",
+    "key": 23,
+    "old": "general",
+    "interim": "general",
+    "current": "general"
+  }
+]

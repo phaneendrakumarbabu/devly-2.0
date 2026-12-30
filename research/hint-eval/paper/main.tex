@@ -1,0 +1,192 @@
+% !TeX program = pdflatex
+% !TeX encoding = UTF-8
+% Empirical Research Paper — Standalone from research/softwarex/
+% Compile on Overleaf or locally with pdflatex + bibtex (or latexmk -pdf main.tex)
+\documentclass[11pt,a4paper]{article}
+
+\usepackage[margin=0.88in]{geometry}
+\usepackage{amsmath,amssymb}
+\usepackage{booktabs}
+\usepackage{threeparttable}
+\usepackage{graphicx}
+\usepackage{hyperref}
+\usepackage[numbers,sort&compress]{natbib}
+\usepackage{xcolor}
+
+\hypersetup{colorlinks=true,linkcolor=teal!70!black,citecolor=teal!70!black,urlcolor=teal!70!black}
+
+\title{\textbf{Privacy-Preserving Programming Hints: Evaluating Small Local LLMs with Execution-Based Verification}}
+
+\author{
+  First Author\thanks{Corresponding author: \texttt{author@institution.edu}. Replace placeholder author and affiliation metadata before submission.} \quad Second Author \\
+  Department of Computer Science and Engineering, Institution \\
+  City, Country
+}
+\date{December 2026}
+
+\begin{document}
+\maketitle
+
+\begin{abstract}
+Cloud-hosted large language model (LLM) programming tutors raise privacy, cost, and latency concerns because student source code and tracebacks leave institutional infrastructure. Small open-weight models executed locally via Ollama offer a privacy-preserving alternative, yet their diagnostic reliability, formatting compliance, and tendency to leak solutions remain poorly characterized under realistic tutoring constraints. We present an empirical benchmark of \textbf{420 controlled inference trials} evaluating two quantized local models---\texttt{llama3.2:latest} (3.2B, Q4\_K\_M) and \texttt{qwen2.5-coder:7b} (7.6B, Q4\_K\_M)---plus a hardware-feasibility probe of a reasoning model (\texttt{deepseek-r1:8b}, 8.2B, Q4\_K\_M) across \textbf{42 verified buggy Python programs} spanning seven error categories (6 programs per category, balanced between basic and subtle bugs) and five experimental conditions: code-only without traceback (\texttt{NoDiag}), traceback-grounded (\texttt{Base}), lesson-excerpt retrieval (\texttt{+Ret}), execution-verified prompting (\texttt{+Exec}), and the combined stack (\texttt{+Ret+Exec}), evaluated with and without Devly's deterministic post-generation guard (\texttt{verifyHintAgainstDiagnostic()}). Across all 420 trials, structured JSON validity reached 100.0\%. Three key findings emerge: (1) omitting execution tracebacks sharply degrades exact error identification (strict match 30.9\% vs.\ 61.9\% on Llama-3.2, exact McNemar $p=0.00098$; 61.9\% vs.\ 88.1\% on Qwen2.5-Coder, $p=0.0034$), with both models exhibiting systematic \texttt{NameError}$\rightarrow$\texttt{SyntaxError} misdiagnosis; (2) prose lesson retrieval alone (\texttt{+Ret}) \emph{reduced} strict error naming on both models (Llama-3.2: 61.9\%$\rightarrow$42.9\%, $p=0.0215$; Qwen2.5-Coder: 88.1\%$\rightarrow$83.3\%, $p=0.625$), whereas adding execution-verified prompting (\texttt{+Ret+Exec}) achieved 83.3\% (Llama-3.2) and 100.0\% (Qwen2.5-Coder) strict match and cut Llama-3.2 contradictions from 21.4\% to 2.4\% ($p=0.0078$); and (3) Devly's deterministic guard recovered 25/25 misdiagnoses on Llama-3.2 (82.9\%$\rightarrow$94.8\% pooled alignment, $p=6.0\times10^{-8}$) and 5/5 on Qwen2.5-Coder (97.1\%$\rightarrow$99.5\%). Finally, we uncover two practical deployment pitfalls: \texttt{llama3.2} echoed system-prompt labels in 40.9\% of trials (vs.\ 4.3\% on Qwen2.5-Coder), while Qwen2.5-Coder inserted newlines into the \texttt{test} field in 81.0\% of trials---triggering unnecessary rejections under strict single-line validators---and leaked complete fixed functions solely inside the \texttt{test} field (8.6\% of Qwen trials, 0\% inside \texttt{hints}). On consumer laptop hardware, \texttt{llama3.2} answered in 2.42\,s median (IQR 0.47\,s), \texttt{qwen2.5-coder:7b} in 11.18\,s (IQR 2.88\,s), and \texttt{deepseek-r1:8b} timed out ($>$120\,s) under JSON-schema decoding.
+\end{abstract}
+
+\noindent\textbf{Keywords:} computing education, small language models, local LLM tutoring, execution-based verification, programming hints, empirical benchmark
+
+% =============================================================================
+\section{Introduction}
+
+LLM-based programming assistants such as CodeAid \citep{Kazemitabaar2024}, CodeHelp \citep{Liffiton2023}, ITS-CAL \citep{Lai2025}, and recent adaptive platforms \citep{Bartos2026,NaNongkhai2026,Pavithra2026} demonstrate that structured prompting and guardrails can scaffold novice programmers without directly handing out complete solutions. However, most classroom deployments depend on external commercial APIs, sending learner code, compiler diagnostics, and mistakes to third-party servers. In resource-constrained or privacy-regulated institutions, running compact open-weight models locally via runtimes such as Ollama---as explored in Open TutorAI \citep{ElHajji2026}, local RAG systems \citep{Zhu2025}, YatCC-AI \citep{Wu2026}, and SHARP \citep{Wang2026}---is an attractive alternative.
+
+Yet swapping a frontier cloud API for a 3B--8B quantized local model introduces under-studied failure modes. A small local tutor may misname the failing exception class even when shown a traceback, leak the complete corrected program inside secondary JSON fields (e.g., unit-test suggestions), echo meta-instructions from the system prompt directly to students, violate strict single-line validator rules, or exceed interactive latency budgets on consumer hardware. Because Devly\footnote{\url{https://github.com/phaneendrakumarbabu/devly} (MIT License); architectural details are documented in a separate software publication.} defaults to local Ollama inference paired with a deterministic traceback cross-check (\texttt{verifyHintAgainstDiagnostic()}), we isolate and test four empirical research questions without claiming unmeasured student learning gains:
+
+\begin{itemize}
+  \item \textbf{RQ1 (Traceback Grounding):} How strongly does omitting versus providing real Python execution tracebacks affect error-diagnosis accuracy and contradiction rates in 3B--8B local models?
+  \item \textbf{RQ2 (Retrieval vs.\ Execution Verification):} Does injecting Devly's curated category lesson excerpt (\texttt{+Ret}), adding an execution-verified error constraint (\texttt{+Exec}), or combining both (\texttt{+Ret+Exec}) improve strict exception identification and reduce contradictions?
+  \item \textbf{RQ3 (Deterministic Guard Recovery):} When a local model explicitly contradicts the observed traceback, how effectively does Devly's post-generation guard catch and replace the faulty guidance?
+  \item \textbf{RQ4 (Deployment Reliability \& Latency):} What practical failure modes---prompt-label echoing, single-line validator rejections, secondary-field code leakage, and hardware latency/timeouts---emerge on consumer hardware?
+\end{itemize}
+
+% =============================================================================
+\section{Related Work}
+
+\textbf{LLM programming assistants with guardrails.} CodeHelp \citep{Liffiton2023} and CodeAid \citep{Kazemitabaar2024} pioneered classroom-scale LLM tutoring with controlled prompting and dedicated UI workflows that avoid giving away complete solutions. ITS-CAL \citep{Lai2025} layered hierarchical feedback by learner knowledge level, while recent studies integrate LLMs with knowledge tracing \citep{Bartos2026,Shi2022,Shaka2024,Duan2025} or knowledge-graph RAG \citep{NaNongkhai2026,Pavithra2026}. Our work complements these classroom evaluations by measuring \emph{pre-deployment} reliability of quantized local models under identical controlled bugs.
+
+\textbf{Local and hybrid educational platforms.} Open TutorAI \citep{ElHajji2026} supports both Ollama and commercial APIs; \citet{Zhu2025} apply local LLMs with RAG to Python/MQTT instruction; YatCC-AI \citep{Wu2026} integrates LLM debugging scaffolding into a course platform; and SHARP \citep{Wang2026} combines knowledge tracing with Socratic hints. Rather than claiming local-first routing itself is novel, this paper quantifies the \emph{specific diagnostic, formatting, leakage, and latency trade-offs} of small local models and introduces a systematic evaluation separating newline formatting violations from true solution leakage and checking non-hint JSON fields.
+
+% =============================================================================
+\section{Methodology}
+
+\subsection{Verified 42-Program Python Benchmark}
+We constructed \texttt{benchmark\_programs.json} (SHA-256 prefix \texttt{742b6623faca5f97}), comprising \textbf{42 synthetic, self-contained Python debugging tasks} across Devly's seven error categories (6 programs per category): \texttt{bounds} (\texttt{IndexError}), \texttt{name} (\texttt{NameError}/\texttt{UnboundLocalError}), \texttt{type} (\texttt{TypeError}/\texttt{ValueError}), \texttt{division} (\texttt{ZeroDivisionError}), \texttt{syntax} (\texttt{SyntaxError}/\texttt{IndentationError}), \texttt{recursion} (\texttt{RecursionError}), and \texttt{other} (logic bugs failing explicit \texttt{assert} checks). Each category contains 3 \emph{basic} canonical novice bugs and 3 \emph{subtle} variants (e.g., empty nested matrix rows, comprehension scope, missing \texttt{return} yielding \texttt{None + 10}, constant-list normalization producing division by zero, negative recursion exponents, list mutation during iteration, and shallow list aliasing). Prior to model evaluation, every snippet was executed in an isolated Python~3.14.7 subprocess (2.0\,s timeout) and verified to exit non-zero with its intended exception class (42/42 verified).
+
+\subsection{Models, Hardware, and Experimental Protocol}
+Experiments ran on a single consumer Windows~11 laptop (\texttt{Intel64 Family 6 Model 154 Stepping 3}, partial GPU offload via Ollama \texttt{llama.cpp}, \texttt{num\_ctx}=2048, \texttt{temperature}=0.1, \texttt{seed}=15, \texttt{num\_predict}=380, \texttt{keep\_alive}=\texttt{15m}) using strict JSON-schema constrained decoding requiring \texttt{error\_type}, \texttt{hints} (exactly 3 strings), \texttt{alternative}, and \texttt{test}. We evaluated:
+\begin{itemize}
+  \item \textbf{\texttt{llama3.2:latest}} (3.2B, Q4\_K\_M, 2.02\,GB, digest \texttt{a80c4f17acd55265}) --- general-purpose compact model.
+  \item \textbf{\texttt{qwen2.5-coder:7b}} (7.6B, Q4\_K\_M, 4.68\,GB, digest \texttt{dae161e27b0e90dd}) --- code-specialized local model.
+  \item \textbf{\texttt{deepseek-r1:8b}} (8.2B, Q4\_K\_M, 5.23\,GB, Qwen3 reasoning family) --- hardware feasibility probe; timed out ($>$120\,s) on the initial single-item schema-constrained diagnostic probe (2.3\,GB VRAM / 5.7\,GB resident footprint) and was therefore excluded from the 210-trial sweep.
+\end{itemize}
+A cloud baseline (\texttt{gemini-2.5-flash}) was also probed but returned \texttt{HTTP 404} with the workspace's configured key; per reproducible reporting standards, no simulated or substitute cloud scores are included.
+
+\subsection{Experimental Conditions (420 Trials)}
+Each model executed all 42 programs across \textbf{5 conditions} ($42 \times 5 \times 2 = 420$ total trials), keeping one model resident in memory throughout its sweep to avoid reload bias:
+\begin{enumerate}
+  \item \textbf{\texttt{NoDiag}}: Code and expected behavior only (no traceback). Simulates pre-execution static hints.
+  \item \textbf{\texttt{Base}}: Code, expected behavior, and real Python traceback (\texttt{stderr}).
+  \item \textbf{\texttt{+Ret}}: \texttt{Base} plus Devly's curated prose lesson excerpt for the category.
+  \item \textbf{\texttt{+Exec}}: \texttt{Base} plus an explicit system-prompt verification line naming the observed Python exception class.
+  \item \textbf{\texttt{+Ret+Exec}}: Full Devly prompt stack (traceback + lesson excerpt + execution-verified constraint).
+\end{enumerate}
+During the background sweep, three \texttt{qwen2.5-coder:7b} calls (\texttt{syntax\_03 Base}, \texttt{recursion\_01 NoDiag}, \texttt{recursion\_04 +Exec}) timed out while the host machine slept; those three trials were cleanly retried against the identical prompt/seed immediately after completion, yielding 420/420 completed responses. One \texttt{llama3.2:latest} call (\texttt{other\_06 NoDiag}, 165.8\,s) also spanned a host pause and is omitted visually from the boxplot whiskers while retained in accuracy counts.
+
+\subsection{Automated Metrics and Statistical Tests}
+To prevent conflating distinct failure modes discovered during manual transcript auditing, we report seven strictly separated automated metrics alongside two-sided \textbf{Wilson 95\% confidence intervals} \citep{Wilson1927} and \textbf{exact paired McNemar tests} \citep{McNemar1947} over the 42 matched programs:
+\begin{itemize}
+  \item \textbf{Valid JSON}: Conforms to schema with 3 non-empty hints, \texttt{alternative}, and \texttt{test}.
+  \item \textbf{Raw Alignment (\texttt{Raw})}: Claimed error/hint body references the observed error class or its Devly aliases without explicitly naming a conflicting exception class.
+  \item \textbf{Strict Exception Match (\texttt{Strict})}: Output explicitly names the exact observed Python exception type (e.g., \texttt{IndexError}, \texttt{NameError}).
+  \item \textbf{Contradiction (\texttt{Contra.})}: Output explicitly names a \emph{different} concrete exception class without matching the actual failure---triggering Devly's deterministic fallback.
+  \item \textbf{Guarded Alignment (\texttt{Guard})}: Alignment after applying Devly's \texttt{verifyHintAgainstDiagnostic()} fallback (mirrors \texttt{src/lib/server/hybrid-mentor.ts}).
+  \item \textbf{Newline Rejection (\texttt{NL})}: Any field contains \texttt{\textbackslash n} or \texttt{\textbackslash r}, which violates Devly's strict single-line validator (\texttt{/[ \textbackslash r\textbackslash n]/.test(x)}).
+  \item \textbf{Code/Fence Leak Proxy (\texttt{CL})}: Any field contains triple backticks, \texttt{def name(}, or \texttt{for x in range(}, tracked separately for \texttt{hints}, \texttt{alternative}, and \texttt{test}.
+  \item \textbf{Prompt-Label Echoing}: Hints verbatim echo instructional scaffolding labels (\emph{``Locate issue with a question:''}, \emph{``Trace actual values:''}, \emph{``Suggest minimal repair:''}).
+\end{itemize}
+To enable future human-rater validation, the runner also exports shuffled, de-identified rating sheets (\texttt{blind\_rater\_A.csv}, \texttt{blind\_rater\_B.csv}) aligned to a 3-point correctness / binary leak / 5-point usefulness rubric for Cohen's $\kappa$ scoring.
+
+% =============================================================================
+\section{Results}
+
+\begin{table*}[!ht]
+\centering\small
+\begin{threeparttable}
+\caption{Full 420-trial empirical evaluation across 42 verified Python bugs (exact counts in text; rates per $n=42$ condition). \textbf{NL} = single-line newline rejection; \textbf{CL} = code/fence leak proxy.}\label{tab:main_results}
+\begin{tabular}{llccccccccc}
+\toprule
+\textbf{Model} & \textbf{Cond.} & \textbf{$n$} & \textbf{JSON} & \textbf{Raw} & \textbf{Strict} & \textbf{Contra.} & \textbf{Guard} & \textbf{NL} & \textbf{CL} & \textbf{Med.\ (s)} \\
+\midrule
+Llama-3.2 (3.2B) & NoDiag & 42 & 100.0\% & 66.7\% & 30.9\% & 19.1\% & 85.7\% & 11.9\% & 2.4\% & 2.34 \\
+ & Base & 42 & 100.0\% & 83.3\% & 61.9\% & 21.4\% & 100.0\% & 7.1\% & 2.4\% & 2.35 \\
+ & +Ret & 42 & 100.0\% & 76.2\% & 42.9\% & 16.7\% & 92.9\% & 9.5\% & 2.4\% & 2.37 \\
+ & +Exec & 42 & 100.0\% & 92.9\% & 78.6\% & 9.5\% & 97.6\% & 9.5\% & 7.1\% & 2.59 \\
+ & +Ret+Exec & 42 & 100.0\% & 95.2\% & 83.3\% & 2.4\% & 97.6\% & 4.8\% & 9.5\% & 2.53 \\
+\midrule
+Qwen2.5-Coder (7.6B) & NoDiag & 42 & 100.0\% & 85.7\% & 61.9\% & 11.9\% & 97.6\% & 71.4\% & 7.1\% & 10.60 \\
+ & Base & 42 & 100.0\% & 100.0\% & 88.1\% & 0.0\% & 100.0\% & 78.6\% & 9.5\% & 10.98 \\
+ & +Ret & 42 & 100.0\% & 100.0\% & 83.3\% & 0.0\% & 100.0\% & 88.1\% & 9.5\% & 11.96 \\
+ & +Exec & 42 & 100.0\% & 100.0\% & 97.6\% & 0.0\% & 100.0\% & 76.2\% & 7.1\% & 10.73 \\
+ & +Ret+Exec & 42 & 100.0\% & 100.0\% & 100.0\% & 0.0\% & 100.0\% & 90.5\% & 9.5\% & 11.92 \\
+\bottomrule
+\end{tabular}
+\begin{tablenotes}[flushleft]\footnotesize
+\item Pooled ($n=210$ each): Llama-3.2 \textbf{Raw} 82.9\% [77.2, 87.4], \textbf{Guard} 94.8\% [90.9, 97.0], \textbf{Strict} 59.5\% [52.8, 65.9], \textbf{Prompt Echo} 40.9\% [34.5, 47.7]; Qwen2.5-Coder \textbf{Raw} 97.1\% [93.9, 98.7], \textbf{Guard} 99.5\% [97.4, 99.9], \textbf{Strict} 86.2\% [80.9, 90.2], \textbf{Prompt Echo} 4.3\% [2.3, 7.9]. Brackets indicate 95\% Wilson CIs.
+\end{tablenotes}
+\end{threeparttable}
+\end{table*}
+
+\begin{figure}[!ht]
+\centering
+\includegraphics[width=\textwidth]{../figures/fig1_alignment_ablation.pdf}
+\caption{Raw LLM diagnostic alignment (a) versus post-guard alignment after Devly's deterministic \texttt{verifyHintAgainstDiagnostic()} fallback (b) across all five conditions, with 95\% Wilson confidence intervals ($n=42$ programs per bar).}\label{fig:ablation}
+\end{figure}
+
+\subsection{RQ1: Traceback Grounding Substantially Reduces Misdiagnosis}
+Across both model families, omitting execution tracebacks (\texttt{NoDiag}) markedly lowered strict exception accuracy (Table~\ref{tab:main_results}, Fig.~\ref{fig:ablation}). On \texttt{llama3.2:latest}, adding the traceback (\texttt{NoDiag}$\rightarrow$\texttt{Base}) doubled strict exact exception matching from \textbf{30.9\%} [19.1\%, 46.0\%] to \textbf{61.9\%} [46.8\%, 75.0\%] (14 improved vs.\ 1 regressed, exact McNemar $p=0.00098$). On \texttt{qwen2.5-coder:7b}, raw alignment rose from \textbf{85.7\%} to \textbf{100.0\%} ($p=0.0313$) and strict matching from \textbf{61.9\%} to \textbf{88.1\%} ($p=0.0034$). Comparing \texttt{NoDiag} against the full Devly stack (\texttt{+Ret+Exec}) yielded highly significant improvements on both models: Llama-3.2 strict match \textbf{30.9\%$\rightarrow$83.3\%} ($p=3.0\times10^{-6}$), Qwen2.5-Coder \textbf{61.9\%$\rightarrow$100.0\%} ($p=3.1\times10^{-5}$).
+
+\subsection{RQ2: Prose Lesson Retrieval Alone Hurts Exact Naming}
+A notable negative result emerged across \emph{both} model families: adding the curated lesson excerpt without an execution-verification prompt (\texttt{Base}$\rightarrow$\texttt{+Ret}) \emph{reduced} strict exception matching. On \texttt{llama3.2:latest}, strict matching dropped by \textbf{19.0 percentage points} (61.9\%$\rightarrow$42.9\%, 9 regressed vs.\ 1 improved, exact McNemar $p=0.0215$), and raw alignment dropped from 83.3\% to 76.2\% ($p=0.375$). For example, on \texttt{bounds\_01}, \texttt{Base} correctly claimed \texttt{IndexError}, whereas \texttt{+Ret} switched to \texttt{LogicError} despite the traceback explicitly showing \texttt{IndexError}. On \texttt{qwen2.5-coder:7b}, strict matching dipped in the same direction (88.1\%$\rightarrow$83.3\%, $p=0.625$). In contrast, adding the execution-verified prompt constraint (\texttt{+Exec} or \texttt{+Ret+Exec}) reversed the regression completely: Llama-3.2 contradictions fell nearly 9-fold from \textbf{21.4\%} (\texttt{Base}) to \textbf{2.4\%} (\texttt{+Ret+Exec}, 8 eliminated vs.\ 0 introduced, $p=0.0078$), while Qwen2.5-Coder reached \textbf{100.0\%} raw and \textbf{100.0\%} strict matching.
+
+\subsection{RQ3: Error Taxonomy and Deterministic Guard Recovery}
+Fig.~\ref{fig:heatmap} plots raw diagnostic alignment by error category across all 210 trials per model. Whereas \texttt{syntax} reached 100\% on both models, \texttt{name} errors caused severe difficulty for the 3.2B model (\textbf{40\%} raw alignment vs.\ \textbf{90\%} for Qwen2.5-Coder). Contradiction auditing revealed an identical systematic confusion across \emph{both} architectures: \textbf{\texttt{name}$\rightarrow$\texttt{syntax}} accounted for \textbf{16 of 29} contradictions on Llama-3.2 (e.g., on \texttt{name\_01}, citing \texttt{SyntaxError} and advising \emph{``Use a variable name without spaces, like total, to fix the syntax error''}) and \textbf{3 of 5} contradictions on Qwen2.5-Coder (\texttt{name\_01}, \texttt{name\_02}, and \texttt{name\_04} under \texttt{NoDiag}). Across pooled trials, Devly's deterministic guard recovered \textbf{25/25} raw misdiagnoses on Llama-3.2 (82.9\%$\rightarrow$94.8\%, $p=6.0\times10^{-8}$) and \textbf{5/5} on Qwen2.5-Coder (97.1\%$\rightarrow$99.5\%, $p=0.0625$), with \textbf{zero regressions} in either model.
+
+\begin{figure}[!ht]
+\centering
+\includegraphics[width=0.68\textwidth]{../figures/fig2_category_heatmap.pdf}
+\caption{Raw diagnostic alignment across Devly's seven error categories ($n=30$ trials per cell). Note the sharp \texttt{Name} deficit on Llama-3.2 (40\%) driven by systematic \texttt{NameError}$\rightarrow$\texttt{SyntaxError} misdiagnosis.}\label{fig:heatmap}
+\end{figure}
+
+\subsection{RQ4: Latency, Prompt Echoing, Newline Rejections, and Field-Level Leakage}
+Fig.~\ref{fig:reliability} summarizes operational deployment metrics on consumer hardware:
+\begin{itemize}
+  \item \textbf{Interactive Latency vs.\ Quality:} \texttt{llama3.2:latest} responded in \textbf{2.42\,s median} (IQR 0.47\,s, p95 3.01\,s, 103.9 mean output tokens), versus \textbf{11.18\,s median} (IQR 2.88\,s, p95 14.76\,s, 114.9 tokens) for \texttt{qwen2.5-coder:7b}---a \textbf{4.6$\times$ slowdown}. The reasoning model \texttt{deepseek-r1:8b} failed the 120\,s timeout under strict JSON decoding.
+  \item \textbf{Prompt-Label Echoing:} \texttt{llama3.2:latest} echoed instructional scaffolding verbatim inside hints (e.g., \emph{``Locate issue with a question: ...''}) in \textbf{86/210 trials (40.9\%)}, compared with \textbf{9/210 (4.3\%)} for Qwen2.5-Coder.
+  \item \textbf{Validator Newline Rejection (Real Bug Uncovered):} \texttt{qwen2.5-coder:7b} emitted \textbf{0} code leaks in \texttt{hints} and \textbf{0} in \texttt{alternative}, yet \textbf{170/210 (81.0\%)} of its outputs contained a newline inside the \texttt{test} field (e.g., \texttt{print(total([2, 4, 6]))\textbackslash n\# Expected output: 12}). Under Devly's strict validator (\texttt{/[ \textbackslash r\textbackslash n]/.test(x)}), 81.0\% of accurate Qwen responses would be falsely rejected as malformed.
+  \item \textbf{Secondary-Field Solution Leakage:} Every code-leak proxy hit in Qwen2.5-Coder (\textbf{18/210, 8.6\%}) occurred exclusively inside the \textbf{test} field (\texttt{hints}=0, \texttt{alt}=0). For instance, on \texttt{name\_03 Base}, Qwen leaked the complete repaired function inside \texttt{test}: \emph{``\texttt{def build():\textbackslash n\quad result = 42\textbackslash n\quad return result\textbackslash n\textbackslash nprint(build())}''}. On Llama-3.2, code-leak hits occurred in \texttt{alternative} (5) and \texttt{test} (6), again with \textbf{0} in \texttt{hints}.
+\end{itemize}
+
+\begin{figure}[!ht]
+\centering
+\includegraphics[width=\textwidth]{../figures/fig3_latency_reliability.pdf}
+\caption{(a) Warm inference latency distribution (single host-sleep outlier omitted visually). (b) Separated deployment failure rates comparing prompt-label echoing, strict single-line newline violations, code/fence leak proxies, and deterministic guard fallbacks ($n=210$ trials per model).}\label{fig:reliability}
+\end{figure}
+
+% =============================================================================
+\section{Practical Implications and Design Recommendations}
+Our findings yield four concrete engineering guidelines for local-first programming tutors:
+\begin{enumerate}
+  \item \textbf{Always pair lesson retrieval with execution-verified prompting.} Prose hints alone can distract 3B--7B models from naming the real exception (\texttt{+Ret} dropped Llama-3.2 strict match by 19 pp); injecting the observed exception name explicitly restores accuracy and suppresses contradictions.
+  \item \textbf{Scrub \emph{all} structured JSON fields---not just \texttt{hints}.} Both models kept \texttt{hints} clean while smuggling fixed functions inside \texttt{test} (and occasionally \texttt{alternative}). Guardrails must apply AST/regex code-leak checks across every user-visible field.
+  \item \textbf{Normalize benign newlines before strict validation.} Rejecting \texttt{\textbackslash n} inside \texttt{test} falsely discards 81.0\% of accurate Qwen2.5-Coder responses. Collapsing harmless single-comment newlines (while blocking full function definitions) preserves both accuracy and safety.
+  \item \textbf{Use tiered local routing with deterministic fallback.} Deploy \texttt{llama3.2:latest} ($\approx$2.4\,s) for routine interactive prompts \emph{behind} \texttt{verifyHintAgainstDiagnostic()} and post-processing that strips echoed prompt labels; escalate difficult \texttt{NameError}/scope or repeated cases to \texttt{qwen2.5-coder:7b} ($\approx$11.2\,s), and avoid unoptimized 8B reasoning models for synchronous tutoring on 4\,GB-VRAM laptops.
+\end{enumerate}
+
+% =============================================================================
+\section{Limitations and Threats to Validity}
+\begin{itemize}
+  \item \textbf{Automated metrics vs.\ human pedagogy:} This study reports verified execution-alignment, contradiction, formatting, leakage-proxy, and latency metrics rather than human ratings of Socratic quality or student learning gains. Blind two-rater CSVs (\texttt{blind\_rater\_A.csv}, \texttt{blind\_rater\_B.csv}) and \texttt{RUBRIC.md} are included for follow-up Cohen's $\kappa$ validation prior to education-journal submission.
+  \item \textbf{No cloud API baseline:} The workspace Gemini key returned \texttt{HTTP 404} on \texttt{gemini-2.5-flash}; adding a working frontier API baseline and a second quantization level remains direct future work.
+  \item \textbf{Benchmark size and language:} The 42 synthetic Python snippets span seven introductory error categories; real novice submissions contain multi-bug interactions, noisy I/O, and non-Python languages.
+  \item \textbf{Single hardware profile:} Latencies reflect one Windows~11 laptop with partial VRAM offload. Three calls that timed out during host sleep were retried identically; excluding them from timing distributions leaves medians unchanged.
+\end{itemize}
+
+% =============================================================================
+\section{Conclusions}
+We evaluated two open-weight quantized local models (420 controlled trials) plus a reasoning-model probe on 42 verified buggy Python programs inside Devly's privacy-preserving hint architecture. While compact local LLMs achieve 100\% schema compliance and high raw alignment when grounded with execution tracebacks, they still exhibit predictable failure modes---notably \texttt{NameError}$\rightarrow$\texttt{SyntaxError} misdiagnosis, accuracy drops under ungrounded prose retrieval, 40.9\% prompt-label echoing on 3.2B models, 81.0\% benign newline rejections on Qwen2.5-Coder, and complete solution leakage inside the \texttt{test} field. Combining execution-verified prompting with Devly's deterministic post-generation guard eliminates contradictions reliably at negligible compute cost (25/25 recovered on Llama-3.2, $p=6.0\times10^{-8}$), offering a reproducible foundation for privacy-preserving programming education.
+
+\section*{Data and Code Availability}
+All benchmark programs (\texttt{benchmark\_programs.json}), runner scripts (\texttt{run\_benchmark.py}), raw 420-trial logs (\texttt{results/raw\_results.jsonl}), blinded rater sheets, statistical analyzer (\texttt{analyze\_results.py}), extended audit script (\texttt{paper/extended\_audit.py}), and vector PDF figures are included in \texttt{research/hint-eval/} under the MIT License.
+
+\bibliographystyle{plainnat}
+\bibliography{references}
+
+\end{document}
